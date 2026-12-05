@@ -3,6 +3,7 @@
 
   const CHAPTERS = (window.THEORY_CHAPTERS || []).slice().sort((a, b) => a.id - b.id);
   const ALL_QUESTIONS = window.QUESTIONS_DATA || [];
+  const QUESTION_MAP = new Map(ALL_QUESTIONS.map((q) => [q.uid, q]));
 
   const STORAGE_KEY = "it5651_exam_prep_v1";
   const PAGE_SIZE = 20;
@@ -15,6 +16,9 @@
     answered: {}, // uid -> { selection: [...] | string, isCorrect: bool }
     bookmarks: [],
     quizMode: "practice", // 'practice' | 'review'
+    sectionCollapsed: {}, // secId -> bool
+    sectionMode: {}, // secId -> 'practice' | 'review'
+    sectionShowExtra: {}, // secId -> bool
     filters: {
       chapter: "all",
       source: "all",
@@ -213,6 +217,7 @@
       b.classList.toggle("active", isAct);
       b.setAttribute("aria-selected", String(isAct));
     });
+    if (tabName === "theory") renderTheory();
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -274,9 +279,142 @@
     const toc = document.getElementById("sectionTocList");
     if (cur && toc) {
       toc.innerHTML = cur.sections
-        .map((s) => `<a href="#${s.id}">${escapeHtml(s.title)}</a>`)
+        .map((s) => {
+          const cnt = (s.relatedUids || []).length;
+          return `<a href="#${s.id}">${escapeHtml(s.title)}${cnt ? `<span class="toc-q-count">(${cnt} câu)</span>` : ""}</a>`;
+        })
         .join("");
     }
+  }
+
+  function getSectionQuestions(sec) {
+    const pdfList = (sec.relatedUids || []).map((id) => QUESTION_MAP.get(id)).filter(Boolean);
+    const extraList = (sec.relatedExtraUids || []).map((id) => QUESTION_MAP.get(id)).filter(Boolean);
+    const showExtra = Boolean(state.sectionShowExtra[sec.id]);
+    return { pdfList, extraList, activeList: showExtra ? pdfList.concat(extraList) : pdfList };
+  }
+
+  function buildSectionQuizHtml(sec) {
+    const { pdfList, extraList, activeList } = getSectionQuestions(sec);
+    if (!pdfList.length && !extraList.length) return "";
+
+    const isCollapsed = Boolean(state.sectionCollapsed[sec.id]);
+    const mode = state.sectionMode[sec.id] || "practice";
+    const showExtra = Boolean(state.sectionShowExtra[sec.id]);
+    const idPrefix = `sec_${sec.id}_`;
+
+    const correctCnt = pdfList.filter((q) => state.answered[q.uid] && state.answered[q.uid].isCorrect).length;
+    const allDone = pdfList.length > 0 && correctCnt === pdfList.length;
+
+    const cardsHtml = activeList
+      .map((q, idx) => buildQuestionCardHtml(q, idx + 1, mode, state.answered[q.uid], false, idPrefix))
+      .join("");
+
+    const extraBarHtml = extraList.length
+      ? `
+        <div class="extra-toggle-wrap">
+          <span>${
+            showExtra
+              ? `✨ Đang hiển thị thêm <strong>${extraList.length}</strong> câu hỏi bổ sung (AI biên soạn)`
+              : `💡 Mục này có thêm <strong>${extraList.length}</strong> câu hỏi bổ sung (AI biên soạn) để luyện sâu hơn`
+          }</span>
+          <button type="button" class="btn-mini ${showExtra ? "active" : ""}" data-sec-extra="${sec.id}">
+            ${showExtra ? "Ẩn câu bổ sung" : `+ Xem ${extraList.length} câu bổ sung`}
+          </button>
+        </div>
+      `
+      : "";
+
+    return `
+      <div class="section-quiz-box ${isCollapsed ? "is-collapsed" : ""}" id="secquiz_${sec.id}">
+        <div class="section-quiz-head">
+          <div class="section-quiz-title-wrap">
+            <span class="section-quiz-title">🧪 Vận dụng ngay (${pdfList.length} câu từ file PDF)</span>
+            <span class="section-quiz-progress ${allDone ? "all-done" : ""}" id="secprog_${sec.id}">
+              ${correctCnt}/${pdfList.length} đúng
+            </span>
+          </div>
+          <div class="section-quiz-controls">
+            <button type="button" class="btn-mini ${mode === "practice" ? "active" : ""}" data-sec-mode="practice" data-sec-id="${sec.id}">✏️ Tự làm</button>
+            <button type="button" class="btn-mini ${mode === "review" ? "active" : ""}" data-sec-mode="review" data-sec-id="${sec.id}">👁️ Hiện đáp án</button>
+            <button type="button" class="btn-mini" data-sec-toggle="${sec.id}">
+              ${isCollapsed ? "▼ Mở câu hỏi" : "▲ Thu gọn"}
+            </button>
+          </div>
+        </div>
+        <div class="section-quiz-body">
+          ${cardsHtml}
+          ${extraBarHtml}
+        </div>
+      </div>
+    `;
+  }
+
+  function updateSectionProgressBadge(sec) {
+    const { pdfList } = getSectionQuestions(sec);
+    const progEl = document.getElementById(`secprog_${sec.id}`);
+    if (!progEl) return;
+    const correctCnt = pdfList.filter((q) => state.answered[q.uid] && state.answered[q.uid].isCorrect).length;
+    progEl.textContent = `${correctCnt}/${pdfList.length} đúng`;
+    progEl.classList.toggle("all-done", pdfList.length > 0 && correctCnt === pdfList.length);
+  }
+
+  function refreshSectionQuizBox(sec) {
+    const box = document.getElementById(`secquiz_${sec.id}`);
+    if (!box) return;
+    const temp = document.createElement("div");
+    temp.innerHTML = buildSectionQuizHtml(sec);
+    const newBox = temp.firstElementChild;
+    box.replaceWith(newBox);
+    bindSectionQuizBox(sec);
+  }
+
+  function bindSectionQuizBox(sec) {
+    const box = document.getElementById(`secquiz_${sec.id}`);
+    if (!box) return;
+
+    const toggleBtn = box.querySelector(`[data-sec-toggle="${sec.id}"]`);
+    if (toggleBtn) {
+      toggleBtn.addEventListener("click", () => {
+        state.sectionCollapsed[sec.id] = !state.sectionCollapsed[sec.id];
+        box.classList.toggle("is-collapsed", Boolean(state.sectionCollapsed[sec.id]));
+        toggleBtn.textContent = state.sectionCollapsed[sec.id] ? "▼ Mở câu hỏi" : "▲ Thu gọn";
+      });
+    }
+
+    box.querySelectorAll(`[data-sec-mode][data-sec-id="${sec.id}"]`).forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.sectionMode[sec.id] = btn.dataset.secMode;
+        state.sectionCollapsed[sec.id] = false;
+        refreshSectionQuizBox(sec);
+      });
+    });
+
+    const extraBtn = box.querySelector(`[data-sec-extra="${sec.id}"]`);
+    if (extraBtn) {
+      extraBtn.addEventListener("click", () => {
+        state.sectionShowExtra[sec.id] = !state.sectionShowExtra[sec.id];
+        refreshSectionQuizBox(sec);
+      });
+    }
+
+    const { activeList } = getSectionQuestions(sec);
+    const idPrefix = `sec_${sec.id}_`;
+    activeList.forEach((q, idx) => {
+      const card = document.getElementById(`${idPrefix}card_${q.uid}`);
+      if (!card) return;
+      bindQuestionCardEvents(
+        card,
+        q,
+        idx + 1,
+        idPrefix,
+        () => state.sectionMode[sec.id] || "practice",
+        () => {
+          renderQuizStats();
+          updateSectionProgressBadge(sec);
+        }
+      );
+    });
   }
 
   function renderTheory() {
@@ -287,6 +425,8 @@
     if (!ch) return;
 
     const chQuizCount = ALL_QUESTIONS.filter((q) => q.chapter === ch.id).length;
+    const chInlinePdfCount = ch.sections.reduce((acc, s) => acc + (s.relatedUids || []).length, 0);
+    const allCollapsed = ch.sections.every((s) => Boolean(state.sectionCollapsed[s.id]));
     const isDone = state.completedChapters.includes(ch.id);
     const prevCh = CHAPTERS.find((c) => c.id === ch.id - 1);
     const nextCh = CHAPTERS.find((c) => c.id === ch.id + 1);
@@ -302,7 +442,10 @@
         <p class="subtitle">${escapeHtml(ch.subtitle)}</p>
         <div class="hero-actions">
           <button class="btn-primary" id="goChapterQuizBtn" type="button">
-            📝 Luyện ${chQuizCount} câu trắc nghiệm ${escapeHtml(ch.code)} →
+            📝 Ngân hàng ${chQuizCount} câu ${escapeHtml(ch.code)} →
+          </button>
+          <button class="btn-secondary" id="toggleAllSecQuizBtn" type="button">
+            ${allCollapsed ? `📂 Mở ${chInlinePdfCount} câu hỏi vận dụng` : `📁 Thu gọn câu hỏi vận dụng (${chInlinePdfCount})`}
           </button>
           <button class="btn-secondary" id="toggleDoneChapterBtn" type="button">
             ${isDone ? "✅ Đã học xong chương này" : "☑️ Đánh dấu đã học xong"}
@@ -320,6 +463,7 @@
             ${escapeHtml(sec.essence)}
           </div>
           ${sec.html}
+          ${buildSectionQuizHtml(sec)}
         </article>
       `
         )
@@ -342,6 +486,16 @@
         </div>
       </div>
     `;
+
+    ch.sections.forEach((sec) => bindSectionQuizBox(sec));
+
+    document.getElementById("toggleAllSecQuizBtn").addEventListener("click", () => {
+      const targetCollapsed = !ch.sections.every((s) => Boolean(state.sectionCollapsed[s.id]));
+      ch.sections.forEach((s) => {
+        state.sectionCollapsed[s.id] = targetCollapsed;
+      });
+      renderTheory();
+    });
 
     document.getElementById("goChapterQuizBtn").addEventListener("click", () => {
       state.filters.chapter = String(ch.id);
@@ -507,7 +661,7 @@
     });
   }
 
-  function buildQuestionCardHtml(q, displayIndex, mode, savedAns, isMock = false) {
+  function buildQuestionCardHtml(q, displayIndex, mode, savedAns, isMock = false, idPrefix = "bank_") {
     const isReview = mode === "review";
     const isBm = state.bookmarks.includes(q.uid);
     const showResult = isReview || (savedAns && !isMock);
@@ -525,7 +679,7 @@
       const val = savedAns ? savedAns.selection || "" : isReview ? q.correct : "";
       bodyInputHtml = `
         <div class="short-input-wrap">
-          <input type="text" class="short-input" data-short="${q.uid}" value="${escapeHtml(val)}" placeholder="Nhập đáp án của bạn..." ${isReview ? "readonly" : ""} />
+          <input type="text" class="short-input" data-short="${idPrefix}${q.uid}" value="${escapeHtml(val)}" placeholder="Nhập đáp án của bạn..." ${isReview ? "readonly" : ""} />
           ${isReview ? `<span class="src-badge src-20252">Đáp án chuẩn: ${escapeHtml(q.correct)}</span>` : ""}
         </div>
       `;
@@ -549,7 +703,7 @@
         }
         bodyInputHtml += `
           <label class="${cls}">
-            <input type="${inputType}" name="q_${q.uid}" value="${i}" ${checked ? "checked" : ""} ${isReview ? "disabled" : ""} />
+            <input type="${inputType}" name="${idPrefix}q_${q.uid}" value="${i}" ${checked ? "checked" : ""} ${isReview ? "disabled" : ""} />
             <span class="opt-letter">${letters[i] || i + 1}.</span>
             <span>${escapeHtml(opt)}</span>
           </label>
@@ -588,7 +742,7 @@
     }
 
     return `
-      <div class="${cardClass}" id="card_${q.uid}" data-uid="${q.uid}">
+      <div class="${cardClass}" id="${idPrefix}card_${q.uid}" data-uid="${q.uid}">
         <div class="q-header">
           <div class="q-tags">
             <span class="q-uid">#${displayIndex} (${escapeHtml(q.uid)})</span>
@@ -619,6 +773,70 @@
     `;
   }
 
+  function bindQuestionCardEvents(cardEl, q, displayIdx, idPrefix, getModeFn, onStateChanged) {
+    if (!cardEl || !q) return;
+    const uid = q.uid;
+
+    function replaceCard() {
+      const temp = document.createElement("div");
+      temp.innerHTML = buildQuestionCardHtml(q, displayIdx, getModeFn(), state.answered[uid], false, idPrefix);
+      const newCard = temp.firstElementChild;
+      cardEl.replaceWith(newCard);
+      bindQuestionCardEvents(newCard, q, displayIdx, idPrefix, getModeFn, onStateChanged);
+    }
+
+    const bm = cardEl.querySelector(".bm-btn");
+    if (bm) {
+      bm.addEventListener("click", () => {
+        if (state.bookmarks.includes(uid)) state.bookmarks = state.bookmarks.filter((x) => x !== uid);
+        else state.bookmarks.push(uid);
+        saveState();
+        replaceCard();
+        if (onStateChanged) onStateChanged();
+      });
+    }
+
+    const retry = cardEl.querySelector(".btn-retry-q");
+    if (retry) {
+      retry.addEventListener("click", () => {
+        delete state.answered[uid];
+        saveState();
+        replaceCard();
+        if (onStateChanged) onStateChanged();
+      });
+    }
+
+    const chk = cardEl.querySelector(".btn-check-q");
+    if (chk) {
+      chk.addEventListener("click", () => {
+        let selection, isCorrect;
+        if (q.type === "short") {
+          const inp = cardEl.querySelector(`input[data-short="${idPrefix}${uid}"]`);
+          selection = inp ? inp.value.trim() : "";
+          if (!selection) {
+            alert("Hãy nhập đáp án trước khi kiểm tra!");
+            return;
+          }
+          isCorrect = checkShortAnswer(selection, q.correct);
+        } else {
+          const checked = Array.from(cardEl.querySelectorAll(`input[name="${idPrefix}q_${uid}"]:checked`)).map((el) =>
+            Number(el.value)
+          );
+          if (!checked.length) {
+            alert("Hãy chọn ít nhất 1 phương án trước khi kiểm tra!");
+            return;
+          }
+          selection = checked;
+          isCorrect = arraysEqual(checked, q.correct);
+        }
+        state.answered[uid] = { selection, isCorrect };
+        saveState();
+        replaceCard();
+        if (onStateChanged) onStateChanged();
+      });
+    }
+  }
+
   function renderQuizBank() {
     renderQuizStats();
     const list = getFilteredQuestions();
@@ -646,121 +864,20 @@
     }
 
     listEl.innerHTML = slice
-      .map((q, idx) => buildQuestionCardHtml(q, start + idx + 1, state.quizMode, state.answered[q.uid], false))
+      .map((q, idx) => buildQuestionCardHtml(q, start + idx + 1, state.quizMode, state.answered[q.uid], false, "bank_"))
       .join("");
 
-    // Bind bookmark, check, retry buttons
-    listEl.querySelectorAll(".bm-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const uid = btn.dataset.bm;
-        if (state.bookmarks.includes(uid)) {
-          state.bookmarks = state.bookmarks.filter((x) => x !== uid);
-        } else {
-          state.bookmarks.push(uid);
-        }
-        saveState();
-        renderQuizBank();
-      });
+    slice.forEach((q, idx) => {
+      const card = document.getElementById(`bank_card_${q.uid}`);
+      bindQuestionCardEvents(
+        card,
+        q,
+        start + idx + 1,
+        "bank_",
+        () => state.quizMode,
+        () => renderQuizStats()
+      );
     });
-
-    listEl.querySelectorAll(".btn-check-q").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const uid = btn.dataset.check;
-        const q = ALL_QUESTIONS.find((x) => x.uid === uid);
-        const card = document.getElementById(`card_${uid}`);
-        if (!q || !card) return;
-
-        let selection, isCorrect;
-        if (q.type === "short") {
-          const inp = card.querySelector(`input[data-short="${uid}"]`);
-          selection = inp ? inp.value.trim() : "";
-          if (!selection) {
-            alert("Hãy nhập đáp án trước khi kiểm tra!");
-            return;
-          }
-          isCorrect = checkShortAnswer(selection, q.correct);
-        } else {
-          const checked = Array.from(card.querySelectorAll(`input[name="q_${uid}"]:checked`)).map((el) =>
-            Number(el.value)
-          );
-          if (!checked.length) {
-            alert("Hãy chọn ít nhất 1 phương án trước khi kiểm tra!");
-            return;
-          }
-          selection = checked;
-          isCorrect = arraysEqual(checked, q.correct);
-        }
-
-        state.answered[uid] = { selection, isCorrect };
-        saveState();
-        // Re-render only this card + stats for crisp UX
-        renderQuizStats();
-        const displayIdx = start + slice.findIndex((x) => x.uid === uid) + 1;
-        const temp = document.createElement("div");
-        temp.innerHTML = buildQuestionCardHtml(q, displayIdx, state.quizMode, state.answered[uid], false);
-        card.replaceWith(temp.firstElementChild);
-        bindSingleCard(uid, start, slice);
-      });
-    });
-
-    listEl.querySelectorAll(".btn-retry-q").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const uid = btn.dataset.retry;
-        delete state.answered[uid];
-        saveState();
-        renderQuizBank();
-      });
-    });
-  }
-
-  function bindSingleCard(uid, start, slice) {
-    const card = document.getElementById(`card_${uid}`);
-    if (!card) return;
-    const bm = card.querySelector(".bm-btn");
-    if (bm) {
-      bm.addEventListener("click", () => {
-        if (state.bookmarks.includes(uid)) state.bookmarks = state.bookmarks.filter((x) => x !== uid);
-        else state.bookmarks.push(uid);
-        saveState();
-        renderQuizBank();
-      });
-    }
-    const retry = card.querySelector(".btn-retry-q");
-    if (retry) {
-      retry.addEventListener("click", () => {
-        delete state.answered[uid];
-        saveState();
-        renderQuizBank();
-      });
-    }
-    const chk = card.querySelector(".btn-check-q");
-    if (chk) {
-      chk.addEventListener("click", () => {
-        const q = ALL_QUESTIONS.find((x) => x.uid === uid);
-        let selection, isCorrect;
-        if (q.type === "short") {
-          const inp = card.querySelector(`input[data-short="${uid}"]`);
-          selection = inp ? inp.value.trim() : "";
-          if (!selection) return;
-          isCorrect = checkShortAnswer(selection, q.correct);
-        } else {
-          const checked = Array.from(card.querySelectorAll(`input[name="q_${uid}"]:checked`)).map((el) =>
-            Number(el.value)
-          );
-          if (!checked.length) return;
-          selection = checked;
-          isCorrect = arraysEqual(checked, q.correct);
-        }
-        state.answered[uid] = { selection, isCorrect };
-        saveState();
-        renderQuizStats();
-        const displayIdx = start + slice.findIndex((x) => x.uid === uid) + 1;
-        const temp = document.createElement("div");
-        temp.innerHTML = buildQuestionCardHtml(q, displayIdx, state.quizMode, state.answered[uid], false);
-        card.replaceWith(temp.firstElementChild);
-        bindSingleCard(uid, start, slice);
-      });
-    }
   }
 
   // ==================== PART 3: MOCK EXAM ====================
@@ -939,18 +1056,18 @@
           const v = mockSession.answers[q.uid];
           if (Array.isArray(v) ? v.length > 0 : String(v || "").trim().length > 0) cls += " filled";
         }
-        return `<button type="button" class="${cls}" data-jump="card_${q.uid}">${i + 1}</button>`;
+        return `<button type="button" class="${cls}" data-jump="mock_card_${q.uid}">${i + 1}</button>`;
       })
       .join("");
 
     const cardsHtml = qs
       .map((q, i) => {
         if (mockSession.submitted) {
-          return buildQuestionCardHtml(q, i + 1, "practice", resultsByUid[q.uid], false);
+          return buildQuestionCardHtml(q, i + 1, "practice", resultsByUid[q.uid], false, "mock_");
         }
         const curSel = mockSession.answers[q.uid];
         const fakeSaved = curSel !== undefined ? { selection: curSel, isCorrect: false } : null;
-        return buildQuestionCardHtml(q, i + 1, "practice", fakeSaved, true);
+        return buildQuestionCardHtml(q, i + 1, "practice", fakeSaved, true, "mock_");
       })
       .join("");
 
@@ -1020,10 +1137,10 @@
     // Track live answers during active mock exam
     if (!mockSession.submitted) {
       qs.forEach((q, idx) => {
-        const card = document.getElementById(`card_${q.uid}`);
+        const card = document.getElementById(`mock_card_${q.uid}`);
         if (!card) return;
         if (q.type === "short") {
-          const inp = card.querySelector(`input[data-short="${q.uid}"]`);
+          const inp = card.querySelector(`input[data-short="mock_${q.uid}"]`);
           if (inp) {
             inp.addEventListener("input", () => {
               mockSession.answers[q.uid] = inp.value;
@@ -1031,14 +1148,29 @@
             });
           }
         } else {
-          card.querySelectorAll(`input[name="q_${q.uid}"]`).forEach((inp) => {
+          card.querySelectorAll(`input[name="mock_q_${q.uid}"]`).forEach((inp) => {
             inp.addEventListener("change", () => {
-              const checked = Array.from(card.querySelectorAll(`input[name="q_${q.uid}"]:checked`)).map((el) =>
+              const checked = Array.from(card.querySelectorAll(`input[name="mock_q_${q.uid}"]:checked`)).map((el) =>
                 Number(el.value)
               );
               mockSession.answers[q.uid] = checked;
               updateMockProgressUI(idx, checked.length > 0);
             });
+          });
+        }
+      });
+    } else {
+      qs.forEach((q, idx) => {
+        const card = document.getElementById(`mock_card_${q.uid}`);
+        if (!card) return;
+        const bm = card.querySelector(".bm-btn");
+        if (bm) {
+          bm.addEventListener("click", () => {
+            if (state.bookmarks.includes(q.uid)) state.bookmarks = state.bookmarks.filter((x) => x !== q.uid);
+            else state.bookmarks.push(q.uid);
+            saveState();
+            bm.classList.toggle("active", state.bookmarks.includes(q.uid));
+            bm.textContent = state.bookmarks.includes(q.uid) ? "⭐ Đã lưu" : "☆ Đánh dấu";
           });
         }
       });

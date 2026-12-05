@@ -683,6 +683,107 @@ th { background: var(--surface-2); font-weight: 700; color: var(--text); }
   border: 1px dashed var(--border); border-radius: var(--radius); color: var(--muted);
 }
 
+/* ==================== INLINE SECTION QUIZ BOX ==================== */
+.toc-q-count {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-left: 4px;
+}
+.section-quiz-box {
+  margin-top: 22px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  overflow: hidden;
+}
+.section-quiz-head {
+  padding: 13px 18px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.section-quiz-box.is-collapsed .section-quiz-head {
+  border-bottom: none;
+}
+.section-quiz-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.section-quiz-title {
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--text);
+}
+.section-quiz-progress {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+.section-quiz-progress.all-done {
+  background: var(--success-soft);
+  color: var(--success);
+}
+.section-quiz-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.btn-mini {
+  padding: 5px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.14s;
+}
+.btn-mini:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.btn-mini.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+.section-quiz-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.section-quiz-box.is-collapsed .section-quiz-body {
+  display: none;
+}
+.section-quiz-body .q-card {
+  box-shadow: none;
+}
+.extra-toggle-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 9px;
+  background: var(--accent-soft);
+  border: 1px dashed rgba(124, 58, 237, 0.4);
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+
 @media (max-width: 960px) {
   .theory-layout { grid-template-columns: 1fr; }
   .theory-sidebar { position: static; max-height: none; }
