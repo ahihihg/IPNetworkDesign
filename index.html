@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Thi Cuối Kỳ — Thiết kế &amp; Triển khai Mạng IP (IT5651)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- TOP NAVIGATION BAR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="brandHome" title="Về đầu trang">
+        <div class="brand-logo">IP</div>
+        <div class="brand-text">
+          <div class="brand-title">Ôn Thi Mạng IP <span class="course-tag">IT5651</span></div>
+          <div class="brand-sub">Thiết kế &amp; Triển khai Mạng IP — Lý thuyết bản chất &amp; Trắc nghiệm</div>
+        </div>
+      </div>
+
+      <nav class="main-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="theory" role="tab" aria-selected="true">
+          <span class="tab-ic">📘</span> Lý thuyết chuyên sâu
+        </button>
+        <button class="tab-btn" data-tab="quiz" role="tab" aria-selected="false">
+          <span class="tab-ic">📝</span> Ngân hàng Trắc nghiệm <span class="tab-count" id="navQuizCount">480</span>
+        </button>
+        <button class="tab-btn accent" id="openMockBtn" type="button">
+          <span class="tab-ic">🎯</span> Thi thử Cuối kỳ
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="resetProgressBtn" title="Xóa tiến độ làm bài đã lưu">🗑️</button>
+        <button class="icon-btn" id="themeToggle" title="Chuyển chế độ Sáng / Tối">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== SECTION 1: THEORY ==================== -->
+  <main id="view-theory" class="view active">
+    <div class="theory-layout">
+      <aside class="theory-sidebar" id="theorySidebar">
+        <div class="sidebar-card">
+          <div class="sidebar-header">
+            <h3>📚 7 Chương Handout</h3>
+            <span class="progress-pill" id="theoryProgressPill">0/7 xong</span>
+          </div>
+          <div class="sidebar-search">
+            <input type="text" id="theorySearch" placeholder="Tìm nhanh khái niệm (VD: OSPF, NAT, DSCP...)" />
+          </div>
+          <div class="chapter-nav" id="chapterNavList"></div>
+          <div class="sidebar-toc-wrap" id="sectionTocWrap">
+            <div class="toc-label">Mục lục chương đang xem</div>
+            <div class="section-toc" id="sectionTocList"></div>
+          </div>
+        </div>
+      </aside>
+
+      <section class="theory-content" id="theoryContent">
+        <!-- Rendered dynamically by app.js -->
+      </section>
+    </div>
+  </main>
+
+  <!-- ==================== SECTION 2: QUIZ BANK ==================== -->
+  <main id="view-quiz" class="view">
+    <div class="quiz-container">
+      <!-- Stats & Legend Strip -->
+      <div class="stats-grid" id="quizStatsGrid"></div>
+
+      <!-- Source Legend Box -->
+      <div class="legend-strip">
+        <span class="legend-title">Chú giải nguồn câu hỏi:</span>
+        <span class="src-badge src-20242">📄 Quiz 20242</span>
+        <span class="src-badge src-20251">📄 Quiz 20251</span>
+        <span class="src-badge src-20252">📄 Quiz 20252</span>
+        <span class="src-badge src-mooc">🎬 Video MOOC</span>
+        <span class="src-badge src-extra">✨ Câu hỏi bổ sung (AI biên soạn)</span>
+        <span class="src-badge src-hot">🔥 Tủ (Lặp ≥2 file)</span>
+        <span class="legend-note">Đã lọc bỏ toàn bộ câu hỏi phần thực hành CLI / netplan / VirtualBox.</span>
+      </div>
+
+      <!-- Filter Toolbar -->
+      <div class="filter-panel">
+        <div class="filter-row">
+          <div class="filter-group">
+            <label for="filterChapter">Chương</label>
+            <select id="filterChapter">
+              <option value="all">Tất cả 7 chương</option>
+              <option value="1">Chương 1: Internet Backbone &amp; IP</option>
+              <option value="2">Chương 2: IGP (RIP &amp; OSPF)</option>
+              <option value="3">Chương 3: Liên kết AS với BGP</option>
+              <option value="4">Chương 4: Private Network, NAT &amp; VPN</option>
+              <option value="5">Chương 5: Dịch vụ IP, Firewall &amp; IDS</option>
+              <option value="6">Chương 6: IP Multicast (IGMP &amp; PIM)</option>
+              <option value="7">Chương 7: IP QoS &amp; MPLS</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filterSource">Nguồn câu hỏi</label>
+            <select id="filterSource">
+              <option value="all">Tất cả nguồn (PDF + Bổ sung)</option>
+              <option value="pdf_only">Chỉ câu gốc trong 4 file PDF</option>
+              <option value="extra_only">✨ Chỉ câu hỏi bổ sung (AI)</option>
+              <option value="hot_only">🔥 Câu tủ (lặp lại ở ≥ 2 file PDF)</option>
+              <option value="IP - quiz thầy Hoàng kì 20242.pdf">📄 IP - quiz thầy Hoàng kì 20242.pdf</option>
+              <option value="IP - quiz thầy Hoàng kì 20251.pdf">📄 IP - quiz thầy Hoàng kì 20251.pdf</option>
+              <option value="IP - quiz thầy Hoàng kì 20252.pdf">📄 IP - quiz thầy Hoàng kì 20252.pdf</option>
+              <option value="IP - quiz trong video MOOC thầy Hoàng.pdf">🎬 IP - quiz trong video MOOC thầy Hoàng.pdf</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filterType">Dạng câu hỏi</label>
+            <select id="filterType">
+              <option value="all">Tất cả dạng</option>
+              <option value="single">Chọn 1 đáp án</option>
+              <option value="multi">Chọn nhiều đáp án</option>
+              <option value="boolean">Đúng / Sai</option>
+              <option value="short">Tính toán / Điền đáp án</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filterStatus">Trạng thái ôn tập</label>
+            <select id="filterStatus">
+              <option value="all">Tất cả</option>
+              <option value="unanswered">Chưa làm</option>
+              <option value="wrong">Làm sai (cần ôn lại)</option>
+              <option value="correct">Đã làm đúng</option>
+              <option value="bookmarked">⭐ Đã đánh dấu</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-row filter-row-bottom">
+          <div class="search-box">
+            <input type="text" id="quizSearch" placeholder="🔍 Tìm theo nội dung, địa chỉ IP, giao thức (VD: 224.0.0.5, summary-LSA, DSCP, #a10979)..." />
+          </div>
+
+          <div class="mode-switch" role="group" aria-label="Chế độ xem">
+            <button class="mode-btn active" data-mode="practice">✏️ Luyện tập</button>
+            <button class="mode-btn" data-mode="review">👁️ Hiện sẵn đáp án</button>
+          </div>
+
+          <button class="btn-secondary" id="shuffleBtn" type="button">🔀 Trộn thứ tự</button>
+        </div>
+      </div>
+
+      <!-- Result Counter + Pagination Top -->
+      <div class="list-meta">
+        <div id="quizMatchInfo">Đang tải...</div>
+        <div class="pagination" id="paginationTop"></div>
+      </div>
+
+      <!-- Questions List -->
+      <div id="questionsList" class="questions-list"></div>
+
+      <!-- Pagination Bottom -->
+      <div class="list-meta bottom-meta">
+        <div id="quizMatchInfoBottom"></div>
+        <div class="pagination" id="paginationBottom"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== SECTION 3: MOCK EXAM VIEW ==================== -->
+  <main id="view-mock" class="view">
+    <div class="mock-container" id="mockContainer"></div>
+  </main>
+
+  <!-- ==================== MOCK EXAM SETUP MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="mockModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2>🎯 Tạo Đề Thi Thử Cuối Kỳ IT5651</h2>
+        <button class="icon-btn" id="closeMockModal" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-row">
+          <label>Số lượng câu hỏi</label>
+          <div class="pill-choices" id="mockCountChoices">
+            <button type="button" class="pill-opt" data-val="20">20 câu (25 phút)</button>
+            <button type="button" class="pill-opt active" data-val="40">40 câu (45 phút)</button>
+            <button type="button" class="pill-opt" data-val="60">60 câu (60 phút)</button>
+          </div>
+        </div>
+        <div class="form-row">
+          <label>Cấu trúc nguồn đề</label>
+          <div class="pill-choices" id="mockSourceChoices">
+            <button type="button" class="pill-opt active" data-val="mix">Trộn 75% PDF gốc + 25% Câu bổ sung</button>
+            <button type="button" class="pill-opt" data-val="pdf">100% Câu gốc trong 4 file PDF</button>
+            <button type="button" class="pill-opt" data-val="hot">Ưu tiên Câu tủ (lặp ≥2 file PDF)</button>
+            <button type="button" class="pill-opt" data-val="extra">100% Câu hỏi bổ sung (AI)</button>
+          </div>
+        </div>
+        <div class="form-row">
+          <label>Phạm vi chương</label>
+          <div class="ch-checkboxes" id="mockChapterChecks">
+            <label><input type="checkbox" value="1" checked /> Ch.1 Backbone &amp; IP</label>
+            <label><input type="checkbox" value="2" checked /> Ch.2 RIP &amp; OSPF</label>
+            <label><input type="checkbox" value="3" checked /> Ch.3 BGP</label>
+            <label><input type="checkbox" value="4" checked /> Ch.4 Private Net &amp; VPN</label>
+            <label><input type="checkbox" value="5" checked /> Ch.5 Services &amp; Firewall</label>
+            <label><input type="checkbox" value="6" checked /> Ch.6 Multicast</label>
+            <label><input type="checkbox" value="7" checked /> Ch.7 QoS &amp; MPLS</label>
+          </div>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn-secondary" id="cancelMockBtn" type="button">Hủy</button>
+        <button class="btn-primary" id="startMockBtn" type="button">🚀 Bắt đầu làm bài</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- DATA SCRIPTS (Offline compatible without CORS!) -->
+  <script src="data/theory_ch1_3.js"></script>
+  <script src="data/theory_ch4_5.js"></script>
+  <script src="data/theory_ch6_7.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
