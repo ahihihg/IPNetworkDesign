@@ -15,7 +15,7 @@ window.THEORY_CHAPTERS.push(
         id: "c6-basics",
         title: "1. Bản chất IP Multicast, Địa chỉ Class D & Bảng địa chỉ Link-Local",
         essence: "Thay vì máy chủ phát IPTV phải nhân bản gửi N luồng Unicast giống hệt nhau gây nghẽn cổ chai, Multicast chỉ gửi 1 gói tin IP duy nhất có địa chỉ đích thuộc lớp D (đại diện cho một NHÓM máy nhận), rồi các router trung gian tự động nhân bản (duplicate) tại các điểm phân nhánh trên cây phân phối!",
-        relatedUids: ["Q-347", "Q-348", "Q-349", "Q-350", "Q-352", "Q-353", "Q-354", "Q-355", "Q-356", "Q-370", "Q-381"],
+        relatedUids: ["Q-229", "Q-230", "Q-231", "Q-232", "Q-234", "Q-235", "Q-236", "Q-237", "Q-238", "Q-252", "Q-251"],
         relatedExtraUids: ["EXT-051", "EXT-052"],
         html: `
           <ul>
@@ -52,7 +52,7 @@ window.THEORY_CHAPTERS.push(
         id: "c6-mroute",
         title: "2. Xử lý bảng Multicast Routing (mroute) & Static Multicast",
         essence: "Khác với định tuyến Unicast chỉ tra mỗi địa chỉ ĐÍCH (Destination IP), router chuyển tiếp gói Multicast dựa trên bảng mroute bằng cách đối chiếu ĐỒNG THỜI cả địa chỉ Nguồn (Source), địa chỉ Nhóm Đích (Group), và đúng Cổng Đầu Vào (Input Interface) — đảm bảo không bao giờ lặp vòng!",
-        relatedUids: ["Q-346", "Q-351", "Q-367", "Q-368", "Q-383", "Q-386"],
+        relatedUids: ["Q-228", "Q-233", "Q-249", "Q-250", "Q-256"],
         relatedExtraUids: [],
         html: `
           <ul>
@@ -83,7 +83,7 @@ window.THEORY_CHAPTERS.push(
         id: "c6-igmp",
         title: "3. Giao thức IGMPv3 (RFC 3376) — Query, Report, Chế độ INCLUDE/EXCLUDE & Log tcpdump",
         essence: "IGMP (chạy trực tiếp trên IP với Protocol Number = 2; tương đương trên IPv6 là MLD) hoạt động trên liên kết cục bộ giữa trạm làm việc và First-Hop Router (thậm chí giữa router downstream và upstream) để đăng ký nghe hoặc rời nhóm multicast. IGMPv3 gửi mọi Report tới 224.0.0.22, quản lý thành viên bằng 2 chế độ INCLUDE/EXCLUDE và dùng Report thay đổi trạng thái thay cho gói Leave riêng!",
-        relatedUids: ["Q-357", "Q-358", "Q-359", "Q-371", "Q-372", "Q-375", "Q-376", "Q-377", "Q-379"],
+        relatedUids: ["Q-239", "Q-240", "Q-241", "Q-253", "Q-254", "Q-257", "Q-258", "Q-259", "Q-260"],
         relatedExtraUids: ["EXT-057", "EXT-058"],
         html: `
           <ul>
@@ -129,7 +129,7 @@ window.THEORY_CHAPTERS.push(
         id: "c6-trees",
         title: "4. Thuật toán dựng cây Multicast (RPB, CBT) & Source-Based vs. Shared Tree",
         essence: "Cây Multicast phải không có chu trình với Nguồn là gốc và Trạm nhận là lá. Thay vì phát tràn (Flooding) hay dùng chung 1 cây khung (Spanning Tree gây nghẽn cổ chai), Internet phát triển 2 họ cây chính: Source-Based Tree tối ưu đường đi nhưng tốn bộ nhớ O(S × G), và Shared Tree gom chung về một điểm hẹn RP giảm bộ nhớ xuống O(G).",
-        relatedUids: ["Q-363"],
+        relatedUids: ["Q-245"],
         relatedExtraUids: ["EXT-053", "EXT-060"],
         html: `
           <div class="table-wrap">
@@ -148,7 +148,7 @@ window.THEORY_CHAPTERS.push(
         id: "c6-pim",
         title: "5. Giao thức PIM (Protocol-Independent Multicast): DM, SM & SSM",
         essence: "PIM thống trị mạng IP thực tế vì nó HOÀN TOÀN ĐỘC LẬP với các giao thức định tuyến Unicast (RIP, OSPF, BGP, Static) — PIM không tự chạy thuật toán tìm đường mới mà dùng luôn bảng Unicast FIB có sẵn kết hợp cơ chế RPF (Reverse Path Forwarding) để dựng cây multicast xuyên qua nhiều AS!",
-        relatedUids: ["Q-360", "Q-361", "Q-362", "Q-364", "Q-365", "Q-366", "Q-373"],
+        relatedUids: ["Q-242", "Q-243", "Q-244", "Q-246", "Q-247", "Q-248", "Q-255"],
         relatedExtraUids: ["EXT-054", "EXT-055", "EXT-056", "EXT-059"],
         html: `
           <p>Các router PIM thiết lập quan hệ láng giềng bằng thông điệp <strong><code>PIM Hello</code></strong> (gửi tới <code>224.0.0.13</code>) và chia thành 3 chế độ:</p>
@@ -202,7 +202,7 @@ window.THEORY_CHAPTERS.push(
         id: "c7-qos-basics",
         title: "1. Bản chất IP QoS, 3 Chỉ số đo lường, VoIP & 'Huyền thoại băng thông'",
         essence: "Mạng IP truyền thống theo mô hình Best-Effort ('tới đâu hay tới đó') làm các dịch vụ thời gian thực (VoIP, họp trực tuyến) bị rớt/giật khi đông người truy nhập. QoS KHÔNG tạo ra thêm băng thông vật lý, mà cung cấp các mức độ ổn định riêng biệt cho từng loại lưu lượng (phân loại → ưu tiên → kiểm soát hàng đợi).",
-        relatedUids: ["Q-391", "Q-392", "Q-395", "Q-396", "Q-398", "Q-400", "Q-401", "Q-403", "Q-405"],
+        relatedUids: ["Q-262", "Q-263", "Q-266", "Q-267", "Q-269", "Q-271", "Q-272", "Q-274", "Q-276"],
         relatedExtraUids: [],
         html: `
           <ul>
@@ -232,7 +232,7 @@ window.THEORY_CHAPTERS.push(
         id: "c7-intserv",
         title: "2. Mô hình IntServ (RFC 1633) & Giao thức RSVP (4 Module & 3 kiểu FF/SE/WF)",
         essence: "IntServ có tham vọng cung cấp mức đảm bảo QoS cao nhất (Hard QoS) bằng cách đặt trước tài nguyên dọc đường cho TỪNG luồng riêng lẻ (per-flow). Tuy nhiên, việc ép mọi Core Router phải lưu hàng triệu trạng thái per-flow và chạy báo hiệu RSVP đã khiến IntServ thất bại về khả năng mở rộng (Scalability).",
-        relatedUids: ["Q-397", "Q-399", "Q-407", "Q-408", "Q-409", "Q-410"],
+        relatedUids: ["Q-268", "Q-270", "Q-278", "Q-279", "Q-280", "Q-281"],
         relatedExtraUids: ["EXT-061", "EXT-062", "EXT-063"],
         html: `
           <h4>A. 4 Module bắt buộc trên mỗi Router IntServ (hay hỏi điền từ!)</h4>
@@ -261,7 +261,7 @@ window.THEORY_CHAPTERS.push(
         id: "c7-diffserv-tc",
         title: "3. Mô hình DiffServ (DSCP, PHB) & Linux Traffic Control (TC / Token Bucket)",
         essence: "DiffServ là mô hình QoS phổ biến nhất hiện nay vì khắc phục hoàn toàn điểm yếu của IntServ: nó BỎ RSVP và trạng thái per-flow nặng nề, chỉ giữ lại Classifier và Scheduler, dùng 6 bit DSCP trong byte ToS của gói IPv4 để chia thành 2^6 = 64 nhóm dịch vụ và xử lý độc lập tại từng hop (PHB — Per-Hop Behavior)!",
-        relatedUids: ["Q-390", "Q-393", "Q-394", "Q-402", "Q-404", "Q-406"],
+        relatedUids: ["Q-261", "Q-264", "Q-265", "Q-273", "Q-275", "Q-277"],
         relatedExtraUids: ["EXT-064", "EXT-065", "EXT-066"],
         html: `
           <h4>A. Tiến hóa byte ToS (8 bit) → DSCP (6 bit) &amp; 4 nhóm PHB chuẩn</h4>
@@ -300,7 +300,7 @@ window.THEORY_CHAPTERS.push(
         id: "c7-mpls-ldp",
         title: "4. MPLS (Tầng 2.5), Giao thức LDP & Ứng dụng MPLS VPN / MPLS-DiffServ",
         essence: "MPLS tăng tốc chuyển tiếp lõi mạng bằng cách đưa cơ chế tra nhãn độ dài cố định của tầng 2 lên tầng 3: gói IP chỉ bị phân loại FEC đúng 1 lần tại biên vào (Ingress LER) để gắn nhãn 32-bit; toàn bộ router lõi (LSR) chỉ đổi nhãn (Swap) trong bảng LFIB mà không cần vét cạn Longest Prefix Match trên IP Header!",
-        relatedUids: ["Q-396"],
+        relatedUids: ["Q-267"],
         relatedExtraUids: ["EXT-067", "EXT-068", "EXT-069", "EXT-070"],
         html: `
           <h4>A. Kiến trúc MPLS &amp; Cấu trúc MPLS Header (Tầng 2.5 — Ethertype <code>0x8847</code>)</h4>

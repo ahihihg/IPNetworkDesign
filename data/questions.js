@@ -1,4 +1,4 @@
-// Auto-generated IT5651 Question Bank (410 PDF questions + 70 extra practice MCQs)
+// Auto-generated IT5651 Question Bank (281 PDF questions + 70 extra practice MCQs)
 window.QUESTIONS_DATA = [
   {
     "uid": "Q-001",
@@ -229,7 +229,8 @@ window.QUESTIONS_DATA = [
     "orig_ids": [
       "#4725b2",
       "#f5a847",
-      "hw1_2_p109_c8"
+      "hw1_2_p109_c8",
+      "#9ff26d"
     ],
     "chapter": 1,
     "type": "multi",
@@ -247,6 +248,7 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
@@ -257,7 +259,8 @@ window.QUESTIONS_DATA = [
     "orig_ids": [
       "#11b12c",
       "#a10979",
-      "#c11b12"
+      "#c11b12",
+      "hw1_3_p115_c14"
     ],
     "chapter": 1,
     "type": "multi",
@@ -278,7 +281,8 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
-      "IP - quiz thầy Hoàng kì 20252.pdf"
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Địa chỉ đích 192.168.128.100 nằm trong phạm vi của: 192.168.0.0/16 (luật 1), 192.168.128.0/24 (luật 2), 192.168.128.0/25 (luật 3, chứa .0–.127) và 192.168.128.64/26 (luật 5, chứa .64–.127). Luật 4 (.128–.255) không chứa .100."
@@ -287,7 +291,8 @@ window.QUESTIONS_DATA = [
     "uid": "Q-011",
     "orig_ids": [
       "#106157",
-      "#fb2805"
+      "#fb2805",
+      "hw1_3_p116_c16"
     ],
     "chapter": 1,
     "type": "multi",
@@ -305,7 +310,8 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
-      "IP - quiz thầy Hoàng kì 20252.pdf"
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Hai subnet liền kề 192.168.128.0/25 (.0–.127) và 192.168.128.128/25 (.128–.255) cùng đi qua R3 nên có thể gộp thành 192.168.128.0/24 (chính xác nhất) hoặc 192.168.0.0/16 (bao trùm rộng hơn nếu không gây xung đột)."
@@ -313,7 +319,9 @@ window.QUESTIONS_DATA = [
   {
     "uid": "Q-012",
     "orig_ids": [
-      "#51297b"
+      "#51297b",
+      "#1ab5dc",
+      "hw1_2_p109_c9"
     ],
     "chapter": 1,
     "type": "boolean",
@@ -327,7 +335,9 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Sai**."
@@ -336,7 +346,9 @@ window.QUESTIONS_DATA = [
     "uid": "Q-013",
     "orig_ids": [
       "#449c42",
-      "#c449c4"
+      "#c449c4",
+      "#3165f0",
+      "hw1_2_p110_c10"
     ],
     "chapter": 1,
     "type": "multi",
@@ -353,7 +365,9 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **máy A, B có default gateway là R1; router R2 có default gateway là R1**."
@@ -362,7 +376,9 @@ window.QUESTIONS_DATA = [
     "uid": "Q-014",
     "orig_ids": [
       "#23231b",
-      "#31bb5f"
+      "#31bb5f",
+      "#913727",
+      "hw1_2_p111_c11"
     ],
     "chapter": 1,
     "type": "multi",
@@ -385,7 +401,9 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **thêm vào bảng routing của R1 đường đi đến mạng 192.168.3.0; thêm vào bảng routing của R2 đường đi đến mạng 192.168.3.0; thêm vào bảng routing của R3 đường đi đến mạng 192.168.1.0**."
@@ -394,10 +412,12 @@ window.QUESTIONS_DATA = [
     "uid": "Q-015",
     "orig_ids": [
       "#85b445",
-      "#a85b44"
+      "#a85b44",
+      "#0e4b33",
+      "hw1_3_p115_c15"
     ],
     "chapter": 1,
-    "type": "multi",
+    "type": "single",
     "question": "Thiết lập hệ thống kết nối liên mạng như sau: đường kết nối từ H1 đến H2 và H3 đi qua 3 router trung gian R1, R2 và R3. H2 và H3 là 2 host kết với R3. Sơ đồ mạng được mô tả như bên dưới:\n                                           /---- H2 (192.168.128.100/25)\nH1 (192.168.1.100/24) ---- R1 ---- R2 --- [R3]\n                                           \\---- H3 (192.168.128.200/25)\n\nCấu hình static routing trên R1 như sau (network >> next hop):\n1. 192.168.0.0/16 >> R2\n2. 192.168.128.0/24 >> R2\n3. 192.168.128.100/25 >> R2\n4. 192.168.128.200/25 >> R2\n5. 192.168.128.64/26 >> R2\n\nThực hiện ping từ H1 đến H2, R1 sử dụng luật nào trong routing table để chuyển tiếp gói tin?",
     "options": [
       "1",
@@ -411,15 +431,18 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **5**."
+    "explanation": "Theo quy tắc Longest Prefix Match (khớp tiền tố dài nhất), địa chỉ 192.168.128.100 khớp với /16, /24, /25 (.0–.127) và /26 (.64–.127). Luật /26 có độ dài tiền tố lớn nhất nên được router chọn để chuyển tiếp."
   },
   {
     "uid": "Q-016",
     "orig_ids": [
-      "#f6ea4f"
+      "#f6ea4f",
+      "hw1_3_p116_c17"
     ],
     "chapter": 1,
     "type": "multi",
@@ -435,7 +458,8 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **R1 và R2 cùng vận hành routing với cơ chế classless**."
@@ -444,7 +468,11 @@ window.QUESTIONS_DATA = [
     "uid": "Q-017",
     "orig_ids": [
       "#3c8ebc-a",
-      "#83c8eb-a"
+      "#83c8eb-a",
+      "#2f3116-a",
+      "#897dfd-a",
+      "#8f9897-a",
+      "hw1_4_p118_c18a"
     ],
     "chapter": 1,
     "type": "boolean",
@@ -458,7 +486,9 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
@@ -467,7 +497,11 @@ window.QUESTIONS_DATA = [
     "uid": "Q-018",
     "orig_ids": [
       "#5845d5",
-      "#95845d"
+      "#95845d",
+      "#525989",
+      "#3374bc",
+      "#374bc0",
+      "hw1_4_p119_c19"
     ],
     "chapter": 1,
     "type": "multi",
@@ -485,7 +519,9 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
@@ -493,123 +529,12 @@ window.QUESTIONS_DATA = [
   {
     "uid": "Q-019",
     "orig_ids": [
-      "#913727",
-      "hw1_2_p111_c11"
-    ],
-    "chapter": 1,
-    "type": "multi",
-    "question": "Cho sơ đồ mạng (192.168.1.0/24: A, B, R1, R2; 192.168.2.0/24: R2, R3; 192.168.3.0/24: R3, X). Các trạm A và B được cấu hình default gateway là R1 để có thể kết nối Internet thông qua router R1. Để ping được từ A đến X, mức độ tối thiểu cần thêm vào các bảng routing trên từng router như thế nào?",
-    "options": [
-      "Thêm vào bảng routing của R1 đường đi đến mạng 192.168.1.0.",
-      "Thêm vào bảng routing của R1 đường đi đến mạng 192.168.2.0.",
-      "Thêm vào bảng routing của R1 đường đi đến mạng 192.168.3.0.",
-      "Thêm vào bảng routing của R2 đường đi đến mạng 192.168.1.0.",
-      "Thêm vào bảng routing của R2 đường đi đến mạng 192.168.2.0.",
-      "Thêm vào bảng routing của R2 đường đi đến mạng 192.168.3.0.",
-      "Thêm vào bảng routing của R3 đường đi đến mạng 192.168.1.0.",
-      "Thêm vào bảng routing của R3 đường đi đến mạng 192.168.2.0.",
-      "Thêm vào bảng routing của R3 đường đi đến mạng 192.168.3.0."
-    ],
-    "correct": [
-      2,
-      5,
-      6
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf",
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Thêm vào bảng routing của R1 đường đi đến mạng 192.168.3.0.; Thêm vào bảng routing của R2 đường đi đến mạng 192.168.3.0.; Thêm vào bảng routing của R3 đường đi đến mạng 192.168.1.0.**."
-  },
-  {
-    "uid": "Q-020",
-    "orig_ids": [
-      "#83c8eb-b"
-    ],
-    "chapter": 1,
-    "type": "boolean",
-    "question": "[Cùng sơ đồ và kết quả ping 203.162.0.11 từ Host 10.0.0.100/24 qua G1 10.0.0.1/24 đến G2 10.0.0.2/24 -> Network X ở câu #83c8eb]\nCâu hỏi (b): Gói tin số 1 trong hình vẽ là ICMP Echo Request có địa chỉ nguồn là 10.0.0.100 và đích là 203.162.0.11",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Đúng**."
-  },
-  {
-    "uid": "Q-021",
-    "orig_ids": [
-      "#83c8eb-c"
-    ],
-    "chapter": 1,
-    "type": "boolean",
-    "question": "[Cùng sơ đồ và kết quả ping 203.162.0.11 từ Host 10.0.0.100/24 qua G1 10.0.0.1/24 đến G2 10.0.0.2/24 -> Network X ở câu #83c8eb]\nCâu hỏi (c): Các địa chỉ IP và dữ liệu trong gói tin số 4 và gói tin số 1 là giống nhau",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Đúng**."
-  },
-  {
-    "uid": "Q-022",
-    "orig_ids": [
-      "#83c8eb-d"
-    ],
-    "chapter": 1,
-    "type": "boolean",
-    "question": "[Cùng sơ đồ và kết quả ping 203.162.0.11 từ Host 10.0.0.100/24 qua G1 10.0.0.1/24 đến G2 10.0.0.2/24 -> Network X ở câu #83c8eb]\nCâu hỏi (d): Gói tin ICMP Echo Reply không được thể hiện trên hình vẽ",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Đúng**."
-  },
-  {
-    "uid": "Q-023",
-    "orig_ids": [
-      "#83c8eb-e"
-    ],
-    "chapter": 1,
-    "type": "boolean",
-    "question": "[Cùng sơ đồ và kết quả ping 203.162.0.11 từ Host 10.0.0.100/24 qua G1 10.0.0.1/24 đến G2 10.0.0.2/24 -> Network X ở câu #83c8eb]\nCâu hỏi (e): ICMP Redirect thông báo đang có hiện tượng routing đi vòng. Để loại bỏ tình huống này, cần thêm một gateway nữa vào routing table của máy Host",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-024",
-    "orig_ids": [
-      "#3c8ebc-b"
+      "#3c8ebc-b",
+      "#83c8eb-b",
+      "#2f3116-b",
+      "#897dfd-b",
+      "#8f9897-b",
+      "hw1_4_p118_c18b"
     ],
     "chapter": 1,
     "type": "boolean",
@@ -622,15 +547,23 @@ window.QUESTIONS_DATA = [
       0
     ],
     "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
+      "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
   },
   {
-    "uid": "Q-025",
+    "uid": "Q-020",
     "orig_ids": [
-      "#3c8ebc-c"
+      "#3c8ebc-c",
+      "#83c8eb-c",
+      "#2f3116-c",
+      "#897dfd-c",
+      "#8f9897-c",
+      "hw1_4_p118_c18c"
     ],
     "chapter": 1,
     "type": "boolean",
@@ -643,15 +576,23 @@ window.QUESTIONS_DATA = [
       0
     ],
     "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
+      "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
   },
   {
-    "uid": "Q-026",
+    "uid": "Q-021",
     "orig_ids": [
-      "#3c8ebc-d"
+      "#3c8ebc-d",
+      "#83c8eb-d",
+      "#2f3116-d",
+      "#897dfd-d",
+      "#8f9897-d",
+      "hw1_4_p118_c18d"
     ],
     "chapter": 1,
     "type": "boolean",
@@ -664,15 +605,23 @@ window.QUESTIONS_DATA = [
       0
     ],
     "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
+      "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
   },
   {
-    "uid": "Q-027",
+    "uid": "Q-022",
     "orig_ids": [
-      "#3c8ebc-e"
+      "#3c8ebc-e",
+      "#83c8eb-e",
+      "#2f3116-e",
+      "#897dfd-e",
+      "#8f9897-e",
+      "hw1_4_p118_c18e"
     ],
     "chapter": 1,
     "type": "boolean",
@@ -685,15 +634,19 @@ window.QUESTIONS_DATA = [
       0
     ],
     "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
+      "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
   },
   {
-    "uid": "Q-028",
+    "uid": "Q-023",
     "orig_ids": [
-      "#c4e6c2"
+      "#c4e6c2",
+      "#dfee48"
     ],
     "chapter": 1,
     "type": "multi",
@@ -710,13 +663,14 @@ window.QUESTIONS_DATA = [
       4
     ],
     "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
+      "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **bảng routing của R1 có prefix LAN2 (192.168.2.0/24) với next hop chính là R2; bảng routing của R1 có prefix LAN3 (192.168.3.0/24) với next hop là R2**."
   },
   {
-    "uid": "Q-029",
+    "uid": "Q-024",
     "orig_ids": [
       "#299297"
     ],
@@ -737,255 +691,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Hai địa chỉ có cùng giá trị IP nhưng khác độ dài mặt nạ mạng (/28 có bước nhảy 16: .192–.207; /30 có bước nhảy 4: .196–.199) nên có Net ID khác nhau (.192 vs .196), không nằm chung một mạng."
   },
   {
-    "uid": "Q-030",
-    "orig_ids": [
-      "#2f3116-a"
-    ],
-    "chapter": 1,
-    "type": "boolean",
-    "question": "Cho sơ đồ ICMP Redirect: Host (10.0.0.100/24, default gateway 10.0.0.1) nối qua Switch tới G1 (10.0.0.1/24) và G2 (10.0.0.2/24 nối Network X). G1 có static route tới Network X qua 10.0.0.2. Host chạy `ping 203.162.0.11` nhận thông báo `From 10.0.0.1: icmp_seq=1 Redirect Host (New nexthop: a.b.c.d)`. Nhận định (a): Giá trị của a.b.c.d là 10.0.0.1.",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-031",
-    "orig_ids": [
-      "#2f3116-b"
-    ],
-    "chapter": 1,
-    "type": "boolean",
-    "question": "Trong sơ đồ ICMP Redirect (Host 10.0.0.100/24 ping 203.162.0.11 qua G1 10.0.0.1 -> G2 10.0.0.2), nhận định (b): Gói tin số 1 (từ Host lên G1) là ICMP Echo Request có địa chỉ nguồn là 10.0.0.100 và đích là 203.162.0.11.",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-032",
-    "orig_ids": [
-      "#2f3116-c"
-    ],
-    "chapter": 1,
-    "type": "boolean",
-    "question": "Trong sơ đồ ICMP Redirect (gói số 1 từ Host -> G1, gói số 4 từ G1 chuyển tiếp sang G2), nhận định (c): Các địa chỉ IP và dữ liệu trong gói tin số 4 và gói tin số 1 là giống nhau.",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-033",
-    "orig_ids": [
-      "#2f3116-d"
-    ],
-    "chapter": 1,
-    "type": "boolean",
-    "question": "Trong sơ đồ ICMP Redirect minh họa 4 bước (1: DATA Host->G1, 2: G1 tra bảng định tuyến, 3: G1 gửi ICMP Redirect cho Host, 4: G1 đẩy DATA sang G2), nhận định (d): Gói tin ICMP Echo Reply không được thể hiện trên hình vẽ.",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-034",
-    "orig_ids": [
-      "#2f3116-e"
-    ],
-    "chapter": 1,
-    "type": "boolean",
-    "question": "Trong sơ đồ ICMP Redirect (Host 10.0.0.100 -> G1 10.0.0.1 -> G2 10.0.0.2 -> Network X), nhận định (e): ICMP Redirect thông báo đang có hiện tượng routing đi vòng. Để loại bỏ tình huống này, cần thêm một gateway nữa vào routing table của máy Host.",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-035",
-    "orig_ids": [
-      "#525989"
-    ],
-    "chapter": 1,
-    "type": "multi",
-    "question": "Trong tình huống ICMP Redirect (Host 10.0.0.100 có default gateway G1 10.0.0.1; G1 có route tới Network X qua G2 10.0.0.2 cùng mạng 10.0.0.0/24; G1 gửi ICMP Redirect về Host và vẫn chuyển tiếp gói tin tới G2), hãy chọn các nhận định đúng:",
-    "options": [
-      "quá trình routing vòng vẫn tiếp diễn nhưng gói tin vẫn gửi đến đích",
-      "Gói tin trả lời từ Network X về máy Host, đi qua G2 và vòng qua G1 rồi mới đến máy Host",
-      "Máy Host gửi gói tin đến Network X phải chuyển tiếp qua G1 vì tại máy Host khai báo G1 là default gateway",
-      "G1 xác định next hop cho gói tin gửi đến Network X là G2 vì nó được khai báo trong bảng routing của G1"
-    ],
-    "correct": [
-      0,
-      2,
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-036",
-    "orig_ids": [
-      "#9ff26d"
-    ],
-    "chapter": 1,
-    "type": "multi",
-    "question": "Hệ thống mạng giả lập gồm LAN1 (192.168.1.0/24) chứa A (.1.20, GW .1.1), B (.1.21, GW .1.1), R1 (.1.1 & 10.0.2.15 nối Internet qua Host 10.0.2.2), R2 (.1.2 & .2.1 nối LAN2 192.168.2.0/24), R3 (.2.2 & .3.1 nối LAN3 192.168.3.0/24) chứa X (.3.20, GW .3.1). Toàn bộ các trạm kết nối được với nhau và Internet qua R1. Chọn những nhận định đúng:",
-    "options": [
-      "máy A chạy \"tracepath\" đến Google (8.8.8.8) thì dòng kết quả đầu tiên là default gateway của máy A",
-      "máy X chạy \"tracepath\" đến Google (8.8.8.8) thì dòng kết quả đầu tiên là router R1",
-      "máy A chạy \"tracepath\" đến máy X thì dòng kết quả đầu tiên là router R1",
-      "máy A chạy \"tracepath\" đến máy X thì dòng kết quả đầu tiên là router R2"
-    ],
-    "correct": [
-      0,
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **máy A chạy \"tracepath\" đến Google (8.8.8.8) thì dòng kết quả đầu tiên là default gateway của máy A; máy A chạy \"tracepath\" đến máy X thì dòng kết quả đầu tiên là router R1**."
-  },
-  {
-    "uid": "Q-037",
-    "orig_ids": [
-      "#3165f0"
-    ],
-    "chapter": 1,
-    "type": "multi",
-    "question": "Trong hệ thống LAN1 (A, B, R1, R2) - LAN2 (R2, R3) - LAN3 (R3, X) được cấu hình để toàn bộ các trạm kết nối Internet qua R1, thiết lập default gateway cho các trạm và các router trong hệ thống như thế nào?",
-    "options": [
-      "máy A, B có default gateway là R1",
-      "router R2 có default gateway là R1",
-      "router R3 có default gateway là R1",
-      "máy X có default gateway là R1"
-    ],
-    "correct": [
-      0,
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **máy A, B có default gateway là R1; router R2 có default gateway là R1**."
-  },
-  {
-    "uid": "Q-038",
-    "orig_ids": [
-      "#1ab5dc"
-    ],
-    "chapter": 1,
-    "type": "boolean",
-    "question": "Trong hệ thống LAN1 (192.168.1.0/24 có A, B, R1 nối Internet, R2 nối LAN2-R3-LAN3), để các trạm A và B kết nối được Internet thì bắt buộc cần cấu hình R1 là default gateway của mạng 192.168.1.0/24. Nhận định là đúng hay sai?",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Sai**."
-  },
-  {
-    "uid": "Q-039",
-    "orig_ids": [
-      "#0e4b33"
-    ],
-    "chapter": 1,
-    "type": "single",
-    "question": "Sơ đồ: H1 (192.168.1.100/24) ---- R1 ---- R2 --- [R3] nối H2 (192.168.128.100/25) và H3 (192.168.128.200/25).\nRouting table trên R1:\n1. 192.168.0.0/16 - next hop: R2\n2. 192.168.128.0/24 - next hop: R2\n3. 192.168.128.100/25 - next hop: R2\n4. 192.168.128.200/25 - next hop: R2\n5. 192.168.128.64/26 - next hop: R2\nThực hiện ping từ H1 đến H2, R1 quyết định sử dụng luật nào trong routing table để chuyển tiếp gói tin?",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
-    "correct": [
-      4
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Theo quy tắc Longest Prefix Match (khớp tiền tố dài nhất), địa chỉ 192.168.128.100 khớp với /16, /24, /25 (.0–.127) và /26 (.64–.127). Luật /26 có độ dài tiền tố lớn nhất nên được router chọn để chuyển tiếp."
-  },
-  {
-    "uid": "Q-040",
-    "orig_ids": [
-      "#dfee48"
-    ],
-    "chapter": 1,
-    "type": "multi",
-    "question": "Hệ thống LAN1 (192.168.1.0/24) - R2 - LAN2 (192.168.2.0/24) - R3 - LAN3 (192.168.3.0/24), R1 nối LAN1 và mạng NAT 10.0.2.0/24 tới máy host để ra Internet. Hãy cho biết những nhận định nào sau đây là đúng?",
-    "options": [
-      "bảng routing của R1 có prefix LAN1 (192.168.1.0/24) với next hop chính là R1",
-      "bảng routing của R1 có prefix mạng NAT (10.0.2.0/24) với next hop là máy host",
-      "bảng routing của R1 có prefix LAN2 (192.168.2.0/24) với next hop chính là R2",
-      "bảng routing của R1 có prefix LAN3 (192.168.3.0/24) với next hop là R3",
-      "bảng routing của R1 có prefix LAN3 (192.168.3.0/24) với next hop là R2"
-    ],
-    "correct": [
-      2,
-      4
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **bảng routing của R1 có prefix LAN2 (192.168.2.0/24) với next hop chính là R2; bảng routing của R1 có prefix LAN3 (192.168.3.0/24) với next hop là R2**."
-  },
-  {
-    "uid": "Q-041",
+    "uid": "Q-025",
     "orig_ids": [
       "mooc_p004_q1"
     ],
@@ -1008,7 +714,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Các công ty hạ tầng kết nối mua lưu lượng kết nối (traffic) từ hạ tầng cấp dưới và bán cho hạ tầng cấp trên.**."
   },
   {
-    "uid": "Q-042",
+    "uid": "Q-026",
     "orig_ids": [
       "mooc_p004_q2"
     ],
@@ -1029,7 +735,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Sai**."
   },
   {
-    "uid": "Q-043",
+    "uid": "Q-027",
     "orig_ids": [
       "mooc_p006_c1"
     ],
@@ -1045,7 +751,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **hop**."
   },
   {
-    "uid": "Q-044",
+    "uid": "Q-028",
     "orig_ids": [
       "mooc_p006_c2"
     ],
@@ -1066,7 +772,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Đúng**."
   },
   {
-    "uid": "Q-045",
+    "uid": "Q-029",
     "orig_ids": [
       "mooc_p006_c3"
     ],
@@ -1091,150 +797,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Bảng định tuyến được sử dụng để tra cứu bước chuyển tiếp theo cho gói tin IP. Như vậy TẤT CẢ các đường đi có thể của gói tin IP trên mạng Internet đều phải được có mặt trong bảng định tuyến của router.; Việc liệt kê tất cả đường đi có thể trên mạng Internet (đến từng địa chỉ đích) cho từng router khiến router trở nên quá tải trong xử lý, và đây là điểm nghẽn của phương pháp chuyển tiếp gói tin IP hiện tại.; Tính chất phân cấp trong cơ cấu các mạng hạ tầng của Internet cho phép tối ưu bảng định tuyến. Giống như nhiều xe oto đi từ một tỉnh phía nam đến nhiều địa chỉ ở các quận/huyện khác nhau trong Hà Nội, thì chỉ cần sử dụng chung một chỉ dẫn đường đi đến cửa ngõ phía nam của Hà Nội (sau đó khi vào trong Hà Nội thì sẽ được chỉ dẫn tiếp đến từng quận/huyện)**."
   },
   {
-    "uid": "Q-046",
-    "orig_ids": [
-      "hw1_2_p109_c9"
-    ],
-    "chapter": 1,
-    "type": "boolean",
-    "question": "Cho sơ đồ mạng (Mạng 192.168.1.0/24 gồm A, B, R1 Gateway -> Internet, R2 -> R3 -> X). Để các trạm A và B kết nối được Internet thì bắt buộc cần cấu hình R1 là default gateway của mạng 192.168.1.0/24. Nhận định này là đúng hay sai?",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Sai**."
-  },
-  {
-    "uid": "Q-047",
-    "orig_ids": [
-      "hw1_2_p110_c10"
-    ],
-    "chapter": 1,
-    "type": "multi",
-    "question": "Cho sơ đồ mạng (Mạng 192.168.1.0/24 gồm A, B, R1 Gateway -> Internet, R2; Mạng 192.168.2.0/24 gồm R2, R3; Mạng 192.168.3.0/24 gồm R3, X). Thiết lập default gateway cho các trạm và các router trong hệ thống như thế nào?",
-    "options": [
-      "Máy A, B có default gateway là R1.",
-      "Router R2 có default gateway là R1.",
-      "Router R3 có default gateway là R1.",
-      "Máy X có default gateway là R1."
-    ],
-    "correct": [
-      0,
-      1
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Máy A, B có default gateway là R1.; Router R2 có default gateway là R1.**."
-  },
-  {
-    "uid": "Q-048",
-    "orig_ids": [
-      "hw1_3_p115_c14"
-    ],
-    "chapter": 1,
-    "type": "multi",
-    "question": "Thiết lập hệ thống kết nối liên mạng: H1 (192.168.1.100/24) qua R1, R2, R3 đến H2 (192.168.128.100/25) và H3 (192.168.128.200/25). Cấu hình static routing trên R1 gồm 5 luật. Thực hiện ping từ H1 đến H2, R1 kiểm tra thấy có thể sử dụng những luật nào trong routing table để chuyển tiếp gói tin?",
-    "options": [
-      "Luật 1: 192.168.0.0/16 >> R2.",
-      "Luật 2: 192.168.128.0/24 >> R2.",
-      "Luật 3: 192.168.128.100/25 >> R2.",
-      "Luật 4: 192.168.128.200/25 >> R2.",
-      "Luật 5: 192.168.128.64/26 >> R2."
-    ],
-    "correct": [
-      0,
-      1,
-      2,
-      4
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Địa chỉ đích 192.168.128.100 nằm trong phạm vi của: 192.168.0.0/16 (luật 1), 192.168.128.0/24 (luật 2), 192.168.128.0/25 (luật 3, chứa .0–.127) và 192.168.128.64/26 (luật 5, chứa .64–.127). Luật 4 (.128–.255) không chứa .100."
-  },
-  {
-    "uid": "Q-049",
-    "orig_ids": [
-      "hw1_3_p115_c15"
-    ],
-    "chapter": 1,
-    "type": "single",
-    "question": "Cùng sơ đồ và cấu hình 5 luật static routing trên R1 (Luật 1: 192.168.0.0/16 >> R2; Luật 2: 192.168.128.0/24 >> R2; Luật 3: 192.168.128.100/25 >> R2; Luật 4: 192.168.128.200/25 >> R2; Luật 5: 192.168.128.64/26 >> R2). Thực hiện ping từ H1 (192.168.1.100/24) đến H2 (192.168.128.100/25), R1 sử dụng luật nào trong routing table để chuyển tiếp gói tin?",
-    "options": [
-      "Luật 1.",
-      "Luật 2.",
-      "Luật 3.",
-      "Luật 4.",
-      "Luật 5."
-    ],
-    "correct": [
-      4
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **Luật 5.**."
-  },
-  {
-    "uid": "Q-050",
-    "orig_ids": [
-      "hw1_3_p116_c16"
-    ],
-    "chapter": 1,
-    "type": "multi",
-    "question": "Thiết lập hệ thống: H1 (192.168.1.100/24) qua R1, R2, R3 đến H2 (192.168.128.100/25) và H3 (192.168.128.200/25). Bảng routing R2 có 2 luật: 192.168.128.0/25 >> R3 và 192.168.128.128/25 >> R3. Để tối ưu, 2 luật này có thể được gộp lại. Những luật nào sau đây có thể sử dụng làm luật \"gộp\"?",
-    "options": [
-      "192.168.0.0/16 >> R3.",
-      "192.168.128.0/24 >> R3.",
-      "192.168.128.100/25 >> R3.",
-      "192.168.128.200/25 >> R3."
-    ],
-    "correct": [
-      0,
-      1
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Hai subnet liền kề 192.168.128.0/25 (.0–.127) và 192.168.128.128/25 (.128–.255) cùng đi qua R3 nên có thể gộp thành 192.168.128.0/24 (chính xác nhất) hoặc 192.168.0.0/16 (bao trùm rộng hơn nếu không gây xung đột)."
-  },
-  {
-    "uid": "Q-051",
-    "orig_ids": [
-      "hw1_3_p116_c17"
-    ],
-    "chapter": 1,
-    "type": "multi",
-    "question": "Dựa trên sơ đồ hệ thống: H1 (192.169.1.100/24) ---- R1 ---- R2 --- [S1] -> H2 (192.168.1.10/25) & H3 (192.168.1.20/25). Những nhận định nào sau đây là đúng?",
-    "options": [
-      "R1 và R2 cùng vận hành routing với cơ chế classfull.",
-      "R1 và R2 cùng vận hành routing với cơ chế classless.",
-      "R1 chạy classfull routing, R2 chạy classless routing.",
-      "R1 chạy classless routing, R2 chạy classfull routing."
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 1 (Internetworking & Định tuyến IP tĩnh/CIDR): Đáp án chính xác là **R1 và R2 cùng vận hành routing với cơ chế classless.**."
-  },
-  {
-    "uid": "Q-052",
+    "uid": "Q-030",
     "orig_ids": [
       "#690692",
       "#6b15c2",
@@ -1263,7 +826,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Khi các giá trị Metric được cập nhật trong Control Plane**."
   },
   {
-    "uid": "Q-053",
+    "uid": "Q-031",
     "orig_ids": [
       "#4b66b2",
       "#a4b66b",
@@ -1289,7 +852,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Đúng**."
   },
   {
-    "uid": "Q-054",
+    "uid": "Q-032",
     "orig_ids": [
       "#89ccbd",
       "#c1b89c",
@@ -1316,7 +879,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Đúng**."
   },
   {
-    "uid": "Q-055",
+    "uid": "Q-033",
     "orig_ids": [
       "#6f6951",
       "#8705d6",
@@ -1343,7 +906,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Đúng**."
   },
   {
-    "uid": "Q-056",
+    "uid": "Q-034",
     "orig_ids": [
       "#ab1f76",
       "#e824aa",
@@ -1370,7 +933,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Sai**."
   },
   {
-    "uid": "Q-057",
+    "uid": "Q-035",
     "orig_ids": [
       "#e1597e",
       "#e71d0e",
@@ -1399,7 +962,7 @@ window.QUESTIONS_DATA = [
     "explanation": "OSPF chạy trực tiếp trên tầng IP (Protocol Number = 89) và dùng địa chỉ multicast 224.0.0.5 (All OSPF Routers) để trao đổi Hello và lan tỏa LSA."
   },
   {
-    "uid": "Q-058",
+    "uid": "Q-036",
     "orig_ids": [
       "#61d42f",
       "#f26076",
@@ -1428,7 +991,7 @@ window.QUESTIONS_DATA = [
     "explanation": "OSPF không chạy trên TCP hay UDP mà đóng gói trực tiếp trên tầng IP với Protocol Number = 89 (không phải 98) → do đó cả 3 phương án đầu đều sai."
   },
   {
-    "uid": "Q-059",
+    "uid": "Q-037",
     "orig_ids": [
       "#151891",
       "#1dbbd3",
@@ -1458,7 +1021,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Trong OSPF Hello, quá trình bầu DR/BDR xét Priority cao nhất trước (Priority = 0 sẽ không tham gia bầu); nếu Priority bằng nhau thì chọn Router ID cao nhất."
   },
   {
-    "uid": "Q-060",
+    "uid": "Q-038",
     "orig_ids": [
       "#58d3c8",
       "#8efea2",
@@ -1485,7 +1048,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Sai! OSPF Cost = Reference Bandwidth (10^8 bps) / Interface Bandwidth → Cost tỷ lệ NGHỊCH với tốc độ đường truyền (đường càng nhanh, Cost càng nhỏ)."
   },
   {
-    "uid": "Q-061",
+    "uid": "Q-039",
     "orig_ids": [
       "#55a33d",
       "#da2022",
@@ -1516,7 +1079,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Với Reference Bandwidth mặc định 100,000 kbps: 100,000 / 64 = 1562.5 (làm tròn 1563) nên dùng `bandwidth 64` (đơn vị mặc định kbps) hoặc gán trực tiếp `ospf cost 1563`."
   },
   {
-    "uid": "Q-062",
+    "uid": "Q-040",
     "orig_ids": [
       "#856c2c",
       "#cca618",
@@ -1548,7 +1111,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **4 router-LSA; 4 network-LSA**."
   },
   {
-    "uid": "Q-063",
+    "uid": "Q-041",
     "orig_ids": [
       "#58f17c",
       "#7bdf95",
@@ -1577,7 +1140,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **network-LSA**."
   },
   {
-    "uid": "Q-064",
+    "uid": "Q-042",
     "orig_ids": [
       "#525af6",
       "#af6035",
@@ -1606,7 +1169,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **summary-LSA**."
   },
   {
-    "uid": "Q-065",
+    "uid": "Q-043",
     "orig_ids": [
       "#1f2b0d",
       "#37d4e5",
@@ -1637,7 +1200,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **router-LSA; summary-LSA; external-LSA**."
   },
   {
-    "uid": "Q-066",
+    "uid": "Q-044",
     "orig_ids": [
       "#0f2762",
       "#364170",
@@ -1664,7 +1227,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Sai**."
   },
   {
-    "uid": "Q-067",
+    "uid": "Q-045",
     "orig_ids": [
       "#145f94",
       "#efbc2e",
@@ -1692,7 +1255,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **no-summary**."
   },
   {
-    "uid": "Q-068",
+    "uid": "Q-046",
     "orig_ids": [
       "#b1f1a3",
       "#bb1f1a",
@@ -1721,7 +1284,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **area 3 stub no-summary**."
   },
   {
-    "uid": "Q-069",
+    "uid": "Q-047",
     "orig_ids": [
       "#3684b8",
       "#3c071a",
@@ -1750,7 +1313,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **area 10 stub**."
   },
   {
-    "uid": "Q-070",
+    "uid": "Q-048",
     "orig_ids": [
       "#0d69cf",
       "#976058",
@@ -1779,11 +1342,12 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **tất cả các ý trên**."
   },
   {
-    "uid": "Q-071",
+    "uid": "Q-049",
     "orig_ids": [
       "#0dbe3a",
       "#3adee2",
-      "hw2_1_p125_c20"
+      "hw2_1_p125_c20",
+      "#e3adee"
     ],
     "chapter": 2,
     "type": "multi",
@@ -1799,6 +1363,7 @@ window.QUESTIONS_DATA = [
       3
     ],
     "sources": [
+      "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
@@ -1807,11 +1372,12 @@ window.QUESTIONS_DATA = [
     "explanation": "RIPv1 ban đầu dựa trên ICMP Router Discovery Protocol (IRDP — RFC 1256) sử dụng cặp gói tin ICMP Router Solicitation (hỏi) và ICMP Router Advertisement (trả lời) để phát hiện láng giềng."
   },
   {
-    "uid": "Q-072",
+    "uid": "Q-050",
     "orig_ids": [
       "#ad0b99",
       "#d0b999",
-      "hw2_1_p125_c21"
+      "hw2_1_p125_c21",
+      "#999d96"
     ],
     "chapter": 2,
     "type": "multi",
@@ -1833,17 +1399,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **R1 nhận từ R2: (prefix #1, metric: 0); R1 nhận từ R2: (prefix #2, metric: 1); Rx nhận (prefix #1, metric: 3); Rx nhận (prefix #2, metric: 4)**."
   },
   {
-    "uid": "Q-073",
+    "uid": "Q-051",
     "orig_ids": [
       "#5b5b4d",
       "#aa15b5",
-      "hw2_1_p126_c26"
+      "hw2_1_p126_c26",
+      "#b5b4d9"
     ],
     "chapter": 2,
     "type": "boolean",
@@ -1856,6 +1424,7 @@ window.QUESTIONS_DATA = [
       1
     ],
     "sources": [
+      "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
@@ -1864,11 +1433,12 @@ window.QUESTIONS_DATA = [
     "explanation": "Sai! RIP là giao thức Distance Vector sử dụng thuật toán Bellman-Ford (tính theo hop count), KHÔNG dùng Dijkstra. Thuật toán Dijkstra (SPF) là của giao thức Link-State như OSPF."
   },
   {
-    "uid": "Q-074",
+    "uid": "Q-052",
     "orig_ids": [
       "#a3e45d",
       "#e75a3e",
-      "hw2_1_p127_c27"
+      "hw2_1_p127_c27",
+      "#2106d7"
     ],
     "chapter": 2,
     "type": "multi",
@@ -1883,19 +1453,21 @@ window.QUESTIONS_DATA = [
       3
     ],
     "sources": [
+      "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
-    "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **RIP được gửi multicast giữa các router khi router muốn lan tỏa các RTE trong bảng routing của mình**."
+    "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **RIP được gửi multicast giữa các router khi router muốn lan tỏa các RTE trong bảng routing của mình**. (Lưu ý: file 20242 #2106d7 có phiên bản cũ hỏi về gói ICMP; từ kỳ 20251 thầy đã sửa chuẩn lại theo RIPv2 multicast 224.0.0.9.)"
   },
   {
-    "uid": "Q-075",
+    "uid": "Q-053",
     "orig_ids": [
       "#1d67f3",
       "#ff1d67",
-      "hw2_1_p127_c28"
+      "hw2_1_p127_c28",
+      "#64dd19"
     ],
     "chapter": 2,
     "type": "short",
@@ -1905,17 +1477,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Trong RIP, metric = số hop (router trung gian). Dựa trên chênh lệch metric giữa R1 và R2 (cộng thêm 1 hop trực tiếp nối R2), suy ra chính xác có 3 router R nằm giữa R1 và R2."
   },
   {
-    "uid": "Q-076",
+    "uid": "Q-054",
     "orig_ids": [
       "#6516b7",
       "#b7d02f",
-      "hw2_1_p127_c29"
+      "hw2_1_p127_c29",
+      "#516b7d"
     ],
     "chapter": 2,
     "type": "short",
@@ -1925,16 +1499,18 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Trong RIP, metric = số hop (router trung gian). Dựa trên chênh lệch metric giữa R1 và R2 (cộng thêm 1 hop trực tiếp nối R2), suy ra chính xác có 8 router R nằm giữa R1 và R2."
   },
   {
-    "uid": "Q-077",
+    "uid": "Q-055",
     "orig_ids": [
       "#4025a2",
-      "#52aa4e"
+      "#52aa4e",
+      "hw2_1_p128_c30"
     ],
     "chapter": 2,
     "type": "multi",
@@ -1952,13 +1528,14 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
-      "IP - quiz thầy Hoàng kì 20252.pdf"
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Router tự động (sau một khoảng thời gian định kỳ) lan truyền cập nhật bảng routing và qua đó cập nhật luôn tình trạng kết nối mạng lỗi; Tự động lan truyền bảng routing định kỳ, kể cả trường hợp không có kết nối mạng bị đứt**."
   },
   {
-    "uid": "Q-078",
+    "uid": "Q-056",
     "orig_ids": [
       "#66da1d",
       "#6da1d3",
@@ -1977,6 +1554,7 @@ window.QUESTIONS_DATA = [
       2
     ],
     "sources": [
+      "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
@@ -1985,11 +1563,12 @@ window.QUESTIONS_DATA = [
     "explanation": "RIPv1 ban đầu dựa trên ICMP Router Discovery Protocol (IRDP — RFC 1256) sử dụng cặp gói tin ICMP Router Solicitation (hỏi) và ICMP Router Advertisement (trả lời) để phát hiện láng giềng."
   },
   {
-    "uid": "Q-079",
+    "uid": "Q-057",
     "orig_ids": [
       "#25fb50",
       "#ospf-5-types",
-      "hw3_1_p137_c44"
+      "hw3_1_p137_c44",
+      "#0bdbdd"
     ],
     "chapter": 2,
     "type": "multi",
@@ -2006,6 +1585,7 @@ window.QUESTIONS_DATA = [
       3
     ],
     "sources": [
+      "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
@@ -2014,11 +1594,12 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Router Link State Advertisement (Router-LSA); Network Link State Advertisement (Network-LSA)**."
   },
   {
-    "uid": "Q-080",
+    "uid": "Q-058",
     "orig_ids": [
       "#03f7b6",
       "#7b63ae",
-      "hw4_1_p144_c51"
+      "hw4_1_p144_c51",
+      "#aa6960"
     ],
     "chapter": 2,
     "type": "single",
@@ -2033,17 +1614,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Mục tiêu cốt lõi của OSPF Multi-Area là tránh chạy lại SPF! Khi nhận Summary-LSA (Type 3), router chỉ cộng trực tiếp cost từ mình đến ABR với metric trong Summary-LSA mà KHÔNG chạy lại thuật toán SPF."
   },
   {
-    "uid": "Q-081",
+    "uid": "Q-059",
     "orig_ids": [
       "#497a37",
       "#a37e82",
-      "hw4_1_p144_c53"
+      "hw4_1_p144_c53",
+      "#45c933"
     ],
     "chapter": 2,
     "type": "short",
@@ -2053,16 +1636,18 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Khi nhận Summary-LSA (Type 3), router KHÔNG chạy lại SPF mà tính trực tiếp: Cost mới = Cost(R → ABR) + sum_N (chọn min nếu qua nhiều ABR) = 135."
   },
   {
-    "uid": "Q-082",
+    "uid": "Q-060",
     "orig_ids": [
       "#4716a6",
-      "hw4_2_p148_s2"
+      "hw4_2_p148_s2",
+      "#64ad4a"
     ],
     "chapter": 2,
     "type": "boolean",
@@ -2077,17 +1662,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Sai**."
   },
   {
-    "uid": "Q-083",
+    "uid": "Q-061",
     "orig_ids": [
       "#1ededa",
       "#21dbd9",
-      "hw4_3_p151_q2"
+      "hw4_3_p151_q2",
+      "#deda82"
     ],
     "chapter": 2,
     "type": "multi",
@@ -2105,6 +1692,7 @@ window.QUESTIONS_DATA = [
       2
     ],
     "sources": [
+      "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
@@ -2113,11 +1701,12 @@ window.QUESTIONS_DATA = [
     "explanation": "Trong OSPF Stub Area, ABR chặn Type 4 và Type 5 (External-LSA), chỉ cho phép lan truyền Type 1 (Router-LSA), Type 2 (Network-LSA) nội vùng và Type 3 (Summary-LSA, kèm tuyến mặc định 0.0.0.0/0)."
   },
   {
-    "uid": "Q-084",
+    "uid": "Q-062",
     "orig_ids": [
       "#1cf1a9",
       "#650fa1",
-      "hw2_1_p128_c32"
+      "hw2_1_p128_c32",
+      "#933756"
     ],
     "chapter": 2,
     "type": "multi",
@@ -2134,6 +1723,7 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
@@ -2141,10 +1731,12 @@ window.QUESTIONS_DATA = [
     "explanation": "Lệnh `network` trong RIP thực hiện đồng thời 2 vai trò: (1) kích hoạt interface thuộc dải mạng đó để quảng bá prefix qua RIP, và (2) bắt đầu gửi/nhận gói RIP tìm láng giềng trên liên kết cục bộ đó."
   },
   {
-    "uid": "Q-085",
+    "uid": "Q-063",
     "orig_ids": [
       "#52e41f",
-      "#866a80"
+      "#866a80",
+      "#7866a8",
+      "hw2_1_p125_c22"
     ],
     "chapter": 2,
     "type": "short",
@@ -2153,16 +1745,20 @@ window.QUESTIONS_DATA = [
     "correct": "3",
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **3**."
   },
   {
-    "uid": "Q-086",
+    "uid": "Q-064",
     "orig_ids": [
       "#85d8cf",
-      "#b8d2e8"
+      "#b8d2e8",
+      "#ospf-d-50pct",
+      "hw3_1_p135_c41"
     ],
     "chapter": 2,
     "type": "single",
@@ -2178,19 +1774,23 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Khi kết nối hai chiều R3–R4 giảm tốc độ, cổng trên cả R3 và R4 đều thay đổi cost nên cả 2 router đều phát Router-LSA mới (2 router-LSA). (Lưu ý: Kỳ 20251 có bản câu hỏi chấm 1 router-LSA, sang kỳ 20252 đã chấm 1 router-LSA là sai)."
   },
   {
-    "uid": "Q-087",
+    "uid": "Q-065",
     "orig_ids": [
       "#b4150d",
-      "#dd3fe9"
+      "#dd3fe9",
+      "#ospf-8-asym",
+      "hw3_1_p136_c42"
     ],
     "chapter": 2,
-    "type": "multi",
+    "type": "single",
     "question": "Hệ thống kết nối liên mạng có sơ đồ kết nối như sau (nên sử dụng môi trường thực hành để giả lập hệ thống):\n```\n192.169.1.0/24      192.169.2.0/24\n      \\                  /\n       R1 ----------- R2\n       |              |\n       R4 ----------- R3\n      /                  \\\n192.169.4.0/24      192.169.3.0/24\n(4 router nối vòng với nhau, và mỗi router nối với 1 bussiness network).\n```\nR4 gặp sự cố nên đường kết nối chiều từ R4 đến R3, R1 đồng thời bị giảm tốc độ còn 50% (chiều ngược lại từ R1,R3 đến R4 không bị ảnh hưởng). Các LSA nào được lan truyền trong hệ thống?",
     "options": [
       "1 router-LSA",
@@ -2203,16 +1803,20 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **1 router-LSA**."
   },
   {
-    "uid": "Q-088",
+    "uid": "Q-066",
     "orig_ids": [
       "#55212d",
-      "#957ae5"
+      "#957ae5",
+      "#ospf-f-bus",
+      "hw3_1_p136_c43"
     ],
     "chapter": 2,
     "type": "multi",
@@ -2229,16 +1833,21 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **4 router-LSA; 1 network-LSA**."
   },
   {
-    "uid": "Q-089",
+    "uid": "Q-067",
     "orig_ids": [
       "#9a8c5c",
-      "#a8c5c6"
+      "#a8c5c6",
+      "#fea3e2",
+      "hw4_1_p142_c47",
+      "mooc_p048_q3"
     ],
     "chapter": 2,
     "type": "short",
@@ -2247,16 +1856,20 @@ window.QUESTIONS_DATA = [
     "correct": "145",
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Khi nhận Summary-LSA (Type 3), router KHÔNG chạy lại SPF mà tính trực tiếp: Cost mới = Cost(R → ABR) + sum_N (chọn min nếu qua nhiều ABR) = 145."
   },
   {
-    "uid": "Q-090",
+    "uid": "Q-068",
     "orig_ids": [
       "#2d1d2b",
-      "#d2ba04"
+      "#d2ba04",
+      "#762e18",
+      "hw4_1_p143_c48"
     ],
     "chapter": 2,
     "type": "multi",
@@ -2274,16 +1887,19 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **ABR là R2; R5 nhận được summary-LSA từ R2**."
   },
   {
-    "uid": "Q-091",
+    "uid": "Q-069",
     "orig_ids": [
       "#00cc7f-1",
-      "#f800cc-1"
+      "#f800cc-1",
+      "hw4_1_p145_c54"
     ],
     "chapter": 2,
     "type": "short",
@@ -2292,16 +1908,18 @@ window.QUESTIONS_DATA = [
     "correct": "3",
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **3**."
   },
   {
-    "uid": "Q-092",
+    "uid": "Q-070",
     "orig_ids": [
       "#00cc7f-2",
-      "#f800cc-2"
+      "#f800cc-2",
+      "hw4_1_p145_c54"
     ],
     "chapter": 2,
     "type": "short",
@@ -2310,16 +1928,18 @@ window.QUESTIONS_DATA = [
     "correct": "1",
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **1**."
   },
   {
-    "uid": "Q-093",
+    "uid": "Q-071",
     "orig_ids": [
       "#00cc7f-3",
-      "#f800cc-3"
+      "#f800cc-3",
+      "hw4_1_p145_c54"
     ],
     "chapter": 2,
     "type": "short",
@@ -2328,16 +1948,18 @@ window.QUESTIONS_DATA = [
     "correct": "2",
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **2**."
   },
   {
-    "uid": "Q-094",
+    "uid": "Q-072",
     "orig_ids": [
       "#00cc7f-4",
-      "#f800cc-4"
+      "#f800cc-4",
+      "hw4_1_p145_c54"
     ],
     "chapter": 2,
     "type": "short",
@@ -2346,16 +1968,19 @@ window.QUESTIONS_DATA = [
     "correct": "1",
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **1**."
   },
   {
-    "uid": "Q-095",
+    "uid": "Q-073",
     "orig_ids": [
       "#b4cbf5-a",
-      "#bf560c-a"
+      "#bf560c-a",
+      "#f4605a-a",
+      "hw4_2_p147_s1_a"
     ],
     "chapter": 2,
     "type": "single",
@@ -2369,15 +1994,19 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: Khai báo `redistribute connected` không làm thay đổi bảng routing của R1."
   },
   {
-    "uid": "Q-096",
+    "uid": "Q-074",
     "orig_ids": [
-      "#bd18c0"
+      "#bd18c0",
+      "#41c254",
+      "hw4_2_p148_s3"
     ],
     "chapter": 2,
     "type": "multi",
@@ -2397,16 +2026,20 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: khai báo hệ thống OSPF được kết nối với một hệ thống ngoài (external) mà hệ thống ngoài này đang sử dụng RIP; lan truyền 3 external-LSA 192.168.x.0/24."
   },
   {
-    "uid": "Q-097",
+    "uid": "Q-075",
     "orig_ids": [
       "#c0ff8a",
-      "#f8ae84"
+      "#f8ae84",
+      "#283ea2",
+      "hw4_2_p149_s4"
     ],
     "chapter": 2,
     "type": "multi",
@@ -2424,16 +2057,19 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: lan truyền External LSA 172.21.0.0 vào hệ thống OSPF; thiết lập đường đi đến prefix 172.21.0.0/16 trong bảng routing của R2: next hop là R1."
   },
   {
-    "uid": "Q-098",
+    "uid": "Q-076",
     "orig_ids": [
       "#1de5b1-1",
-      "hw4_1_p142_c46"
+      "hw4_1_p142_c46",
+      "#8940eb-1"
     ],
     "chapter": 2,
     "type": "short",
@@ -2442,16 +2078,19 @@ window.QUESTIONS_DATA = [
     "correct": "2",
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **2**."
   },
   {
-    "uid": "Q-099",
+    "uid": "Q-077",
     "orig_ids": [
       "#bf560c-d",
-      "#f4605a-d"
+      "#f4605a-d",
+      "#b4cbf5-d",
+      "hw4_2_p147_s1_d"
     ],
     "chapter": 2,
     "type": "multi",
@@ -2468,191 +2107,19 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20252.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: lan truyền External LSA 10.0.2.0 vào hệ thống OSPF; thiết lập đường đi đến prefix 10.0.2.0 trong bảng routing của R2 và R3: next hop là R1."
   },
   {
-    "uid": "Q-100",
+    "uid": "Q-078",
     "orig_ids": [
-      "#ospf-d-50pct",
-      "hw3_1_p135_c41"
-    ],
-    "chapter": 2,
-    "type": "single",
-    "question": "Hệ thống kết nối liên mạng có sơ đồ 4 router R1, R2, R3, R4 nối vòng với nhau, và mỗi router nối với 1 business network. Khi đường kết nối R3 - R4 bị giảm tốc độ còn 50%, các LSA nào được lan truyền trong hệ thống?",
-    "options": [
-      "1 router-LSA",
-      "2 router-LSA",
-      "1 network-LSA",
-      "2 network-LSA"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf",
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi kết nối hai chiều R3–R4 giảm tốc độ, cổng trên cả R3 và R4 đều thay đổi cost nên cả 2 router đều phát Router-LSA mới (2 router-LSA). (Lưu ý: Kỳ 20251 có bản câu hỏi chấm 1 router-LSA, sang kỳ 20252 đã chấm 1 router-LSA là sai)."
-  },
-  {
-    "uid": "Q-101",
-    "orig_ids": [
-      "#ospf-8-asym",
-      "hw3_1_p136_c42"
-    ],
-    "chapter": 2,
-    "type": "single",
-    "question": "Hệ thống kết nối liên mạng có sơ đồ 4 router R1, R2, R3, R4 nối vòng với nhau, và mỗi router nối với 1 business network. R4 gặp sự cố nên đường kết nối chiều từ R4 đến R3, R1 đồng thời bị giảm tốc độ còn 50% (chiều ngược lại từ R1, R3 đến R4 không bị ảnh hưởng). Các LSA nào được lan truyền trong hệ thống?",
-    "options": [
-      "1 router-LSA",
-      "2 router-LSA",
-      "1 network-LSA",
-      "2 network-LSA"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf",
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **1 router-LSA**."
-  },
-  {
-    "uid": "Q-102",
-    "orig_ids": [
-      "#fea3e2",
-      "hw4_1_p142_c47"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "Hệ thống OSPF multi area gồm router R thuộc Area 0 kết nối prefix N thuộc Area 1 qua ABR1 hoặc ABR2. Hiện tại cost từ R đến prefix N là 150 (qua ABR1) và 160 (qua ABR2). Area 1 thay đổi trạng thái, ABR1 gửi summary-LSA mới với cost đến N là 55, ABR2 gửi cost đến N là 65. Biết cost từ R đến ABR1 là 100 và đến ABR2 là 80. Hãy cập nhật cost mới từ router R đến prefix N.",
-    "options": [],
-    "correct": "145",
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf",
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi nhận Summary-LSA (Type 3), router KHÔNG chạy lại SPF mà tính trực tiếp: Cost mới = Cost(R → ABR) + sum_N (chọn min nếu qua nhiều ABR) = 145."
-  },
-  {
-    "uid": "Q-103",
-    "orig_ids": [
-      "#283ea2",
-      "hw4_2_p149_s4"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Router R1 kết nối trực tiếp đến 2 router láng giềng R2 và R3 qua các link (1) và (2) (đã bật OSPF). R1 kết nối với GW 192.168.56.1 để thông sang network 172.21.0.0/16 và khai báo static route đến 172.21.0.0/16 next hop 192.168.56.1. Để R2, R3 kết nối được mạng 172.21.0.0/16, R1 khai báo OSPF `redistribute static`. Khai báo `redistribute static` trên R1 có tác dụng gì?",
-    "options": [
-      "lan truyền External LSA 192.168.56.0 vào hệ thống OSPF",
-      "lan truyền External LSA 172.21.0.0 vào hệ thống OSPF",
-      "lan truyền summary-LSA vào mạng 172.21.0.0",
-      "thiết lập đường đi đến prefix 192.168.56.0 trong bảng routing của R2: next hop là R1",
-      "thiết lập đường đi đến prefix 172.21.0.0/16 trong bảng routing của R2: next hop là R1"
-    ],
-    "correct": [
-      1,
-      4
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf",
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: lan truyền External LSA 172.21.0.0 vào hệ thống OSPF; thiết lập đường đi đến prefix 172.21.0.0/16 trong bảng routing của R2: next hop là R1."
-  },
-  {
-    "uid": "Q-104",
-    "orig_ids": [
-      "#762e18",
-      "hw4_1_p143_c48"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Cho hệ thống OSPF multi area gồm 2 vùng: [Area 1: R1, R2, R3] - [Area 2: R2, R4, R5], trong đó R2 nối với R1, R3 (Area 1) và R4, R5 (Area 2). Lựa chọn các nhận định đúng sau đây:",
-    "options": [
-      "R4 nhận được router-LSA từ R1",
-      "ABR là R2",
-      "Bảng routing của R4 không xuất hiện các đường đi đến prefix thuộc Area 1",
-      "R5 nhận được summary-LSA từ R2",
-      "R1 và R4 nhận được cùng một summary-LSA gửi từ R2"
-    ],
-    "correct": [
-      1,
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf",
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **ABR là R2; R5 nhận được summary-LSA từ R2**."
-  },
-  {
-    "uid": "Q-105",
-    "orig_ids": [
-      "#933756"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Sử dụng môi trường thực hành, kiểm tra khai báo `network` trong cấu hình RIP cho một router có những tác dụng gì?",
-    "options": [
-      "thông báo cho các router khác về một network trong hệ thống",
-      "kết nối router vào network này",
-      "kích hoạt (enable) kết nối mạng này của router để quảng bá các router khác bằng giao thức RIP"
-    ],
-    "correct": [
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **kích hoạt (enable) kết nối mạng này của router để quảng bá các router khác bằng giao thức RIP**."
-  },
-  {
-    "uid": "Q-106",
-    "orig_ids": [
-      "#8940eb-1"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "Sử dụng môi trường thực hành, xây dựng hệ thống kết nối mạng sử dụng OSPF multi area có sơ đồ kết nối như sau:\n```\n========= (AREA 0) =========       ====== (AREA 1) =======\n                                   /------- 192.168.2.0/24\n                                  /\n192.168.1.0/24 -- R1 ------ R2(ABR)\n                                  \\\n                                   \\------- 192.168.3.0/24\n- Hệ thống gồm 2 area 0 và 1, kết nối với nhau thông qua ABR là R2\n- Trong area 0 có 1 mạng nội vùng 192.168.1.0\n- Trong area 1 có 2 mạng nội vùng 192.168.2.0 và 192.168.3.0\n- Từng router khai báo kích hoạt OSPF trên tất cả các kết nối mạng của nó\n```\nHãy cho biết số lượng các LSA được quảng bá trong từng area là bao nhiêu?\nSummary-LSA trong Area 0:",
-    "options": [],
-    "correct": "2",
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **2**."
-  },
-  {
-    "uid": "Q-107",
-    "orig_ids": [
-      "#8940eb-2"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "[Cùng sơ đồ OSPF multi area gồm Area 0 (192.168.1.0/24 -- R1 -- R2(ABR)) và Area 1 (R2 nối 192.168.2.0/24 và 192.168.3.0/24) ở câu #8940eb]\nSummary-LSA trong Area 1:",
-    "options": [],
-    "correct": "2",
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **2**."
-  },
-  {
-    "uid": "Q-108",
-    "orig_ids": [
-      "#b4cbf5-b"
+      "#b4cbf5-b",
+      "#bf560c-b",
+      "hw4_2_p147_s1_b"
     ],
     "chapter": 2,
     "type": "short",
@@ -2660,194 +2127,18 @@ window.QUESTIONS_DATA = [
     "options": [],
     "correct": "10.0.2.0",
     "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **10.0.2.0**."
   },
   {
-    "uid": "Q-109",
+    "uid": "Q-079",
     "orig_ids": [
-      "#b4cbf5-c"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "[Cùng sơ đồ OSPF của R1, R2, R3 ở câu #b4cbf5]\nCâu c: Khai báo `redistribute connected` trên R1 tạo ra bao nhiêu external-LSA lan tỏa vào hệ thống?",
-    "options": [],
-    "correct": "1",
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **1**."
-  },
-  {
-    "uid": "Q-110",
-    "orig_ids": [
-      "#b4cbf5-d"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "[Cùng sơ đồ OSPF của R1, R2, R3 ở câu #b4cbf5]\nCâu d: Khai báo `redistribute connected` trên R1 có tác dụng gì (chọn các phương án đúng)?",
-    "options": [
-      "lan truyền External LSA 10.0.2.0 vào hệ thống OSPF",
-      "lan truyền các LSA lên kết nối mạng 10.0.2.0 của R1",
-      "thiết lập đường đi đến prefix 10.0.2.0 trong bảng routing của R2 và R3: next hop là R1",
-      "thiết lập default gateway của R2 và R3 là R1"
-    ],
-    "correct": [
-      0,
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: lan truyền External LSA 10.0.2.0 vào hệ thống OSPF; thiết lập đường đi đến prefix 10.0.2.0 trong bảng routing của R2 và R3: next hop là R1."
-  },
-  {
-    "uid": "Q-111",
-    "orig_ids": [
-      "#b4cbf5-e"
-    ],
-    "chapter": 2,
-    "type": "single",
-    "question": "[Cùng sơ đồ OSPF của R1, R2, R3 ở câu #b4cbf5]\nCâu e: Với khai báo `redistribute connected` trên R1 cùng với kết quả các bảng routing được tạo ra trên R1 và R2 như các câu trên. Nhận định sau đây đúng hay sai?",
-    "options": [
-      "R1 kết nối thành công ra Internet (check bằng lệnh `ping 8.8.8.8`) thì R2 cũng kết nối thành công ra Internet",
-      "R1 kết nối thành công ra Internet (check bằng lệnh `ping 8.8.8.8`) nhưng R2 không kết nối thành công ra Internet"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: R1 kết nối thành công ra Internet (check bằng lệnh `ping 8.8.8.8`) nhưng R2 không kết nối thành công ra Internet."
-  },
-  {
-    "uid": "Q-112",
-    "orig_ids": [
-      "#2106d7"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Sử dụng môi trường giả lập mạng, bắt gói tin ICMP giữa các router trong quá trình phát hiện router láng giềng mà sử dụng giao thức RIPv2. Hãy cho biết những nhận định nào sau đây là đúng?",
-    "options": [
-      "ICMP được gửi unicast giữa các router khi trả lời trực tiếp đến một router",
-      "ICMP được gửi đến địa chỉ 224.0.0.9 khi router muốn tìm kiếm router láng giềng",
-      "ICMP được gửi broadcast giữa các router khi router muốn quảng bá sự có mặt của mình",
-      "ICMP được gửi multicast giữa các router khi router muốn tìm kiếm router láng giềng"
-    ],
-    "correct": [
-      0,
-      1,
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **ICMP được gửi unicast giữa các router khi trả lời trực tiếp đến một router; ICMP được gửi đến địa chỉ 224.0.0.9 khi router muốn tìm kiếm router láng giềng; ICMP được gửi multicast giữa các router khi router muốn tìm kiếm router láng giềng**."
-  },
-  {
-    "uid": "Q-113",
-    "orig_ids": [
-      "#e3adee"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Trong giao thức RIP, quá trình router xác định các router láng giềng thì gói tin nào được sử dụng?",
-    "options": [
-      "RIP Hello",
-      "ICMP Hello",
-      "ICMP Solicitation",
-      "ICMP Advertisement"
-    ],
-    "correct": [
-      2,
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "RIPv1 ban đầu dựa trên ICMP Router Discovery Protocol (IRDP — RFC 1256) sử dụng cặp gói tin ICMP Router Solicitation (hỏi) và ICMP Router Advertisement (trả lời) để phát hiện láng giềng."
-  },
-  {
-    "uid": "Q-114",
-    "orig_ids": [
-      "#b5b4d9"
-    ],
-    "chapter": 2,
-    "type": "boolean",
-    "question": "Giao thức RIP được gọi là giao thức distance vector bởi vì các router quyết định đường đi tối ưu từ nó đến mạng đích dựa trên số (nhỏ nhất) các router trung gian. Router tính toán đường đi này bằng giải thuật Dijkstra.",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Sai! RIP là giao thức Distance Vector sử dụng thuật toán Bellman-Ford (tính theo hop count), KHÔNG dùng Dijkstra. Thuật toán Dijkstra (SPF) là của giao thức Link-State như OSPF."
-  },
-  {
-    "uid": "Q-115",
-    "orig_ids": [
-      "#6da1d3"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Trong giao thức RIP, khi nhận được yêu cầu tìm kiếm router láng giềng, router RIP trả lời về sự có mặt của mình bằng gói tin nào sau đây?",
-    "options": [
-      "RIP Reply",
-      "ICMP Reply",
-      "ICMP Advertisement",
-      "ICMP Solicitation"
-    ],
-    "correct": [
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "RIPv1 ban đầu dựa trên ICMP Router Discovery Protocol (IRDP — RFC 1256) sử dụng cặp gói tin ICMP Router Solicitation (hỏi) và ICMP Router Advertisement (trả lời) để phát hiện láng giềng."
-  },
-  {
-    "uid": "Q-116",
-    "orig_ids": [
-      "#0bdbdd"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Trong một hệ thống OSPF, router sử dụng thành phần nào trong gói tin OSPF để trao đổi thông tin trạng thái kết nối? Hãy chọn các câu trả lời đúng.",
-    "options": [
-      "OSPF header",
-      "OSPF advertisement",
-      "router link state advertisement",
-      "network link state advertisement",
-      "single area advertisement"
-    ],
-    "correct": [
-      2,
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **router link state advertisement; network link state advertisement**."
-  },
-  {
-    "uid": "Q-117",
-    "orig_ids": [
-      "#1de5b1-2"
+      "#1de5b1-2",
+      "#8940eb-2"
     ],
     "chapter": 2,
     "type": "short",
@@ -2855,31 +2146,18 @@ window.QUESTIONS_DATA = [
     "options": [],
     "correct": "2",
     "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
+      "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf"
     ],
     "is_extra": false,
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **2**."
   },
   {
-    "uid": "Q-118",
+    "uid": "Q-080",
     "orig_ids": [
-      "#bf560c-b"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "Tiếp theo mô hình 3 router R1, R2, R3 cùng thuộc OSPF area 0, R1 kết nối NAT Gateway (10.0.2.0/24) ra Internet.\nCâu b: Khai báo `redistribute connected` trên R1 cập nhật bảng routing trên R2 như sau:\nR2:~$ route -n\nDestination     Gateway         Genmask         Flags Metric Ref Use Iface\n10.0.2.0        192.168.0.1     255.255.255.0   UG    20     0     0 enp0s8\n172.16.100.0    0.0.0.0         255.255.255.0   U     0      0     0 enp0s3\n172.16.200.0    192.168.0.1     255.255.255.0   UG    20     0     0 enp0s8\n192.168.0.0     0.0.0.0         255.255.255.0   U     0      0     0 enp0s8\n192.168.1.0     192.168.0.1     255.255.255.0   UG    20     0     0 enp0s8\n\nDòng \"Destination\" nào được cập nhật thêm vào bảng routing của R2 so với khi không khai báo `redistribute connected` trên R1 (chỉ nhập vào địa chỉ IP cột \"Destination\")?",
-    "options": [],
-    "correct": "10.0.2.0",
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **10.0.2.0**."
-  },
-  {
-    "uid": "Q-119",
-    "orig_ids": [
-      "#bf560c-c"
+      "#bf560c-c",
+      "#b4cbf5-c",
+      "hw4_2_p147_s1_c"
     ],
     "chapter": 2,
     "type": "short",
@@ -2887,15 +2165,20 @@ window.QUESTIONS_DATA = [
     "options": [],
     "correct": "1",
     "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
+      "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **1**."
   },
   {
-    "uid": "Q-120",
+    "uid": "Q-081",
     "orig_ids": [
-      "#bf560c-e"
+      "#bf560c-e",
+      "#b4cbf5-e",
+      "#f4605a-e",
+      "hw4_2_p148_s1_e"
     ],
     "chapter": 2,
     "type": "single",
@@ -2908,266 +2191,16 @@ window.QUESTIONS_DATA = [
       1
     ],
     "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
+      "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: R1 kết nối thành công ra Internet (check bằng lệnh ping 8.8.8.8 ) nhưng R2 không kết nối thành công ra Internet."
   },
   {
-    "uid": "Q-121",
-    "orig_ids": [
-      "#deda82"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "LSA nào được lan truyền trong OSPF Stub Area?",
-    "options": [
-      "Type 1",
-      "Type 2",
-      "Type 3",
-      "Type 4",
-      "Type 7"
-    ],
-    "correct": [
-      0,
-      1,
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Trong OSPF Stub Area, ABR chặn Type 4 và Type 5 (External-LSA), chỉ cho phép lan truyền Type 1 (Router-LSA), Type 2 (Network-LSA) nội vùng và Type 3 (Summary-LSA, kèm tuyến mặc định 0.0.0.0/0)."
-  },
-  {
-    "uid": "Q-122",
-    "orig_ids": [
-      "#64dd19"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "Hệ thống RIP gồm nhánh trên R1 -- R -- ... -- R2 -- R3 (H1: 192.168.1.10/24 nối R2, H2: 192.168.2.20/24 nối R3) và nhánh dưới R -- R4 -- R5 -- R3. Thông tin data-plane: R3: (192.168.2.0/24, metric: 0); R2: (192.168.1.0/24, metric: 0); R1: (192.168.2.0/24, metric: 4), (192.168.1.0/24, metric: 4). Hãy cho biết số lượng router R nằm giữa R1 và R2 là bao nhiêu?",
-    "options": [],
-    "correct": "3",
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Trong RIP, metric = số hop (router trung gian). Dựa trên chênh lệch metric giữa R1 và R2 (cộng thêm 1 hop trực tiếp nối R2), suy ra chính xác có 3 router R nằm giữa R1 và R2."
-  },
-  {
-    "uid": "Q-123",
-    "orig_ids": [
-      "#999d96"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Sơ đồ RIP: Rx -- ... -- R1 ---- R2 ---- R3 (H1: 192.168.1.10/24 nối R2 là prefix #1, H2: 192.168.2.20/24 nối R3 là prefix #2). Router Rx có 2 RTE: (prefix #1, metric: 4) và (prefix #2, metric: 5). Những nhận định nào đúng khi các router trao đổi RTE từ router láng giềng:",
-    "options": [
-      "Rx nhận từ R1: (prefix #1, metric: 3)",
-      "R1 nhận từ R2: (prefix #1, metric: 0)",
-      "R1 nhận từ R3: (prefix #2, metric: 0)",
-      "R1 nhận từ R2: (prefix #2, metric: 1)",
-      "Rx nhận (prefix #1, metric: 3)",
-      "Rx nhận (prefix #2, metric: 4)"
-    ],
-    "correct": [
-      1,
-      3,
-      4,
-      5
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **R1 nhận từ R2: (prefix #1, metric: 0); R1 nhận từ R2: (prefix #2, metric: 1); Rx nhận (prefix #1, metric: 3); Rx nhận (prefix #2, metric: 4)**."
-  },
-  {
-    "uid": "Q-124",
-    "orig_ids": [
-      "#516b7d"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "Hệ thống RIP trục R1 -- R -- ... -- R -- R2 -- R3. Thông tin metric: R3: (192.168.2.0/24, metric: 0); R2: (192.168.1.0/24, metric: 0), (192.168.2.0/24, metric: 1); R1: (192.168.2.0/24, metric: 10), (192.168.1.0/24, metric: 9). Số lượng router R nằm giữa R1 và R2 là bao nhiêu?",
-    "options": [],
-    "correct": "8",
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Trong RIP, metric = số hop (router trung gian). Dựa trên chênh lệch metric giữa R1 và R2 (cộng thêm 1 hop trực tiếp nối R2), suy ra chính xác có 8 router R nằm giữa R1 và R2."
-  },
-  {
-    "uid": "Q-125",
-    "orig_ids": [
-      "#7866a8"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "Hệ thống RIP nhánh trên R1 -- R -- ... -- R2 -- R3 (H1 nối R2, H2 nối R3) và nhánh dưới R -- R4 -- R5 -- R3. R3 gửi (192.168.2.0/24, metric: 0), R2 gửi (192.168.1.0/24, metric: 0). R1 nhận: (192.168.2.0/24, metric: 3), (192.168.2.0/24, metric: ???), (192.168.1.0/24, metric: 4), (192.168.1.0/24, metric: 2). Giá trị '???' là bao nhiêu?",
-    "options": [],
-    "correct": "3",
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **3**."
-  },
-  {
-    "uid": "Q-126",
-    "orig_ids": [
-      "#ospf-f-bus"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Hệ thống OSPF gồm 1 mạng trục backbone nối 4 router R1, R2, R3, R4, mỗi router nối với 1 mạng nghiệp vụ (192.169.1..4.0/24). Các router quảng bá OSPF cho tất cả các mạng kết nối trực tiếp. Các LSA được quảng bá trong hệ thống là:",
-    "options": [
-      "1 router-LSA",
-      "4 router-LSA",
-      "1 network-LSA",
-      "4 network-LSA"
-    ],
-    "correct": [
-      1,
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **4 router-LSA; 1 network-LSA**."
-  },
-  {
-    "uid": "Q-127",
-    "orig_ids": [
-      "#aa6960"
-    ],
-    "chapter": 2,
-    "type": "boolean",
-    "question": "Khi một router nhận được một Summary-LSA và cập nhật vào LS Database, nó có thực hiện chạy thuật toán tìm đường đi ngắn nhất (thuật toán SPF) cho các mạng \"ở xa\" (các prefix nằm trong các area khác) hay không?",
-    "options": [
-      "Có thực hiện",
-      "Không thực hiện"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Mục tiêu cốt lõi của OSPF Multi-Area là tránh chạy lại SPF! Khi nhận Summary-LSA (Type 3), router chỉ cộng trực tiếp cost từ mình đến ABR với metric trong Summary-LSA mà KHÔNG chạy lại thuật toán SPF."
-  },
-  {
-    "uid": "Q-128",
-    "orig_ids": [
-      "#64ad4a"
-    ],
-    "chapter": 2,
-    "type": "boolean",
-    "question": "Trong hệ thống OSPF nối hệ thống ngoài qua R(ASBR) -- Rx(external) (chú ý R3 và Rx cùng nối vào 1 switch!), ASBR lan truyền external-LSA cho Net1 và Net2 vào OSPF. Xem bảng routing của R1, R2, R3 bên trong OSPF, đối với prefix Net1 và Net2, next hop luôn luôn là router ASBR. Nhận định này đúng hay sai?",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Sai**."
-  },
-  {
-    "uid": "Q-129",
-    "orig_ids": [
-      "#41c254"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Router R kết nối 2 hệ thống: OSPF (2 prefix 172.1.0.0/16, 172.2.0.0/16) và RIP (3 prefix 192.168.1..3.0/24). Khai báo `redistribute rip` trong cấu hình OSPF của router R sẽ có những tác dụng gì?",
-    "options": [
-      "khai báo hệ thống OSPF được kết nối với một hệ thống ngoài (external) mà hệ thống ngoài này đang sử dụng RIP",
-      "khai báo hệ thống RIP được kết nối với một hệ thống ngoài (external) mà hệ thống ngoài này đang sử dụng OSPF",
-      "lan truyền 1 external-LSA 172.x.0.0/16",
-      "lan truyền 2 external-LSA 172.x.0.0/16",
-      "lan truyền 1 external-LSA 192.168.x.0/24",
-      "lan truyền 2 external-LSA 192.168.x.0/24",
-      "lan truyền 3 external-LSA 192.168.x.0/24"
-    ],
-    "correct": [
-      0,
-      6
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: khai báo hệ thống OSPF được kết nối với một hệ thống ngoài (external) mà hệ thống ngoài này đang sử dụng RIP; lan truyền 3 external-LSA 192.168.x.0/24."
-  },
-  {
-    "uid": "Q-130",
-    "orig_ids": [
-      "#f4605a-a"
-    ],
-    "chapter": 2,
-    "type": "boolean",
-    "question": "R1, R2, R3 chạy OSPF Area 0. R1 nối Internet qua NAT Gateway (10.0.2.0/24) và khai báo `redistribute connected`. Nhận định: Khai báo `redistribute connected` làm thay đổi hay không làm thay đổi bảng routing của R1?",
-    "options": [
-      "Khai báo redistribute connected làm thay đổi bảng routing của R1",
-      "Khai báo redistribute connected không làm thay đổi bảng routing của R1"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: Khai báo redistribute connected không làm thay đổi bảng routing của R1."
-  },
-  {
-    "uid": "Q-131",
-    "orig_ids": [
-      "#f4605a-e"
-    ],
-    "chapter": 2,
-    "type": "single",
-    "question": "Với khai báo `redistribute connected` trên R1 (R1 có default route 0.0.0.0 ra 10.0.2.2, còn R2 chỉ học thêm route 10.0.2.0/24 chứ không có default route 0.0.0.0/0), nhận định nào đúng?",
-    "options": [
-      "R1 kết nối thành công ra Internet (ping 8.8.8.8) thì R2 cũng kết nối thành công ra Internet",
-      "R1 kết nối thành công ra Internet (ping 8.8.8.8) nhưng R2 không kết nối thành công ra Internet"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: R1 kết nối thành công ra Internet (ping 8.8.8.8) nhưng R2 không kết nối thành công ra Internet."
-  },
-  {
-    "uid": "Q-132",
-    "orig_ids": [
-      "#45c933"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "OSPF multi area (Area 0 và Area 2 qua ABR): R thuộc Area 0 có cost đến prefix N (Area 2) đang là 125. Area 2 thay đổi -> ABR gửi summary-LSA (prefix_N, sum_N = 35). Biết cost từ R đến ABR là 100. R sẽ cập nhật cost mới đến prefix N là bao nhiêu?",
-    "options": [],
-    "correct": "135",
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi nhận Summary-LSA (Type 3), router KHÔNG chạy lại SPF mà tính trực tiếp: Cost mới = Cost(R → ABR) + sum_N (chọn min nếu qua nhiều ABR) = 135."
-  },
-  {
-    "uid": "Q-133",
+    "uid": "Q-082",
     "orig_ids": [
       "mooc_p015_q1"
     ],
@@ -3192,7 +2225,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **IP được sử dụng bằng cách tra cứu đường đi trong bảng routing. Routing protocol được sử dụng để tạo nên bảng routing.; IP được sử dụng khi đường đi đã được xây dựng bằng routing protocol, nên IP còn được gọi là \"routed protocol\"; Mọi router phải hiểu và trao đổi dữ liệu được với nhau bằng giao thức IP. Phần lớn router hiện nay đều có khả năng xử lý một số routing protocol để tự động xây dựng bảng routing.**."
   },
   {
-    "uid": "Q-134",
+    "uid": "Q-083",
     "orig_ids": [
       "mooc_p015_q2"
     ],
@@ -3215,7 +2248,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Cần thêm tầng mới để xử lý các gói tin routing protocol**."
   },
   {
-    "uid": "Q-135",
+    "uid": "Q-084",
     "orig_ids": [
       "mooc_p017_q1"
     ],
@@ -3240,7 +2273,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Là giao thức cho phép các router tự tìm đường (routing) đi đến các mạng đích mà không cần người quản trị thiết lập bảng routing; Là một trong các giao thức thuộc loại IGP; Đường đi được \"tìm\" theo tiêu chí cần ít nhất số lần nhảy qua các router trung gian**."
   },
   {
-    "uid": "Q-136",
+    "uid": "Q-085",
     "orig_ids": [
       "mooc_p017_q2a"
     ],
@@ -3262,7 +2295,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Transport**."
   },
   {
-    "uid": "Q-137",
+    "uid": "Q-086",
     "orig_ids": [
       "mooc_p017_q2b"
     ],
@@ -3285,7 +2318,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **520**."
   },
   {
-    "uid": "Q-138",
+    "uid": "Q-087",
     "orig_ids": [
       "mooc_p017_q3"
     ],
@@ -3309,7 +2342,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **224.0.0.9 là địa chỉ (IP multicast) để các router RIP trao đổi thông tin giữa các láng giềng; RIP không cần quá trình xác định router láng giềng mà đã tham gia vào địa chỉ multicast 224.0.0.9**."
   },
   {
-    "uid": "Q-139",
+    "uid": "Q-088",
     "orig_ids": [
       "mooc_p018_q4"
     ],
@@ -3335,7 +2368,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Dựa trên kết nối láng giềng (là kết nối trực tiếp giữa 2 router) để lan tỏa các dòng trong bảng routing (gọi là RTE - Route Table Entry), dần dần từ một router đến tất cả các router trong hệ thống; Tư tưởng cơ bản là khi Router nhận RTE chứa một network prefix (địa chỉ mạng) từ một router láng giềng, nó hiểu là router láng giềng này biết đường đi đến network prefix đó nên sẽ đưa vào bảng routing của mình (khi hoạt động, gặp một gói tin IP cần gửi đến network prefix chỉ cần forward gói tin IP về router láng giềng).; RTE chứa giá trị metric là khoảng cách từ router đến network prefix, nên khi cập nhật sang router láng giềng, metric được tăng lên 1.; Quá trình loan báo giữa các router với RIP sẽ dừng lại ở một điểm \"hội tụ\", khi mọi RTE đã được loan báo đến tất cả các router trong AS và các router tự xây dựng được cho mình bảng routing phù hợp**."
   },
   {
-    "uid": "Q-140",
+    "uid": "Q-089",
     "orig_ids": [
       "mooc_p020_q1"
     ],
@@ -3351,7 +2384,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **RTE1: network #1, next hop = R2, metric = 2; RTE2: network #2, next hop = R2, metric = 1**."
   },
   {
-    "uid": "Q-141",
+    "uid": "Q-090",
     "orig_ids": [
       "mooc_p020_q2"
     ],
@@ -3367,7 +2400,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **RTE3: network #1, next hop = R5, metric = 4; RTE4: network #2, next hop = R5, metric = 3**."
   },
   {
-    "uid": "Q-142",
+    "uid": "Q-091",
     "orig_ids": [
       "mooc_p022_q3"
     ],
@@ -3390,7 +2423,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **R6 không nhận được các RTE1 và RTE2 này được gửi từ Rn**."
   },
   {
-    "uid": "Q-143",
+    "uid": "Q-092",
     "orig_ids": [
       "mooc_p022_q4"
     ],
@@ -3413,7 +2446,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **R6 nhận được RTE1 và RTE2 từ Rn, cộng 1 vào metric và đưa vào bảng routing của mình**."
   },
   {
-    "uid": "Q-144",
+    "uid": "Q-093",
     "orig_ids": [
       "mooc_p023_q5"
     ],
@@ -3438,7 +2471,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **R2-R4; R6-Rn; R6-R5**."
   },
   {
-    "uid": "Q-145",
+    "uid": "Q-094",
     "orig_ids": [
       "mooc_p023_q6"
     ],
@@ -3461,7 +2494,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **network #1, next hop = R5, metric = vô cùng**."
   },
   {
-    "uid": "Q-146",
+    "uid": "Q-095",
     "orig_ids": [
       "mooc_p025_q2"
     ],
@@ -3484,7 +2517,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **ping hiển thị kết quả destination unreachable**."
   },
   {
-    "uid": "Q-147",
+    "uid": "Q-096",
     "orig_ids": [
       "mooc_p025_q3"
     ],
@@ -3508,7 +2541,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Bảng routing ở data-plane không có gì phân biệt giữa 2 loại RTE; Bảng routing ở control-plane phân biệt giữa 2 loại RTE bằng ký tự đầu tiên của RTE: R - RIP, S - static**."
   },
   {
-    "uid": "Q-148",
+    "uid": "Q-097",
     "orig_ids": [
       "mooc_p026_q4"
     ],
@@ -3531,7 +2564,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Router RIP nhận được RTE có metric nhỏ hơn sẽ lựa chọn \"tuyến đường\" này để đưa vào bảng routing.**."
   },
   {
-    "uid": "Q-149",
+    "uid": "Q-098",
     "orig_ids": [
       "mooc_p031_q1"
     ],
@@ -3557,7 +2590,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **OSPF hoạt động dựa trên một đồ thị được mô hình hóa từ hệ thống mạng, trong đó các nút đồ thị là các router, các cạnh đồ thị thể hiện kết nối giữa các router và giá (cost) của cạnh cho biết trạng thái đường truyền giữa các router.; Đồ thị mô hình hóa được các router OSPF tự động xây dựng và lưu trữ trên tất cả các router OSPF trong hệ thống; Việc tìm đường từ một router đến một network trở thành tìm đường đi tối ưu (có tổng cost nhỏ nhất) từ nút đại diện cho router trong đồ thị đến một nút lá đại diện cho network trong đồ thị; Thuật toán Dijkstra được chạy trên từng router, cho từng network prefix để xây dựng bảng routing**."
   },
   {
-    "uid": "Q-150",
+    "uid": "Q-099",
     "orig_ids": [
       "mooc_p033_q1a"
     ],
@@ -3579,7 +2612,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Link state**."
   },
   {
-    "uid": "Q-151",
+    "uid": "Q-100",
     "orig_ids": [
       "mooc_p033_q1b"
     ],
@@ -3601,7 +2634,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Link state database**."
   },
   {
-    "uid": "Q-152",
+    "uid": "Q-101",
     "orig_ids": [
       "mooc_p033_q1c"
     ],
@@ -3623,7 +2656,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Link state advertisement**."
   },
   {
-    "uid": "Q-153",
+    "uid": "Q-102",
     "orig_ids": [
       "mooc_p033_q2"
     ],
@@ -3646,7 +2679,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Kiểm tra phiên bản (version) của LSA này có mới hơn phiên bản LSA đang lưu trữ trong Link state database của mình hay không. Nếu lớn hơn thì mới lưu lại và chuyển tiếp đến router láng giềng**."
   },
   {
-    "uid": "Q-154",
+    "uid": "Q-103",
     "orig_ids": [
       "mooc_p036_q4a"
     ],
@@ -3668,7 +2701,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **LS age**."
   },
   {
-    "uid": "Q-155",
+    "uid": "Q-104",
     "orig_ids": [
       "mooc_p036_q4b"
     ],
@@ -3690,7 +2723,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **LS Sequence number**."
   },
   {
-    "uid": "Q-156",
+    "uid": "Q-105",
     "orig_ids": [
       "mooc_p036_q4c"
     ],
@@ -3712,7 +2745,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Adv router**."
   },
   {
-    "uid": "Q-157",
+    "uid": "Q-106",
     "orig_ids": [
       "mooc_p037_q5"
     ],
@@ -3735,7 +2768,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Có 4 link state và lan tỏa bằng 2 Router LSA**."
   },
   {
-    "uid": "Q-158",
+    "uid": "Q-107",
     "orig_ids": [
       "mooc_p037_q6"
     ],
@@ -3758,7 +2791,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Có 2 router LSA và 1 network LSA (network nối 2 router được coi là 1 mạng transit đặc biệt)**."
   },
   {
-    "uid": "Q-159",
+    "uid": "Q-108",
     "orig_ids": [
       "mooc_p041_q3"
     ],
@@ -3781,7 +2814,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **network 192.168.1.0/24 area 0**."
   },
   {
-    "uid": "Q-160",
+    "uid": "Q-109",
     "orig_ids": [
       "mooc_p042_q4"
     ],
@@ -3804,7 +2837,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Thiết lập băng thông kết nối mạng enp0s3 của router OSPF**."
   },
   {
-    "uid": "Q-161",
+    "uid": "Q-110",
     "orig_ids": [
       "mooc_p046_q1"
     ],
@@ -3830,7 +2863,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Khi trạng thái một kết nối mạng bị thay đổi, LSA được lan tỏa và cập nhật đến LS Database của tất cả các router. Cần chạy thuật toán Dijkstra trên mỗi router cho tất cả các mạng đích trong hệ thống để cập nhật đường định tuyến mới. Cơ chế này của OSPF khiến các router quá tải và không khả thi với mạng lớn, có số router nhiều.; Nếu chia hệ thống mạng thành các vùng, những vùng xa nhau có thể không cần \"vẽ lại đồ thị\" và cập nhật đường đi khi có thay đổi về trạng thái mạng, bởi vì đường đi giữa các vùng này có thể luôn cố định.; Router đặc biệt nằm ở rìa của một vùng (gọi là ABR) có vai trò tương tự như Gateway khi nối một mạng riêng với mạng Internet. ABR chịu trách nhiệm chuyển tiếp tất cả các gói tin IP qua lại giữa nội vùng và ngoại vùng. Điều này cho phép ngoại vùng không cần phải biết nội vùng có cấu trúc mạng hoặc trạng thái các đường truyền thay đổi thế nào.; Cần quy định phương pháp chia vùng để router tự động xác định ai là ABR cũng như hạn chế lan truyền các LSA giữa các vùng một cách không cần thiết. Giải pháp OSPF multi area yêu cầu chia vùng theo một backbone (vùng trung tâm) và các vùng nghiệp vụ phải kết nối vào vùng backbone này.**."
   },
   {
-    "uid": "Q-162",
+    "uid": "Q-111",
     "orig_ids": [
       "mooc_p047_q2"
     ],
@@ -3856,23 +2889,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Do các ABR tạo ra và lan truyền vào vùng ngoài, khi ABR nhận được Router LSA hoặc Network LSA ở vùng trong.; Số lượng Summary LSA được ABR tạo ra bằng với số network prefix ở vùng trong. Một cách cụ thể hơn, khi ABR nhận được một Router LSA hoặc Network LSA ở vùng trong, nó phải chạy thuật toán SPF (Dijkstra) để tính toán cost đến tất cả các network prefix trong vùng trong, và nếu có thay đổi về cost đến một network prefix nào đó, ABR lan tỏa ra vùng ngoài thông tin network prefix này bằng một Summary LSA cùng với giá trị cost mới (được đưa vào trường metric). Nếu Router LSA hoặc Network LSA làm thay đổi cost đi từ ABR đến tất cả các network trong nội vùng, thì ABR lan tỏa Summary LSA cho tất cả các network prefix của nội vùng.; Các router ở vùng ngoài nhận được Summary LSA sẽ không cần \"vẽ lại\" đồ thị mạng cũng như chạy lại thuật toán SPF; Đường đi từ một router vùng ngoài đến các network prefix ở vùng trong vẫn phải đi qua ABR, nhưng được cập nhật với giá trị cost mới (lấy từ metric trong Summary LSA)**."
   },
   {
-    "uid": "Q-163",
-    "orig_ids": [
-      "mooc_p048_q3"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "Trong video bài giảng, giả sử Router R thuộc Area 0 đang duy trì bảng routing chứa đường đi đến network N đâu đó trong Area 1. Hiện tại hệ thống các router OSPF đang vận hành với đường đi tối ưu từ R đến N là qua ABR R1 với tổng cost 150. Area 1 có thay đổi trạng thái mạng ở network #1 làm kích hoạt summary-LSA từ 2 ABR lan truyền sang Area 0. R nhận được các summary-LSA này với thông số lần lượt là R1:(prefix_N, sum_N = 55) và R2:(prefix_N, sum_N = 65). Biết rằng Area 0 không có thay đổi trạng thái, và cost đường đi từ R đến các ABR R1 và R2 vẫn duy trì lần lượt là 100 và 80. Hãy xác định đường đi tối ưu từ R đến N theo trạng thái mới của hệ thống mạng và tính toán giá trị cost của đường đi này.",
-    "options": [],
-    "correct": "145",
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi nhận Summary-LSA (Type 3), router KHÔNG chạy lại SPF mà tính trực tiếp: Cost mới = Cost(R → ABR) + sum_N (chọn min nếu qua nhiều ABR) = 145."
-  },
-  {
-    "uid": "Q-164",
+    "uid": "Q-112",
     "orig_ids": [
       "mooc_p051_q1"
     ],
@@ -3896,7 +2913,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Mỗi network prefix ở hệ thống ngoài được loan báo bằng một External-LSA vào trong hệ thống OSPF.; Cú pháp redistribute dùng để khai báo tự động cập nhật thông tin định tuyến của một hệ thống ngoài vào OSPF.**."
   },
   {
-    "uid": "Q-165",
+    "uid": "Q-113",
     "orig_ids": [
       "mooc_p051_q2a"
     ],
@@ -3919,7 +2936,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **192.168.56.0/24**."
   },
   {
-    "uid": "Q-166",
+    "uid": "Q-114",
     "orig_ids": [
       "mooc_p051_q2b"
     ],
@@ -3942,7 +2959,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **10.2.0.2/24**."
   },
   {
-    "uid": "Q-167",
+    "uid": "Q-115",
     "orig_ids": [
       "mooc_p052_q2c"
     ],
@@ -3965,7 +2982,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **10.2.0.2/24**."
   },
   {
-    "uid": "Q-168",
+    "uid": "Q-116",
     "orig_ids": [
       "mooc_p052_q2d"
     ],
@@ -3988,7 +3005,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **10.1.0.2/24**."
   },
   {
-    "uid": "Q-169",
+    "uid": "Q-117",
     "orig_ids": [
       "mooc_p054_q1"
     ],
@@ -4013,7 +3030,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Số lượng network ở hệ thống ngoài có thể là rất nhiều, không thể lan tỏa bằng External-LSA cho mỗi mạng ngoài được.; External-LSA cho network prefix 0.0.0.0/0 được lan truyền để đại diện cho tất cả các network ở ngoài hệ thống.; Áp dụng cơ chế default gateway để gộp tất cả các mạng ngoài, thay vì phải tạo từng dòng trong bảng routing.**."
   },
   {
-    "uid": "Q-170",
+    "uid": "Q-118",
     "orig_ids": [
       "mooc_p058_q9"
     ],
@@ -4029,47 +3046,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **Area 0: Router LSA = 4, Network LSA = 2, Summary LSA = 3; Area 1: Router LSA = 1, Network LSA = 0, Summary LSA = 2; Area 2: Router LSA = 2, Network LSA = 1, Summary LSA = 6**."
   },
   {
-    "uid": "Q-171",
-    "orig_ids": [
-      "hw2_1_p125_c22"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "Cho sơ đồ mạng gồm các router R và các host H1, H2:\n                   /----- H1: 192.168.1.10/24\nR1 -- R ----- .... ----- R2 ---- R3\n       \\                       / \\----- H2: 192.168.2.20/24\n        R4 ----------------- R5\n(Kết nối R1 <--> R2 được xây dựng bằng một trục các router R kết nối đôi một trực tiếp với nhau: R1--R--...--R--R--R2).\n\nMột số RIP message trên hệ thống như sau:\nR3 gửi: (192.168.2.0/24, metric: 0)\nR2 gửi: (192.168.1.0/24, metric: 0)\nR1 nhận: (192.168.2.0/24, metric: 3)\n         (192.168.2.0/24, metric: ???)\n         (192.168.1.0/24, metric: 4)\n         (192.168.1.0/24, metric: 2)\n\nHãy xác định giá trị metric (???) còn thiếu.",
-    "options": [],
-    "correct": "3",
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **3**."
-  },
-  {
-    "uid": "Q-172",
-    "orig_ids": [
-      "hw2_1_p128_c30"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Khi một kết nối mạng giữa 2 router RIP bị đứt, các router sẽ loan báo và cập nhật lại bảng routing như thế nào?",
-    "options": [
-      "Router tự động phát hiện kết nối mạng bị đứt và cập nhật bảng routing tức thời",
-      "Quản trị mạng cấu hình lại router RIP để thông báo kết nối mạng không dùng được",
-      "Router tự động (sau một khoảng thời gian định kỳ) lan truyền cập nhật bảng routing",
-      "Tự động lan truyền bảng routing định kỳ, kể cả trường hợp không có kết nối mạng bị đứt"
-    ],
-    "correct": [
-      2,
-      3
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Router tự động (sau một khoảng thời gian định kỳ) lan truyền cập nhật bảng routing; Tự động lan truyền bảng routing định kỳ, kể cả trường hợp không có kết nối mạng bị đứt**."
-  },
-  {
-    "uid": "Q-173",
+    "uid": "Q-119",
     "orig_ids": [
       "hw2_2_p130_s1_q1"
     ],
@@ -4085,7 +3062,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **3**."
   },
   {
-    "uid": "Q-174",
+    "uid": "Q-120",
     "orig_ids": [
       "hw2_2_p130_s1_q2"
     ],
@@ -4101,7 +3078,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **192.168.56.0/24**."
   },
   {
-    "uid": "Q-175",
+    "uid": "Q-121",
     "orig_ids": [
       "hw2_2_p130_s1_q3"
     ],
@@ -4117,7 +3094,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **224.0.0.9**."
   },
   {
-    "uid": "Q-176",
+    "uid": "Q-122",
     "orig_ids": [
       "hw2_2_p130_s1_q4"
     ],
@@ -4133,7 +3110,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **192.168.56.12**."
   },
   {
-    "uid": "Q-177",
+    "uid": "Q-123",
     "orig_ids": [
       "hw2_2_p130_s1_q5"
     ],
@@ -4149,7 +3126,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **224.0.0.9**."
   },
   {
-    "uid": "Q-178",
+    "uid": "Q-124",
     "orig_ids": [
       "hw2_2_p131_s2_q1"
     ],
@@ -4165,7 +3142,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **05:27:25.642964**."
   },
   {
-    "uid": "Q-179",
+    "uid": "Q-125",
     "orig_ids": [
       "hw2_2_p131_s2_q2"
     ],
@@ -4181,7 +3158,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **192.168.56.11**."
   },
   {
-    "uid": "Q-180",
+    "uid": "Q-126",
     "orig_ids": [
       "hw2_2_p131_s2_q3"
     ],
@@ -4197,7 +3174,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **192.168.1.0/24**."
   },
   {
-    "uid": "Q-181",
+    "uid": "Q-127",
     "orig_ids": [
       "hw2_2_p131_s2_q4"
     ],
@@ -4220,7 +3197,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Không liên quan**."
   },
   {
-    "uid": "Q-182",
+    "uid": "Q-128",
     "orig_ids": [
       "hw2_2_p132_s2_q5"
     ],
@@ -4241,31 +3218,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **Không phải**."
   },
   {
-    "uid": "Q-183",
-    "orig_ids": [
-      "hw3_1_p136_c43"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Mạng trục backbone nối chung 4 router R1, R2, R3, R4 để nối với 4 mạng nghiệp vụ (192.169.1.0/24 .. 192.169.4.0/24). Các router khai báo quảng bá thông tin OSPF cho tất cả các mạng mà nó kết nối trực tiếp. Các LSA được quảng bá trong hệ thống là:",
-    "options": [
-      "1 router-LSA",
-      "4 router-LSA",
-      "1 network-LSA",
-      "4 network-LSA"
-    ],
-    "correct": [
-      1,
-      2
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **4 router-LSA; 1 network-LSA**."
-  },
-  {
-    "uid": "Q-184",
+    "uid": "Q-129",
     "orig_ids": [
       "hw3_2_p139_s1_q1"
     ],
@@ -4281,7 +3234,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **192.168.1.2**."
   },
   {
-    "uid": "Q-185",
+    "uid": "Q-130",
     "orig_ids": [
       "hw3_2_p139_s1_q2"
     ],
@@ -4297,7 +3250,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **2.2.2.2**."
   },
   {
-    "uid": "Q-186",
+    "uid": "Q-131",
     "orig_ids": [
       "hw3_2_p139_s1_q3"
     ],
@@ -4313,7 +3266,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **224.0.0.5**."
   },
   {
-    "uid": "Q-187",
+    "uid": "Q-132",
     "orig_ids": [
       "hw3_2_p139_s1_q4"
     ],
@@ -4337,7 +3290,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **2 router LSA; 1 network LSA**."
   },
   {
-    "uid": "Q-188",
+    "uid": "Q-133",
     "orig_ids": [
       "hw3_2_p140_s2_q1"
     ],
@@ -4353,7 +3306,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **4**."
   },
   {
-    "uid": "Q-189",
+    "uid": "Q-134",
     "orig_ids": [
       "hw3_2_p140_s2_q2"
     ],
@@ -4369,7 +3322,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **4**."
   },
   {
-    "uid": "Q-190",
+    "uid": "Q-135",
     "orig_ids": [
       "hw3_2_p140_s2_q3"
     ],
@@ -4392,148 +3345,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 2 (IGP — RIP & OSPF Single/Multi-Area): Đáp án chính xác là **tất cả router cùng kết nối vào một đường trục**."
   },
   {
-    "uid": "Q-191",
-    "orig_ids": [
-      "hw4_1_p145_c54"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "Hệ thống OSPF multi area gồm Area 0 (R1 -- R2(ABR)) và Area 1 (R2(ABR) nối song song qua 2 mạng net1 và net2 đến R3, R3 nối mạng net3). Từng router khai báo kích hoạt OSPF trên tất cả các kết nối mạng của nó.\nHãy cho biết số lượng các summary-LSA được ABR quảng bá vào Area 0 để cung cấp các thông tin network trong Area 1 trong 4 trường hợp:\n1. Khi khởi tạo hệ thống\n2. Khi xuất hiện thay đổi trạng thái của net3\n3. Khi tốc độ kết nối của net2 tăng dần đều\n4. Khi tốc độ kết nối của net2 giảm dần đều",
-    "options": [],
-    "correct": "Khi khởi tạo hệ thống: 3; Khi xuất hiện thay đổi trạng thái của net3: 1; Khi tốc độ kết nối của net2 tăng dần đều: 2; Khi tốc độ kết nối net2 giảm dần đều: 1",
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **Khi khởi tạo hệ thống: 3; Khi xuất hiện thay đổi trạng thái của net3: 1; Khi tốc độ kết nối của net2 tăng dần đều: 2; Khi tốc độ kết nối net2 giảm dần đều: 1**."
-  },
-  {
-    "uid": "Q-192",
-    "orig_ids": [
-      "hw4_2_p147_s1_a"
-    ],
-    "chapter": 2,
-    "type": "boolean",
-    "question": "Hệ thống gồm 3 router R1, R2, R3 cùng dùng OSPF Area 0: (172.16.100.0/24)--R2--(192.168.1.0/24)--R1--(192.168.2.0/24)--R3--(172.16.200.0/24), và R1 nối NAT Gateway (Internet) qua mạng 10.0.2.0/24. R1 khai báo `redistribute connected`. Nhận định nào đúng?",
-    "options": [
-      "Khai báo redistribute connected làm thay đổi bảng routing của R1",
-      "Khai báo redistribute connected không làm thay đổi bảng routing của R1"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: Khai báo redistribute connected không làm thay đổi bảng routing của R1."
-  },
-  {
-    "uid": "Q-193",
-    "orig_ids": [
-      "hw4_2_p147_s1_b"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "Trong sơ đồ trên (R1 nối NAT Gateway qua 10.0.2.0/24 và khai báo `redistribute connected`), bảng routing của R2 cập nhật thêm dòng:\nDestination: 10.0.2.0, Gateway: 192.168.0.1, Genmask: 255.255.255.0.\nDòng \"Destination\" nào được cập nhật thêm vào bảng routing của R2 so với khi không khai báo `redistribute connected` trên R1 (chỉ nhập vào địa chỉ IP cột \"Destination\")?",
-    "options": [],
-    "correct": "10.0.2.0",
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **10.0.2.0**."
-  },
-  {
-    "uid": "Q-194",
-    "orig_ids": [
-      "hw4_2_p147_s1_c"
-    ],
-    "chapter": 2,
-    "type": "short",
-    "question": "Trong sơ đồ trên (R1 nối 1 mạng ngoài 10.0.2.0/24 qua NAT Gateway), khai báo `redistribute connected` trên R1 tạo ra bao nhiêu external-LSA lan tỏa vào hệ thống?",
-    "options": [],
-    "correct": "1",
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **1**."
-  },
-  {
-    "uid": "Q-195",
-    "orig_ids": [
-      "hw4_2_p147_s1_d"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Trong sơ đồ trên (R1 nối NAT Gateway qua 10.0.2.0/24), khai báo `redistribute connected` trên R1 có tác dụng gì?",
-    "options": [
-      "lan truyền External LSA 10.0.2.0 vào hệ thống OSPF",
-      "lan truyền các LSA lên kết nối mạng 10.0.2.0 của R1",
-      "thiết lập đường đi đến prefix 10.0.2.0 trong bảng routing của R2 và R3: next hop là R1",
-      "thiết lập default gateway của R2 và R3 là R1"
-    ],
-    "correct": [
-      0,
-      2
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: lan truyền External LSA 10.0.2.0 vào hệ thống OSPF; thiết lập đường đi đến prefix 10.0.2.0 trong bảng routing của R2 và R3: next hop là R1."
-  },
-  {
-    "uid": "Q-196",
-    "orig_ids": [
-      "hw4_2_p148_s1_e"
-    ],
-    "chapter": 2,
-    "type": "boolean",
-    "question": "Với khai báo `redistribute connected` trên R1 (chỉ lan truyền 10.0.2.0/24, không lan truyền default route 0.0.0.0/0), nhận định nào sau đây đúng?",
-    "options": [
-      "R1 kết nối thành công ra Internet (check bằng lệnh ping 8.8.8.8) thì R2 cũng kết nối thành công ra Internet",
-      "R1 kết nối thành công ra Internet (check bằng lệnh ping 8.8.8.8) nhưng R2 không kết nối thành công ra Internet"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: R1 kết nối thành công ra Internet (check bằng lệnh ping 8.8.8.8) nhưng R2 không kết nối thành công ra Internet."
-  },
-  {
-    "uid": "Q-197",
-    "orig_ids": [
-      "hw4_2_p148_s3"
-    ],
-    "chapter": 2,
-    "type": "multi",
-    "question": "Router R kết nối 2 hệ thống mạng sử dụng 2 IGP khác nhau là OSPF (có 2 prefix 172.1.0.0/16, 172.2.0.0/16) và RIP (có 3 prefix 192.168.1.0/24, 192.168.2.0/24, 192.168.3.0/24). Khai báo `redistribute rip` trong cấu hình OSPF của router R sẽ có những tác dụng gì?",
-    "options": [
-      "khai báo hệ thống OSPF được kết nối với một hệ thống ngoài (external) mà hệ thống ngoài này đang sử dụng RIP",
-      "khai báo hệ thống RIP được kết nối với một hệ thống ngoài (external) mà hệ thống ngoài này đang sử dụng OSPF",
-      "lan truyền 1 external-LSA 172.x.0.0/16",
-      "lan truyền 2 external-LSA 172.x.0.0/16",
-      "lan truyền 1 external-LSA 192.168.x.0/24",
-      "lan truyền 2 external-LSA 192.168.x.0/24",
-      "lan truyền 3 external-LSA 192.168.x.0/24"
-    ],
-    "correct": [
-      0,
-      6
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: khai báo hệ thống OSPF được kết nối với một hệ thống ngoài (external) mà hệ thống ngoài này đang sử dụng RIP; lan truyền 3 external-LSA 192.168.x.0/24."
-  },
-  {
-    "uid": "Q-198",
+    "uid": "Q-136",
     "orig_ids": [
       "#dce42a",
       "#f5ef5a",
@@ -4561,7 +3373,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **Admin phải khai báo địa chỉ IP của từng router láng giềng**."
   },
   {
-    "uid": "Q-199",
+    "uid": "Q-137",
     "orig_ids": [
       "#337995",
       "#37995b",
@@ -4590,7 +3402,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **dựa vào AS number khi khai báo router BGP láng giềng**."
   },
   {
-    "uid": "Q-200",
+    "uid": "Q-138",
     "orig_ids": [
       "#4e208a",
       "#a4ad32",
@@ -4621,7 +3433,7 @@ window.QUESTIONS_DATA = [
     "explanation": "ISP nhận dải 221.30.48.0–221.30.63.255 (16 mạng /24 = 1 block /20) nên quảng bá 1 block /20. My backbone nhận 221.30.48.0–221.30.50.255 (3 mạng /24: .48, .49, .50) gộp tối ưu thành 1 block /23 (.48–.49) và 1 block /24 (.50)."
   },
   {
-    "uid": "Q-201",
+    "uid": "Q-139",
     "orig_ids": [
       "#74b584",
       "#a874b5",
@@ -4648,7 +3460,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **Đúng**."
   },
   {
-    "uid": "Q-202",
+    "uid": "Q-140",
     "orig_ids": [
       "#a2adf5",
       "#adf54a",
@@ -4677,7 +3489,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **Ghi nhận nội dung và quảng bá prefix này đến router láng giềng tiếp theo**."
   },
   {
-    "uid": "Q-203",
+    "uid": "Q-141",
     "orig_ids": [
       "#0def66",
       "#def661",
@@ -4705,11 +3517,12 @@ window.QUESTIONS_DATA = [
     "explanation": "BGP xét Weight cao nhất trước (bước 1), rồi mới đến Local Preference (bước 2) và AS_PATH ngắn nhất (bước 4). Nếu Weight bằng nhau thì tuyến có AS_PATH ngắn hơn thắng; nếu một tuyến có Weight lớn hơn thì tuyến đó thắng dù AS_PATH dài hơn."
   },
   {
-    "uid": "Q-204",
+    "uid": "Q-142",
     "orig_ids": [
       "#2d28bd",
       "#b9dc14",
-      "hw5_p154_c58"
+      "hw5_p154_c58",
+      "#47b9dc"
     ],
     "chapter": 3,
     "type": "multi",
@@ -4729,17 +3542,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: 172.16.0.0/24; 192.168.42.0/24."
   },
   {
-    "uid": "Q-205",
+    "uid": "Q-143",
     "orig_ids": [
       "#1cf4e0",
       "#b2fed0",
-      "hw5_p155_c60"
+      "hw5_p155_c60",
+      "#2fed01"
     ],
     "chapter": 3,
     "type": "multi",
@@ -4754,6 +3569,7 @@ window.QUESTIONS_DATA = [
       2
     ],
     "sources": [
+      "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
@@ -4762,7 +3578,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **router nhận được bản ghi eBGP; router nhận được bản ghi IGP**."
   },
   {
-    "uid": "Q-206",
+    "uid": "Q-144",
     "orig_ids": [
       "#6d7d1e",
       "#986d7d",
@@ -4787,17 +3603,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: 172.16.0.0/24; 192.168.3.0/24; 192.168.41.0/24."
   },
   {
-    "uid": "Q-207",
+    "uid": "Q-145",
     "orig_ids": [
       "#26c94b",
       "#30c682",
-      "#f3bc30"
+      "#f3bc30",
+      "hw5_p156_c62"
     ],
     "chapter": 3,
     "type": "boolean",
@@ -4812,17 +3630,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
-      "IP - quiz thầy Hoàng kì 20252.pdf"
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **sai**."
   },
   {
-    "uid": "Q-208",
+    "uid": "Q-146",
     "orig_ids": [
       "#5e0cb2",
       "#e3ea37",
-      "#ea37d6"
+      "#ea37d6",
+      "hw5_p156_c63"
     ],
     "chapter": 3,
     "type": "single",
@@ -4840,17 +3660,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
-      "IP - quiz thầy Hoàng kì 20252.pdf"
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Theo thứ tự BGP Decision Process mặc định (bỏ qua Weight cục bộ): Local Preference (cao hơn) → AS Path (ngắn hơn) → Multi-Exit Discriminator / MED (nhỏ hơn)."
   },
   {
-    "uid": "Q-209",
+    "uid": "Q-147",
     "orig_ids": [
       "#2cb91d",
       "#91d811",
-      "hw5_p156_c64"
+      "hw5_p156_c64",
+      "#11bbba"
     ],
     "chapter": 3,
     "type": "multi",
@@ -4867,6 +3689,7 @@ window.QUESTIONS_DATA = [
       2
     ],
     "sources": [
+      "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
@@ -4875,11 +3698,12 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **cập nhật AS Path; chuyển tiếp thông tin cho router BGP láng giềng; lan truyền thông tin prefix từ BGP vào nội bộ AS với giao thức IGP**."
   },
   {
-    "uid": "Q-210",
+    "uid": "Q-148",
     "orig_ids": [
       "#171f1b",
       "#71f1b3",
-      "hw5_p157_c67"
+      "hw5_p157_c67",
+      "#539e17"
     ],
     "chapter": 3,
     "type": "multi",
@@ -4899,13 +3723,14 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: 11.0.0.0/8; 172.16.0.0/24."
   },
   {
-    "uid": "Q-211",
+    "uid": "Q-149",
     "orig_ids": [
       "#e87685",
       "#fe8768",
@@ -4927,15 +3752,17 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "BGP xét Weight cao nhất trước (bước 1), rồi mới đến Local Preference (bước 2) và AS_PATH ngắn nhất (bước 4). Nếu Weight bằng nhau thì tuyến có AS_PATH ngắn hơn thắng; nếu một tuyến có Weight lớn hơn thì tuyến đó thắng dù AS_PATH dài hơn."
   },
   {
-    "uid": "Q-212",
+    "uid": "Q-150",
     "orig_ids": [
-      "#f65603-1"
+      "#f65603-1",
+      "hw5_p154_c57"
     ],
     "chapter": 3,
     "type": "short",
@@ -4943,15 +3770,17 @@ window.QUESTIONS_DATA = [
     "options": [],
     "correct": "165000",
     "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Công thức Control Plane (RIB): nhận toàn bộ prefix từ từng nguồn kết nối riêng lẻ = (số prefix Internet × 2 ISP) + số prefix Peer + số prefix OSPF nội bộ = 165000."
   },
   {
-    "uid": "Q-213",
+    "uid": "Q-151",
     "orig_ids": [
-      "#f65603-2"
+      "#f65603-2",
+      "hw5_p154_c57"
     ],
     "chapter": 3,
     "type": "short",
@@ -4959,61 +3788,14 @@ window.QUESTIONS_DATA = [
     "options": [],
     "correct": "88000",
     "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Công thức Control Plane (RIB): nhận toàn bộ prefix từ từng nguồn kết nối riêng lẻ = (số prefix Internet × 2 ISP) + số prefix Peer + số prefix OSPF nội bộ = 88000."
   },
   {
-    "uid": "Q-214",
-    "orig_ids": [
-      "#2fed01"
-    ],
-    "chapter": 3,
-    "type": "multi",
-    "question": "Bảng routing của một router BGP có thể được tính toán lại và cập nhật trong các trường hợp nào?",
-    "options": [
-      "router nhận được bản ghi iBGP",
-      "router nhận được bản ghi eBGP",
-      "router nhận được bản ghi IGP"
-    ],
-    "correct": [
-      1,
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **router nhận được bản ghi eBGP; router nhận được bản ghi IGP**."
-  },
-  {
-    "uid": "Q-215",
-    "orig_ids": [
-      "#11bbba"
-    ],
-    "chapter": 3,
-    "type": "multi",
-    "question": "Khi nhận được bản ghi eBGP, router sẽ thực hiện những công việc nào sau đây?",
-    "options": [
-      "cập nhật AS Path",
-      "chuyển tiếp thông tin cho router BGP láng giềng",
-      "lan truyền thông tin prefix từ BGP vào nội bộ AS với giao thức IGP",
-      "tính toán đường đi tối ưu theo thuật toán distance vector hoặc Dijkstra"
-    ],
-    "correct": [
-      0,
-      1,
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **cập nhật AS Path; chuyển tiếp thông tin cho router BGP láng giềng; lan truyền thông tin prefix từ BGP vào nội bộ AS với giao thức IGP**."
-  },
-  {
-    "uid": "Q-216",
+    "uid": "Q-152",
     "orig_ids": [
       "#f8f656-1"
     ],
@@ -5029,7 +3811,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **192000**."
   },
   {
-    "uid": "Q-217",
+    "uid": "Q-153",
     "orig_ids": [
       "#f8f656-2"
     ],
@@ -5045,110 +3827,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **103000**."
   },
   {
-    "uid": "Q-218",
-    "orig_ids": [
-      "#47b9dc"
-    ],
-    "chapter": 3,
-    "type": "multi",
-    "question": "Dữ liệu control plane của một router BGP gồm: B>* 10.0.0.0/8; S>* 11.0.0.0/8; C>* 192.168.3.0/24; C>* 192.168.41.0/24; O>* 192.168.42.0/24. Khai báo BGP: `export 172.16.0.0/24` và `redistribute OSPF`. Router BGP sẽ loan báo thông tin 2 prefix nào?",
-    "options": [
-      "10.0.0.0/8",
-      "11.0.0.0/8",
-      "172.16.0.0/24",
-      "192.168.3.0/24",
-      "192.168.41.0/24",
-      "192.168.42.0/24"
-    ],
-    "correct": [
-      2,
-      5
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: 172.16.0.0/24; 192.168.42.0/24."
-  },
-  {
-    "uid": "Q-219",
-    "orig_ids": [
-      "#539e17"
-    ],
-    "chapter": 3,
-    "type": "multi",
-    "question": "Dữ liệu control plane của một router BGP gồm: B>* 10.0.0.0/8; S>* 11.0.0.0/8; C>* 192.168.3.0/24; C>* 192.168.41.0/24; O>* 192.168.42.0/24. Khai báo BGP: `export 172.16.0.0/24` và `redistribute static`. Router BGP sẽ loan báo thông tin prefix nào?",
-    "options": [
-      "10.0.0.0/8",
-      "11.0.0.0/8",
-      "172.16.0.0/24",
-      "192.168.3.0/24",
-      "192.168.41.0/24",
-      "192.168.42.0/24"
-    ],
-    "correct": [
-      1,
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: 11.0.0.0/8; 172.16.0.0/24."
-  },
-  {
-    "uid": "Q-220",
-    "orig_ids": [
-      "#6d7d1e"
-    ],
-    "chapter": 3,
-    "type": "multi",
-    "question": "Dữ liệu control plane của một router BGP gồm: B>* 10.0.0.0/8; S>* 11.0.0.0/8; C>* 192.168.3.0/24; C>* 192.168.41.0/24; O>* 192.168.42.0/24. Khai báo BGP: `export 172.16.0.0/24` và `redistribute connected`. Router BGP sẽ loan báo thông tin prefix nào?",
-    "options": [
-      "10.0.0.0/8",
-      "11.0.0.0/8",
-      "172.16.0.0/24",
-      "192.168.3.0/24",
-      "192.168.41.0/24",
-      "192.168.42.0/24"
-    ],
-    "correct": [
-      2,
-      3,
-      4
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Lệnh `redistribute <nguồn>` chỉ lấy các tuyến thuộc đúng nguồn khai báo (static = S, connected = C, ospf = O, rip = R) từ bảng định tuyến để quảng bá sang giao thức đích, kèm các prefix khai báo tường minh (export/network). Đáp án đúng: 172.16.0.0/24; 192.168.3.0/24; 192.168.41.0/24."
-  },
-  {
-    "uid": "Q-221",
-    "orig_ids": [
-      "#e87685"
-    ],
-    "chapter": 3,
-    "type": "single",
-    "question": "BGP table (Default local pref 100, local AS 65100):\n172.16.0.0/16: Next Hop 192.168.4.2, Weight 10, Path 65500 i\n172.16.0.0/16: Next Hop 192.168.1.2, Weight 10, Path 65200 65300 65400 i\nNext hop của prefix 172.16.0.0/16 trong routing table là:",
-    "options": [
-      "10.0.0.0",
-      "192.168.4.2",
-      "192.168.1.2",
-      "11.0.0.0",
-      "không xác định được"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "BGP xét Weight cao nhất trước (bước 1), rồi mới đến Local Preference (bước 2) và AS_PATH ngắn nhất (bước 4). Nếu Weight bằng nhau thì tuyến có AS_PATH ngắn hơn thắng; nếu một tuyến có Weight lớn hơn thì tuyến đó thắng dù AS_PATH dài hơn."
-  },
-  {
-    "uid": "Q-222",
+    "uid": "Q-154",
     "orig_ids": [
       "mooc_p064_q1"
     ],
@@ -5173,7 +3852,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **Trong nội bộ một AS, các router sử dụng Interior Gateway Protocol (IGP) như OSPF hoặc RIP để tìm đường đi tối ưu dựa trên metric nội bộ.; Giữa các AS, Exterior Gateway Protocol (EGP) – cụ thể là BGP – được dùng để trao đổi thông tin định tuyến, đồng thời hỗ trợ áp dụng chính sách định tuyến theo quan hệ peering hoặc uplink/downlink.; Trong kiến trúc backbone, BGP đóng vai trò thiết yếu giúp các AS quảng bá prefix mạng của mình ra Internet, từ đó hình thành một bảng định tuyến toàn cầu.**."
   },
   {
-    "uid": "Q-223",
+    "uid": "Q-155",
     "orig_ids": [
       "mooc_p066_q1"
     ],
@@ -5198,7 +3877,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **Các router BGP thuộc các AS được admin khai báo cấu hình kết nối đôi một láng giềng với nhau, theo cơ chế TCP Socket cổng 179. Mạng lưới kết nối các BGP này tạo nên một backbone kết nối các AS.; Các network prefix trong một AS được loan báo bằng các thông điệp BGP đến các AS khác thông qua mạng lưới BGP. Cơ chế loan báo dựa trên quá trình trao đổi thông điệp BGP giữa các router láng giềng; Thông điệp eBGP được sử dụng để trao đổi thông tin định tuyến giữa các BGP thuộc AS khác nhau, trong khi iBGP hoạt động giữa các BGP thuộc cùng một AS.**."
   },
   {
-    "uid": "Q-224",
+    "uid": "Q-156",
     "orig_ids": [
       "mooc_p066_q2"
     ],
@@ -5223,7 +3902,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **Các router BGP chuyển tiếp gói tin BGP trên tầng TCP Socket, độc lập với tầng IP bên dưới. Cho nên eBGP với iBGP đều được chuyển tiếp giống nhau giữa các router BGP.; Để ngăn chặn việc lan tỏa các thông điệp BGP theo một vòng (loop) giữa các router BGP, eBGP dựa vào AS_PATH trong khi iBGP dựa vào cơ chế nội bộ của AS (ví dụ split-horizon của RIP, hay thuật toán đường đi ngắn nhất SPF của OSPF).; Khi loan báo iBGP, mọi router IGP trong AS phải mở phiên socket BGP trực tiếp với nhau để luân chuyển gói tin BGP.**."
   },
   {
-    "uid": "Q-225",
+    "uid": "Q-157",
     "orig_ids": [
       "mooc_p069_q1"
     ],
@@ -5248,7 +3927,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **BGP cho phép quản trị viên ưu tiên đường đi ra khỏi AS bằng cách tăng giá trị LOCAL_PREF, giúp kiểm soát lưu lượng đi ra (outbound traffic).; Thuộc tính MED (Multi-Exit Discriminator) được dùng để gợi ý cho AS lân cận chọn đường vào AS của mình (inbound traffic) qua cổng mong muốn.; Các chính sách BGP có thể được triển khai thông qua route-maps hoặc policy filters, cho phép chấp nhận, loại bỏ hoặc sửa đổi các thuộc tính route theo ý muốn của quản trị viên mạng.**."
   },
   {
-    "uid": "Q-226",
+    "uid": "Q-158",
     "orig_ids": [
       "mooc_p071_q1"
     ],
@@ -5273,7 +3952,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **Router BGP khi nhận loan báo từ láng giềng, trước tiên là nó xác minh thông điệp eBGP, kiểm tra tính hợp lệ của các thuộc tính như AS_PATH, hay ebgp-requires-policy trước khi chấp nhận.; Nếu là một thông điệp eBGP hợp lệ, nó sẽ được lưu vào Adj-RIB-In; sau đó router BGP áp dụng chính sách (policy) để chọn đường định tuyến phù hợp đến network prefix (ở bên ngoài AS) có trong eBGP này. Trường hợp được chọn, đường định tuyến có next hop chính là router BGP láng giềng đã gửi thông điệp eBGP.; Sau khi được thiết lập, đường định tuyến đến network prefix ở bên ngoài AS sẽ chỉ được lưu trong bảng định tuyến của router BGP mà không được BGP lan tỏa đến các router khác trong AS. Có nghĩa là các router khác trong AS không được cập nhật đường đi đến network prefix này.**."
   },
   {
-    "uid": "Q-227",
+    "uid": "Q-159",
     "orig_ids": [
       "mooc_p074_q2"
     ],
@@ -5299,67 +3978,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **Tại AS123 cần quảng bá toàn bộ local network từ IGP vào BGP, nên sử dụng cú pháp redistribute rip cho cấu hình BGP.; Tại AS123 cần quảng bá toàn bộ external network từ BGP vào IGP, nên sử dụng cú pháp redistribute bgp cho cấu hình RIP.; Tại AS456 cần quảng bá toàn bộ local network từ IGP vào BGP, nên sử dụng cú pháp redistribute ospf cho cấu hình BGP.; Tại AS456 cần quảng bá toàn bộ external network từ BGP vào IGP, nên sử dụng cú pháp redistribute bgp cho cấu hình OSPF.**."
   },
   {
-    "uid": "Q-228",
-    "orig_ids": [
-      "hw5_p154_c57"
-    ],
-    "chapter": 3,
-    "type": "short",
-    "question": "Một hệ thống có Internet backbone kết nối BGP với tổng prefix là 77.000. Router R là gateway duy nhất của mạng OSPF nội bộ (có 3.000 prefix), kết nối Internet qua 2 ISP (ISP #1 và ISP #2) và peering với một network khác có 8.000 prefix.\nHãy tính:\n1. Số đường đi (route) được xây dựng trong control plane của router R\n2. Số đường đi trong data plane (routing table) của R",
-    "options": [],
-    "correct": "Control plane: 165.000 (77.000*2 + 8.000 + 3.000); Data plane: 88.000 (77.000 + 8.000 + 3.000)",
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **Control plane: 165.000 (77.000*2 + 8.000 + 3.000); Data plane: 88.000 (77.000 + 8.000 + 3.000)**."
-  },
-  {
-    "uid": "Q-229",
-    "orig_ids": [
-      "hw5_p156_c62"
-    ],
-    "chapter": 3,
-    "type": "boolean",
-    "question": "Có thể khẳng định đường routing từ một router đến một prefix chính là bằng đường đi qua các router BGP ngược theo thứ tự thông điệp BGP đã đi qua?",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 3 (EGP — BGP & Chính sách liên AS): Đáp án chính xác là **Sai**."
-  },
-  {
-    "uid": "Q-230",
-    "orig_ids": [
-      "hw5_p156_c63"
-    ],
-    "chapter": 3,
-    "type": "single",
-    "question": "Khi lựa chọn đường đi theo quy tắc policy, ưu tiên nào được các router BGP áp dụng theo mặc định?",
-    "options": [
-      "Local preference, AS path, multi-exit discriminator",
-      "AS path, local preference, multi-exit discriminator",
-      "AS path, multi-exit discriminator, local preference",
-      "Multi-exit discriminator, AS path, local preference"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Theo thứ tự BGP Decision Process mặc định (bỏ qua Weight cục bộ): Local Preference (cao hơn) → AS Path (ngắn hơn) → Multi-Exit Discriminator / MED (nhỏ hơn)."
-  },
-  {
-    "uid": "Q-231",
+    "uid": "Q-160",
     "orig_ids": [
       "#c3a215",
       "#da2bdd",
@@ -5388,7 +4007,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: Địa chỉ IP của người đang nói chuyện nằm cùng mạng với IP của mình."
   },
   {
-    "uid": "Q-232",
+    "uid": "Q-161",
     "orig_ids": [
       "#27f77a",
       "#7f77a7",
@@ -5417,7 +4036,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: Một header IP mới được thêm vào gói tin gốc, tạo ra một tunnel và chuyển gói tin qua mạng Internet.."
   },
   {
-    "uid": "Q-233",
+    "uid": "Q-162",
     "orig_ids": [
       "#8a8c2b",
       "#a07449",
@@ -5444,7 +4063,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Đúng**."
   },
   {
-    "uid": "Q-234",
+    "uid": "Q-163",
     "orig_ids": [
       "#6c7c89",
       "#7d30f8",
@@ -5474,7 +4093,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Không có cơ chế nào. DHCP được thiết kế không tính đến việc tránh giả mạo máy chủ**."
   },
   {
-    "uid": "Q-235",
+    "uid": "Q-164",
     "orig_ids": [
       "#269746",
       "#90a55a",
@@ -5505,7 +4124,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **như một prefix của ISP, được ISP export đến các AS backbone Internet; như một AS kết nối BGP với ISP; như một mạng LAN độc lập (tự chủ admin) và kết nối với backbone của ISP bằng một router**."
   },
   {
-    "uid": "Q-236",
+    "uid": "Q-165",
     "orig_ids": [
       "#103059",
       "#8d887d",
@@ -5532,7 +4151,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Có thể**."
   },
   {
-    "uid": "Q-237",
+    "uid": "Q-166",
     "orig_ids": [
       "#1e4398-a",
       "#3b6f75-a",
@@ -5561,7 +4180,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: không phân biết được theo các yêu tố trên."
   },
   {
-    "uid": "Q-238",
+    "uid": "Q-167",
     "orig_ids": [
       "#5c6cbe-a",
       "#974d24-a",
@@ -5588,7 +4207,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: Không phải. Hệ thống vẫn chạy với cấu hình này."
   },
   {
-    "uid": "Q-239",
+    "uid": "Q-168",
     "orig_ids": [
       "#5c6cbe-b",
       "#974d24-b",
@@ -5617,40 +4236,12 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **192.168.1.1**."
   },
   {
-    "uid": "Q-240",
-    "orig_ids": [
-      "#3374bc",
-      "#374bc0",
-      "hw1_4_p119_c19"
-    ],
-    "chapter": 4,
-    "type": "multi",
-    "question": "Cho sơ đồ kết nối mạng như sau: [Host 10.0.0.100/24 (default gateway 10.0.0.1) nối qua Switch đến G1 (10.0.0.1/24, static route đến Network X via 10.0.0.2) và G2 (10.0.0.2/24, nối Network X).]\nGiải thích:\n1. Gateway G1 có địa chỉ 10.0.0.1 nhận gói tin IP từ nguồn phát (là máy Host có địa chỉ 10.0.0.100) để gửi đến một máy trong Network X\n2. Gateway G1 kiểm tra bảng định tuyến của nó và phát hiện next hop là G2 (có địa chỉ 10.0.0.2).\n3. Địa chỉ next hop (G2) được xác định nằm cùng mạng với địa chỉ nguồn của gói tin IP (10.0.0.0/24). Như vậy là xuất hiện tình huống routing vòng vì trạm nguồn có thể gửi gói tin IP đến ngay G2 mà không cần đi qua G1). Kết quả là gói tin ICPM redirect được gửi đến nguồn phát, thông báo trạm nguồn có thể gửi trực tiếp gói tin qua gateway G2 (là đường không bị routing vòng).\n4. Gateway G1 vẫn tiếp tục chuyển tiếp gói tin đến G2 theo qui tắc như là next hop.\nHãy chọn các nhận định đúng:",
-    "options": [
-      "quá trình routing vòng vẫn tiếp diễn nhưng gói tin vẫn gửi đến đích",
-      "Gói tin trả lời từ Network X về máy Host, đi qua G2 và vòng qua G1 rồi mới đến máy Host",
-      "Máy Host gửi gói tin đến Network X phải chuyển tiếp qua G1 vì tại máy Host khai báo G1 là default gateway",
-      "G1 xác định next hop cho gói tin gửi đến Network X là G2 vì nó được khai báo trong bảng routing của G1"
-    ],
-    "correct": [
-      0,
-      2,
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf",
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-241",
+    "uid": "Q-169",
     "orig_ids": [
       "#3cb738",
       "#8b6b0c",
-      "#bc00cc"
+      "#bc00cc",
+      "hw6_1_p161_c73"
     ],
     "chapter": 4,
     "type": "single",
@@ -5667,17 +4258,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
-      "IP - quiz thầy Hoàng kì 20252.pdf"
+      "IP - quiz thầy Hoàng kì 20252.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: IP-in-IP trong VPN thường kết hợp mã hóa SSL/TLS và giao thức HMAC để đảm bảo tính toàn vẹn và xác thực của dữ liệu truyền tải qua kết nối đường hầm Internet.."
   },
   {
-    "uid": "Q-242",
+    "uid": "Q-170",
     "orig_ids": [
       "#b5f97b",
       "#f97bd4",
-      "hw6_1_p161_c75"
+      "hw6_1_p161_c75",
+      "#9e9ca2"
     ],
     "chapter": 4,
     "type": "multi",
@@ -5695,16 +4288,18 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Customer Provision VPN và Provider Provision VPN đều tập trung vào việc cung cấp dịch vụ VPN cho người dùng.; Một mô hình nào đặc trưng bởi việc khách hàng tự quản lý và duy trì kết nối VPN của mình, trong khi mô hình kia là do nhà cung cấp dịch vụ quản lý.**."
   },
   {
-    "uid": "Q-243",
+    "uid": "Q-171",
     "orig_ids": [
       "#7b44b1",
-      "hw6_1_p162_c76"
+      "hw6_1_p162_c76",
+      "#2b0bfa"
     ],
     "chapter": 4,
     "type": "multi",
@@ -5723,17 +4318,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **sử dụng địa chỉ IP private khi kết nối Internet; phục vụ các hoạt động nghiệp vụ trên mạng của một tổ chức**."
   },
   {
-    "uid": "Q-244",
+    "uid": "Q-172",
     "orig_ids": [
       "#0e5d03",
       "#e0e5d0",
-      "hw6_1_p162_c78"
+      "hw6_1_p162_c78",
+      "#8a52c6"
     ],
     "chapter": 4,
     "type": "multi",
@@ -5751,13 +4348,14 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **ping vào `www.hust.edu.vn` thấy thành công, có nghĩa là đường truyền từ máy client đến máy chủ web thông suốt; Đường truyền thông mà truy nhập trang web www.hust.edu.vn không được thì có thể dịch vụ trang web đang không hoạt động**."
   },
   {
-    "uid": "Q-245",
+    "uid": "Q-173",
     "orig_ids": [
       "#3ca2e3",
       "#d35877",
@@ -5777,11 +4375,12 @@ window.QUESTIONS_DATA = [
     "explanation": "Đáp án chuẩn được đối chiếu từ hệ thống bài tập IT5651 của thầy Hoàng: **router**."
   },
   {
-    "uid": "Q-246",
+    "uid": "Q-174",
     "orig_ids": [
       "#8e7e84",
       "#e5e765",
-      "hw6_1_p163_c82"
+      "hw6_1_p163_c82",
+      "#5f39fb"
     ],
     "chapter": 4,
     "type": "boolean",
@@ -5796,13 +4395,14 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: Sai."
   },
   {
-    "uid": "Q-247",
+    "uid": "Q-175",
     "orig_ids": [
       "#266af5",
       "#92be50",
@@ -5832,11 +4432,12 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Được quy hoạch dựa theo sơ đồ kết nối mạng nội bộ và phù hợp với kết nối ra Internet; Được thiết lập cấu hình trên từng trạm làm việc; Có thể được thiết lập chung cho toàn bộ trạm thông qua dịch vụ DHCP**."
   },
   {
-    "uid": "Q-248",
+    "uid": "Q-176",
     "orig_ids": [
       "#3b6f75-b",
       "#6f63b6-b",
-      "hw6_2_p165_s1_b"
+      "hw6_2_p165_s1_b",
+      "#1e4398-b"
     ],
     "chapter": 4,
     "type": "multi",
@@ -5856,17 +4457,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **R1; Host; gateway Internet**."
   },
   {
-    "uid": "Q-249",
+    "uid": "Q-177",
     "orig_ids": [
       "#044bc9-a",
       "#8044bc-a",
-      "hw6_2_p166_s2_a"
+      "hw6_2_p166_s2_a",
+      "#34469b-a"
     ],
     "chapter": 4,
     "type": "multi",
@@ -5884,17 +4487,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: R2: 10.10.1.1/24, R1: 192.168.1.1/24; R2: 10.10.0.1/16, R1: 192.168.0.1/16."
   },
   {
-    "uid": "Q-250",
+    "uid": "Q-178",
     "orig_ids": [
       "#044bc9-b",
       "#8044bc-b",
-      "hw6_2_p166_s2_b"
+      "hw6_2_p166_s2_b",
+      "#34469b-b"
     ],
     "chapter": 4,
     "type": "single",
@@ -5911,17 +4516,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: nguồn: 10.10.1.25, đích: 192.168.1.20."
   },
   {
-    "uid": "Q-251",
+    "uid": "Q-179",
     "orig_ids": [
       "#34469b-d",
       "#8044bc-d",
-      "hw6_2_p166_s2_d"
+      "hw6_2_p166_s2_d",
+      "#044bc9-d"
     ],
     "chapter": 4,
     "type": "multi",
@@ -5938,44 +4545,21 @@ window.QUESTIONS_DATA = [
       3
     ],
     "sources": [
+      "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **X nhận địa chỉ local 192.168.1.x khi tham gia VPN với office #1; gói tin gửi từ X đến C được đi vòng qua R1 và R2; tồn tại một gói tin IP 3 lớp được truyển trên Internet (IP trong IP và trong một IP khác nữa)**."
+    "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: X nhận địa chỉ local 192.168.1.x khi tham gia VPN với office #1; gói tin gửi từ X đến C được đi vòng qua R1 và R2; tồn tại một gói tin IP 3 lớp được truyền trên Internet (IP trong IP và trong một IP khác nữa)."
   },
   {
-    "uid": "Q-252",
-    "orig_ids": [
-      "#897dfd-a",
-      "#8f9897-a",
-      "hw1_4_p118_c18a"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "Cho sơ đồ kết nối mạng như sau: [Host (10.0.0.100/24, default gateway 10.0.0.1) nối qua Switch đến G1 (10.0.0.1/24) và G2 (10.0.0.2/24 nối Network X). G1 có static route đến Network X via 10.0.0.2. Hoạt động: (1) DATA Host->G1; (2) G1 tra route; (3) ICMP Redirect G1->Host; (4) DATA G1->G2.]\nCác hoạt động đánh số từ 1 đến 4 trên hình vẽ là kết quả của lệnh `ping` sau đây:\n```\n$ ping 203.162.0.11\nPING 203.162.0.11 56(84) bytes of data.\nFrom 10.0.0.1: icmp_seq=1 Redirect Host(New nexthop: a.b.c.d)\n64 bytes from 203.162.0.11: icmp_seq=1 ttl=62 time=4.24 ms\nFrom 10.0.0.1: icmp_seq=1 Redirect Host(New nexthop: a.b.c.d)\n64 bytes from 203.162.0.11: icmp_seq=2 ttl=62 time=5.05 ms\n```\nCâu hỏi (a): Giá trị của a.b.c.d là 10.0.0.1",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf",
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-253",
+    "uid": "Q-180",
     "orig_ids": [
       "#5c6cbe-d",
       "#d974d2-d",
-      "hw6_2_p168_s3_d"
+      "hw6_2_p168_s3_d",
+      "#974d24-d"
     ],
     "chapter": 4,
     "type": "single",
@@ -5991,6 +4575,7 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
@@ -5998,10 +4583,11 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 203.162.15.38, đích: 8.8.8.8)**."
   },
   {
-    "uid": "Q-254",
+    "uid": "Q-181",
     "orig_ids": [
       "#f1e85f",
-      "hw6_1_p163_c81"
+      "hw6_1_p163_c81",
+      "#1e85ff"
     ],
     "chapter": 4,
     "type": "multi",
@@ -6018,16 +4604,19 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Gói tin DHCP được broadcast ở tầng data link đến toàn bộ broadcast zone tầng 2; Gói tin DHCP được multicast đến các DHCP server theo dải địa chỉ IP multicast**."
   },
   {
-    "uid": "Q-255",
+    "uid": "Q-182",
     "orig_ids": [
       "#d974d2-c",
-      "hw6_2_p167_s3_c"
+      "hw6_2_p167_s3_c",
+      "#974d24-c",
+      "#5c6cbe-c"
     ],
     "chapter": 4,
     "type": "single",
@@ -6043,16 +4632,20 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 192.168.1.20, đích: 8.8.8.8)**."
+    "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 192.168.1.20, đích: 8.8.8.8)."
   },
   {
-    "uid": "Q-256",
+    "uid": "Q-183",
     "orig_ids": [
       "#d974d2-e",
-      "hw6_2_p168_s3_e"
+      "hw6_2_p168_s3_e",
+      "#974d24-e",
+      "#5c6cbe-e"
     ],
     "chapter": 4,
     "type": "single",
@@ -6068,16 +4661,20 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 10.0.0.15, đích: 8.8.8.8)**."
+    "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 10.0.0.15, đích: 8.8.8.8)."
   },
   {
-    "uid": "Q-257",
+    "uid": "Q-184",
     "orig_ids": [
       "#d974d2-f",
-      "hw6_2_p168_s3_f"
+      "hw6_2_p168_s3_f",
+      "#974d24-f",
+      "#5c6cbe-f"
     ],
     "chapter": 4,
     "type": "single",
@@ -6093,16 +4690,20 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 8.8.8.8, đích: 203.162.15.38)**."
+    "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 8.8.8.8, đích: 203.162.15.38)."
   },
   {
-    "uid": "Q-258",
+    "uid": "Q-185",
     "orig_ids": [
       "#d974d2-g",
-      "hw6_2_p168_s3_g"
+      "hw6_2_p168_s3_g",
+      "#974d24-g",
+      "#5c6cbe-g"
     ],
     "chapter": 4,
     "type": "single",
@@ -6118,16 +4719,20 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 8.8.8.8, đích: 10.0.0.15)**."
+    "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 8.8.8.8, đích: 10.0.0.15)."
   },
   {
-    "uid": "Q-259",
+    "uid": "Q-186",
     "orig_ids": [
       "#d974d2-h",
-      "hw6_2_p168_s3_h"
+      "hw6_2_p168_s3_h",
+      "#974d24-h",
+      "#5c6cbe-h"
     ],
     "chapter": 4,
     "type": "single",
@@ -6143,16 +4748,20 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 8.8.8.8, đích: 192.168.1.20)**."
+    "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 8.8.8.8, đích: 192.168.1.20)."
   },
   {
-    "uid": "Q-260",
+    "uid": "Q-187",
     "orig_ids": [
       "#044bc9-c",
-      "hw6_2_p166_s2_c"
+      "hw6_2_p166_s2_c",
+      "#8044bc-c",
+      "#34469b-c"
     ],
     "chapter": 4,
     "type": "single",
@@ -6168,16 +4777,20 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: nguồn: 203.162.0.11, đích: 210.126.15.34."
   },
   {
-    "uid": "Q-261",
+    "uid": "Q-188",
     "orig_ids": [
       "#044bc9-e",
-      "hw6_2_p167_s2_e"
+      "hw6_2_p167_s2_e",
+      "#8044bc-e",
+      "#34469b-e"
     ],
     "chapter": 4,
     "type": "boolean",
@@ -6191,16 +4804,20 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Không thể**."
+    "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: Không thể."
   },
   {
-    "uid": "Q-262",
+    "uid": "Q-189",
     "orig_ids": [
       "#3b6f75-c",
-      "hw6_2_p165_s1_c"
+      "hw6_2_p165_s1_c",
+      "#6f63b6-c",
+      "#1e4398-c"
     ],
     "chapter": 4,
     "type": "multi",
@@ -6218,16 +4835,20 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **B; R1**."
   },
   {
-    "uid": "Q-263",
+    "uid": "Q-190",
     "orig_ids": [
       "#3b6f75-d",
-      "hw6_2_p165_s1_d"
+      "hw6_2_p165_s1_d",
+      "#6f63b6-d",
+      "#1e4398-d"
     ],
     "chapter": 4,
     "type": "single",
@@ -6243,16 +4864,20 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 8.8.8.8, đích: 10.0.0.15)."
   },
   {
-    "uid": "Q-264",
+    "uid": "Q-191",
     "orig_ids": [
       "#3b6f75-e",
-      "hw6_2_p166_s1_e"
+      "hw6_2_p166_s1_e",
+      "#6f63b6-e",
+      "#1e4398-e"
     ],
     "chapter": 4,
     "type": "single",
@@ -6268,880 +4893,15 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 8.8.8.8, đích: 192.168.1.15)."
   },
   {
-    "uid": "Q-265",
-    "orig_ids": [
-      "#1e85ff"
-    ],
-    "chapter": 4,
-    "type": "multi",
-    "question": "Khi một trạm kết nối vào mạng nội bộ, nó gửi yêu cầu đến DHCP server xin cấp địa chỉ IP. Máy chủ DHCP được xác định thế nào để nhận yêu cầu DHCP từ máy trạm?",
-    "options": [
-      "địa chỉ DHCP server được cấu hình trước trong máy trạm",
-      "gói tin DHCP được IP broadcast đến toàn bộ hệ thống mạng nội bộ",
-      "gói tin HDCP được broadcast ở tầng data link đến toàn bộ broadcast zone tầng 2",
-      "gói tin HDCP được multicast đến các DHCP server theo dải địa chỉ IP multicast"
-    ],
-    "correct": [
-      2,
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **gói tin HDCP được broadcast ở tầng data link đến toàn bộ broadcast zone tầng 2; gói tin HDCP được multicast đến các DHCP server theo dải địa chỉ IP multicast**."
-  },
-  {
-    "uid": "Q-266",
-    "orig_ids": [
-      "#6f63b6-c"
-    ],
-    "chapter": 4,
-    "type": "multi",
-    "question": "[Cùng sơ đồ ở câu #6f63b6]\nCâu hỏi (c): Các máy A, B và Host có địa chỉ IP thuộc cùng dải net id là 192.168.1.0/24. Khi máy A gửi gói tin broadcast đến địa chỉ 192.168.1.255 thì các máy nào nhận được?",
-    "options": [
-      "B",
-      "R1",
-      "Host",
-      "gateway Internet",
-      "Google server"
-    ],
-    "correct": [
-      0,
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **B; R1**."
-  },
-  {
-    "uid": "Q-267",
-    "orig_ids": [
-      "#6f63b6-d"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "[Cùng sơ đồ ở câu #6f63b6]\nCâu hỏi (d): Gói tin ICMP Echo Reply được gửi Google về đến máy R1 trong các lệnh ping trên máy A và B có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 8.8.8.8, đích: 192.168.1.20)",
-      "(nguồn: 8.8.8.8, đích: 10.0.0.15)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.25)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.15)"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 8.8.8.8, đích: 10.0.0.15)**."
-  },
-  {
-    "uid": "Q-268",
-    "orig_ids": [
-      "#6f63b6-e"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "[Cùng sơ đồ ở câu #6f63b6]\nCâu hỏi (e): Gói tin ICMP Echo Reply được gửi Google về đến máy Host trong các lệnh ping trên máy A và B có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 8.8.8.8, đích: 192.168.1.25)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.15)",
-      "(nguồn: 8.8.8.8, đích: 10.0.0.15)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.20)"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 8.8.8.8, đích: 192.168.1.15)**."
-  },
-  {
-    "uid": "Q-269",
-    "orig_ids": [
-      "#8044bc-c"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "[Cùng sơ đồ 2 office VPN net-to-net ở câu #8044bc]\nCâu hỏi (c): Hacker ngồi ngoài office của công ty đang nghe lén dữ liệu A đang gửi cho C. Hãy cho biết địa chỉ IP của gói tin mà hacker nhận được",
-    "options": [
-      "nguồn: 10.10.1.25, đích: 192.168.1.20",
-      "nguồn: 203.162.0.11, đích: 210.126.15.34",
-      "nguồn: 210.126.15.34, đích: 203.162.0.11",
-      "nguồn: 192.168.1.20, đích: 10.10.1.25"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **nguồn: 203.162.0.11, đích: 210.126.15.34**."
-  },
-  {
-    "uid": "Q-270",
-    "orig_ids": [
-      "#8044bc-e"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "[Cùng sơ đồ 2 office VPN net-to-net ở câu #8044bc]\nCâu hỏi (e): A và B chia sẻ một số thư mục và máy in trong mạng nội bộ của office #1. Máy C và D có thể truy nhập đến các tài nguyên này thông qua VPN đã thiết lập giữa 2 office hay không?",
-    "options": [
-      "Có thể",
-      "Không thể"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Không thể**."
-  },
-  {
-    "uid": "Q-271",
-    "orig_ids": [
-      "#974d24-c"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "[Cùng sơ đồ ở câu #974d24]\nCâu hỏi (c): Gói tin ICMP Echo Request được gửi từ lệnh ping trên máy A đến máy Google có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 192.168.1.20, đích: 10.0.0.15)",
-      "(nguồn: 10.0.0.15, đích: 8.8.8.8)",
-      "(nguồn: 192.168.1.20, đích: 8.8.8.8)",
-      "(nguồn: 192.168.1.20, đích: 192.168.1.15)"
-    ],
-    "correct": [
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 192.168.1.20, đích: 8.8.8.8)**."
-  },
-  {
-    "uid": "Q-272",
-    "orig_ids": [
-      "#974d24-d"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "[Cùng sơ đồ ở câu #974d24]\nCâu hỏi (d): Gói tin ICMP Echo Request nhận được trên máy Google trong lệnh ping từ máy A có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 203.162.15.38, đích: 8.8.8.8)",
-      "(nguồn: 192.168.1.15, đích: 8.8.8.8)",
-      "(nguồn: 192.168.1.20, đích: 8.8.8.8)",
-      "(nguồn: 10.0.0.15, đích: 8.8.8.8)"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 203.162.15.38, đích: 8.8.8.8)**."
-  },
-  {
-    "uid": "Q-273",
-    "orig_ids": [
-      "#974d24-e"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "[Cùng sơ đồ ở câu #974d24]\nCâu hỏi (e): Gói tin ICMP Echo Request khi đi ra khỏi R1 trong lệnh ping từ máy A có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 192.168.1.20, đích: 8.8.8.8)",
-      "(nguồn: 192.168.1.15, đích: 8.8.8.8)",
-      "(nguồn: 203.162.15.38, đích: 8.8.8.8)",
-      "(nguồn: 10.0.0.15, đích: 8.8.8.8)"
-    ],
-    "correct": [
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 10.0.0.15, đích: 8.8.8.8)**."
-  },
-  {
-    "uid": "Q-274",
-    "orig_ids": [
-      "#974d24-f"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "[Cùng sơ đồ ở câu #974d24]\nCâu hỏi (f): Gói tin ICMP Echo Reply gửi từ Google trong lệnh ping từ máy A khi đi đến Internet gateway có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 8.8.8.8, đích: 192.168.1.15)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.20)",
-      "(nguồn: 8.8.8.8, đích: 10.0.0.15)",
-      "(nguồn: 8.8.8.8, đích: 203.162.15.38)"
-    ],
-    "correct": [
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 8.8.8.8, đích: 203.162.15.38)**."
-  },
-  {
-    "uid": "Q-275",
-    "orig_ids": [
-      "#974d24-g"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "[Cùng sơ đồ ở câu #974d24]\nCâu hỏi (g): Gói tin ICMP Echo Reply gửi từ Google trong lệnh ping từ máy A khi đi đến máy R1 có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 8.8.8.8, đích: 192.168.1.20)",
-      "(nguồn: 8.8.8.8, đích: 203.162.15.38)",
-      "(nguồn: 8.8.8.8, đích: 10.0.0.15)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.15)"
-    ],
-    "correct": [
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 8.8.8.8, đích: 10.0.0.15)**."
-  },
-  {
-    "uid": "Q-276",
-    "orig_ids": [
-      "#974d24-h"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "[Cùng sơ đồ ở câu #974d24]\nCâu hỏi (h): Gói tin ICMP Echo Reply gửi từ Google trong lệnh ping từ máy A khi đi đến máy A có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 8.8.8.8, đích: 203.162.15.38)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.20)",
-      "(nguồn: 8.8.8.8, đích: 10.0.0.15)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.15)"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **(nguồn: 8.8.8.8, đích: 192.168.1.20)**."
-  },
-  {
-    "uid": "Q-277",
-    "orig_ids": [
-      "#897dfd-b"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "[Cùng sơ đồ và kết quả ping 203.162.0.11 ở câu #897dfd]\nCâu hỏi (b): Gói tin số 1 trong hình vẽ là ICMP Echo Request có địa chỉ nguồn là 10.0.0.100 và đích là 203.162.0.11",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Đúng**."
-  },
-  {
-    "uid": "Q-278",
-    "orig_ids": [
-      "#897dfd-c"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "[Cùng sơ đồ và kết quả ping 203.162.0.11 ở câu #897dfd]\nCâu hỏi (c): Gói tin số 4 và gói tin số 1 là giống nhau",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Đúng**."
-  },
-  {
-    "uid": "Q-279",
-    "orig_ids": [
-      "#897dfd-d"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "[Cùng sơ đồ và kết quả ping 203.162.0.11 ở câu #897dfd]\nCâu hỏi (d): Gói tin ICMP Echo Reply không được thể hiện trên hình vẽ",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Đúng**."
-  },
-  {
-    "uid": "Q-280",
-    "orig_ids": [
-      "#897dfd-e"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "[Cùng sơ đồ và kết quả ping 203.162.0.11 ở câu #897dfd]\nCâu hỏi (e): ICMP Redirect thông báo đang có hiện tượng routing đi vòng. Để loại bỏ tình huống này, cần thêm một gateway nữa vào routing table của máy Host",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-281",
-    "orig_ids": [
-      "#8f9897-b"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "Cho sơ đồ ICMP Redirect (Host 10.0.0.100 -> G1 10.0.0.1 -> G2 10.0.0.2 -> Network X) với lệnh `ping 203.162.0.11`.\nCâu hỏi (b): Gói tin số 1 trong hình vẽ là ICMP Echo Request có địa chỉ nguồn là 10.0.0.100 và đích là 203.162.0.11. Đúng hay Sai?",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-282",
-    "orig_ids": [
-      "#8f9897-c"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "Cho sơ đồ ICMP Redirect (Host 10.0.0.100 -> G1 10.0.0.1 -> G2 10.0.0.2 -> Network X) với lệnh `ping 203.162.0.11`.\nCâu hỏi (c): Gói tin số 4 và gói tin số 1 là giống nhau. Đúng hay Sai?",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-283",
-    "orig_ids": [
-      "#8f9897-d"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "Cho sơ đồ ICMP Redirect (Host 10.0.0.100 -> G1 10.0.0.1 -> G2 10.0.0.2 -> Network X) với lệnh `ping 203.162.0.11`.\nCâu hỏi (d): Gói tin ICMP Echo Reply không được thể hiện trên hình vẽ. Đúng hay Sai?",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-284",
-    "orig_ids": [
-      "#8f9897-e"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "Cho sơ đồ ICMP Redirect (Host 10.0.0.100 -> G1 10.0.0.1 -> G2 10.0.0.2 -> Network X) với lệnh `ping 203.162.0.11`.\nCâu hỏi (e): ICMP Redirect thông báo đang có hiện tượng routing đi vòng. Để loại bỏ tình huống này, cần thêm một gateway nữa vào routing table của máy Host. Đúng hay Sai?",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-285",
-    "orig_ids": [
-      "#044bc9-d"
-    ],
-    "chapter": 4,
-    "type": "multi",
-    "question": "Mô hình VPN net-to-net IP tunneling giữa Office #1 (192.168.1.0/24, R1 public: 203.162.0.11) và Office #2 (10.10.1.0/24, R2 public: 210.126.15.34).\nCâu hỏi (d): Các office cung cấp VPN host-to-net để nhân viên có thể làm việc từ xa. Các gateway R1 và R2 có thêm vai trò là Access server/VPN server và sử dụng giải pháp IP tunneling. Điều gì xảy ra khi máy X trên Internet truy nhập VPN của office #1 và kết nối đến máy C tại office #2?",
-    "options": [
-      "X nhận địa chỉ local 192.168.1.x khi tham gia VPN với office #1",
-      "X nhận địa chỉ local 10.10.1.x khi kết nối VPN với C tại office #2",
-      "gói tin gửi từ X đến C được đi vòng qua R1 và R2",
-      "tồn tại một gói tin IP 3 lớp được truyền trên Internet (IP trong IP và trong một IP khác nữa)"
-    ],
-    "correct": [
-      0,
-      2,
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: X nhận địa chỉ local 192.168.1.x khi tham gia VPN với office #1; gói tin gửi từ X đến C được đi vòng qua R1 và R2; tồn tại một gói tin IP 3 lớp được truyền trên Internet (IP trong IP và trong một IP khác nữa)."
-  },
-  {
-    "uid": "Q-286",
-    "orig_ids": [
-      "#2b0bfa"
-    ],
-    "chapter": 4,
-    "type": "multi",
-    "question": "Chọn 2 nhận định đúng dưới đây về mạng nội bộ (private network):",
-    "options": [
-      "là một mạng LAN",
-      "là một Autonomous System (AS)",
-      "sử dụng địa chỉ IP private khi kết nối Internet",
-      "tách rời khỏi Internet để đảm bảo an toàn",
-      "phục vụ các hoạt động nghiệp vụ trên mạng của một tổ chức"
-    ],
-    "correct": [
-      2,
-      4
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **sử dụng địa chỉ IP private khi kết nối Internet; phục vụ các hoạt động nghiệp vụ trên mạng của một tổ chức**."
-  },
-  {
-    "uid": "Q-287",
-    "orig_ids": [
-      "#9e9ca2"
-    ],
-    "chapter": 4,
-    "type": "multi",
-    "question": "So sánh mô hình Customer Provision VPN và Provider Provision VPN, hãy chọn 2 phương án đúng:",
-    "options": [
-      "Customer Provision VPN và Provider Provision VPN đều tập trung vào việc cung cấp dịch vụ VPN cho người dùng.",
-      "Một mô hình đặc trưng bởi việc khách hàng tự quản lý và duy trì kết nối VPN của mình, trong khi mô hình kia là do nhà cung cấp dịch vụ quản lý.",
-      "Customer Provision VPN thường sử dụng giao thức routing riêng, trong khi Provider Provision VPN thường sử dụng giao thức routing chuẩn.",
-      "Provider Provision VPN được xem xét là giải pháp linh hoạt hơn, trong khi Customer Provision VPN thường được chọn để tối ưu hóa hiệu suất."
-    ],
-    "correct": [
-      0,
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Customer Provision VPN và Provider Provision VPN đều tập trung vào việc cung cấp dịch vụ VPN cho người dùng.; Một mô hình đặc trưng bởi việc khách hàng tự quản lý và duy trì kết nối VPN của mình, trong khi mô hình kia là do nhà cung cấp dịch vụ quản lý.**."
-  },
-  {
-    "uid": "Q-288",
-    "orig_ids": [
-      "#8a52c6"
-    ],
-    "chapter": 4,
-    "type": "multi",
-    "question": "Laptop kết nối WiFi quán cafe, mở web www.hust.edu.vn không được nhưng chạy `ping www.hust.edu.vn` phân giải ra 202.191.57.199 và nhận Reply bình thường. Đưa ra các nhận định đúng:",
-    "options": [
-      "Kết nối WIFI không thành công",
-      "ping vào www.hust.edu.vn thấy thành công, có nghĩa là đường truyền từ máy client đến máy chủ web thông suốt",
-      "Đường truyền thông mà truy nhập trang web www.hust.edu.vn không được thì có thể dịch vụ trang web đang không hoạt động",
-      "Có thể dịch vụ DNS đang không hoạt động"
-    ],
-    "correct": [
-      1,
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **ping vào www.hust.edu.vn thấy thành công, có nghĩa là đường truyền từ máy client đến máy chủ web thông suốt; Đường truyền thông mà truy nhập trang web www.hust.edu.vn không được thì có thể dịch vụ trang web đang không hoạt động**."
-  },
-  {
-    "uid": "Q-289",
-    "orig_ids": [
-      "#5f39fb"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "Nhân viên công ty X dùng WiFi sân bay (IP 10.1.2.123) kết nối VPN host-to-net về công ty nhận IP 192.168.1.20. Đồng nghiệp cũng VPN về công ty và chat với cô. Trong chương trình chat, đồng nghiệp \"nhìn thấy\" nhân viên đang kết nối tại địa chỉ 10.1.2.123. Đúng hay sai?",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: Sai."
-  },
-  {
-    "uid": "Q-290",
-    "orig_ids": [
-      "#34469b-a"
-    ],
-    "chapter": 4,
-    "type": "multi",
-    "question": "Hai văn phòng kết nối VPN net-to-net (IP tunneling) qua R1 (public 203.162.0.11, nội bộ có A 192.168.1.20/24, B 192.168.1.25/24) và R2 (public 210.126.15.34, nội bộ có C 10.10.1.25/24, D 10.10.1.20/24). Câu (a): Quy hoạch địa chỉ IP nội bộ của các gateway có thể là:",
-    "options": [
-      "R1: 10.10.1.1/24, R2: 192.168.1.1/24",
-      "R2: 10.10.1.1/24, R1: 192.168.1.1/24",
-      "R2: 10.10.0.1/16, R1: 192.168.0.1/16",
-      "không cấu hình, để ISP cấp địa chỉ IP động"
-    ],
-    "correct": [
-      1,
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: R2: 10.10.1.1/24, R1: 192.168.1.1/24; R2: 10.10.0.1/16, R1: 192.168.0.1/16."
-  },
-  {
-    "uid": "Q-291",
-    "orig_ids": [
-      "#34469b-b"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "Trong mô hình VPN net-to-net (A 192.168.1.20 -- R1 203.162.0.11 -- Internet -- R2 210.126.15.34 -- C 10.10.1.25), câu (b): Địa chỉ IP của gói tin khi trạm A nhận dữ liệu từ trạm C qua VPN là:",
-    "options": [
-      "nguồn: 192.168.1.20, đích: 10.10.1.25",
-      "nguồn: 10.10.1.25, đích: 192.168.1.20",
-      "nguồn: 210.126.15.34, đích: 203.162.0.11",
-      "nguồn: 203.162.0.11, đích: 210.126.15.34"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: nguồn: 10.10.1.25, đích: 192.168.1.20."
-  },
-  {
-    "uid": "Q-292",
-    "orig_ids": [
-      "#34469b-c"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "Trong mô hình VPN net-to-net (A 192.168.1.20 -- R1 203.162.0.11 -- Internet -- R2 210.126.15.34 -- C 10.10.1.25), câu (c): Hacker ngồi ngoài office nghe lén dữ liệu A đang gửi cho C sẽ thấy địa chỉ IP của gói tin là:",
-    "options": [
-      "nguồn: 192.168.1.20, đích: 10.10.1.25",
-      "nguồn: 10.10.1.25, đích: 192.168.1.20",
-      "nguồn: 210.126.15.34, đích: 203.162.0.11",
-      "nguồn: 203.162.0.11, đích: 210.126.15.34"
-    ],
-    "correct": [
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: nguồn: 203.162.0.11, đích: 210.126.15.34."
-  },
-  {
-    "uid": "Q-293",
-    "orig_ids": [
-      "#34469b-e"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "A và B chia sẻ một số thư mục và máy in trong mạng nội bộ của office #1 (dựa trên broadcast LAN). Máy C và D ở office #2 có thể truy nhập đến các tài nguyên này thông qua VPN IP-in-IP layer 3 giữa 2 office hay không?",
-    "options": [
-      "Có thể",
-      "Không thể"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: Không thể."
-  },
-  {
-    "uid": "Q-294",
-    "orig_ids": [
-      "#5c6cbe-c"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "Trong sơ đồ NAT nhiều tầng (A 192.168.1.20 ping 8.8.8.8), gói tin ICMP Echo Request được gửi từ máy A có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 10.0.0.15, đích: 8.8.8.8)",
-      "(nguồn: 192.168.1.20, đích: 8.8.8.8)",
-      "(nguồn: 192.168.1.20, đích: 10.0.0.15)",
-      "(nguồn: 192.168.1.20, đích: 192.168.1.15)"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 192.168.1.20, đích: 8.8.8.8)."
-  },
-  {
-    "uid": "Q-295",
-    "orig_ids": [
-      "#5c6cbe-e"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "Trong sơ đồ NAT nhiều tầng trên, gói tin ICMP Echo Request khi đi ra khỏi R1 có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 203.162.15.38, đích: 8.8.8.8)",
-      "(nguồn: 192.168.1.15, đích: 8.8.8.8)",
-      "(nguồn: 10.0.0.15, đích: 8.8.8.8)",
-      "(nguồn: 192.168.1.20, đích: 8.8.8.8)"
-    ],
-    "correct": [
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 10.0.0.15, đích: 8.8.8.8)."
-  },
-  {
-    "uid": "Q-296",
-    "orig_ids": [
-      "#5c6cbe-f"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "Trong sơ đồ NAT nhiều tầng trên, gói tin ICMP Echo Reply gửi từ Google khi đi đến Internet gateway có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 8.8.8.8, đích: 203.162.15.38)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.15)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.20)",
-      "(nguồn: 8.8.8.8, đích: 10.0.0.15)"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 8.8.8.8, đích: 203.162.15.38)."
-  },
-  {
-    "uid": "Q-297",
-    "orig_ids": [
-      "#5c6cbe-g"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "Trong sơ đồ NAT nhiều tầng trên, gói tin ICMP Echo Reply gửi từ Google khi đi đến máy R1 có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 8.8.8.8, đích: 192.168.1.20)",
-      "(nguồn: 8.8.8.8, đích: 203.162.15.38)",
-      "(nguồn: 8.8.8.8, đích: 10.0.0.15)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.15)"
-    ],
-    "correct": [
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 8.8.8.8, đích: 10.0.0.15)."
-  },
-  {
-    "uid": "Q-298",
-    "orig_ids": [
-      "#5c6cbe-h"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "Trong sơ đồ NAT nhiều tầng trên, gói tin ICMP Echo Reply gửi từ Google khi đi đến máy A có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 8.8.8.8, đích: 10.0.0.15)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.20)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.15)",
-      "(nguồn: 8.8.8.8, đích: 203.162.15.38)"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 8.8.8.8, đích: 192.168.1.20)."
-  },
-  {
-    "uid": "Q-299",
-    "orig_ids": [
-      "#1e4398-b"
-    ],
-    "chapter": 4,
-    "type": "multi",
-    "question": "Trong hệ thống NAT nhiều tầng (A, B -- R1 -- Host -- gateway Internet -- Google), chức năng NAT đang được vận hành trên các máy nào trong hệ thống?",
-    "options": [
-      "A và B",
-      "R1",
-      "Host",
-      "gateway Internet",
-      "Google server"
-    ],
-    "correct": [
-      1,
-      2,
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **R1; Host; gateway Internet**."
-  },
-  {
-    "uid": "Q-300",
-    "orig_ids": [
-      "#1e4398-c"
-    ],
-    "chapter": 4,
-    "type": "multi",
-    "question": "Trong hệ thống NAT nhiều tầng trên, A (192.168.1.20), B (192.168.1.25) và Host (192.168.1.15) có IP cùng dải net id 192.168.1.0/24. Khi máy A gửi gói tin broadcast đến địa chỉ 192.168.1.255 thì các máy nào nhận được?",
-    "options": [
-      "B",
-      "R1",
-      "Host",
-      "gateway Internet",
-      "Google server"
-    ],
-    "correct": [
-      0,
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **B; R1**."
-  },
-  {
-    "uid": "Q-301",
-    "orig_ids": [
-      "#1e4398-d"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "Trong hệ thống NAT nhiều tầng trên, gói tin ICMP Echo Reply từ Google về đến máy R1 có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 8.8.8.8, đích: 192.168.1.20)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.15)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.25)",
-      "(nguồn: 8.8.8.8, đích: 10.0.0.15)"
-    ],
-    "correct": [
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 8.8.8.8, đích: 10.0.0.15)."
-  },
-  {
-    "uid": "Q-302",
-    "orig_ids": [
-      "#1e4398-e"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "Trong hệ thống NAT nhiều tầng trên, gói tin ICMP Echo Reply từ Google về đến máy Host có địa chỉ nguồn và đích là:",
-    "options": [
-      "(nguồn: 8.8.8.8, đích: 192.168.1.15)",
-      "(nguồn: 8.8.8.8, đích: 10.0.0.15)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.25)",
-      "(nguồn: 8.8.8.8, đích: 192.168.1.20)"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Theo cơ chế NAT nhiều tầng (A → R1 → Host → Gateway → Google): Ở chiều đi, mỗi thiết bị NAT thay IP nguồn bằng IP mặt ngoài của nó (đích luôn là 8.8.8.8). Ở chiều về, mỗi thiết bị NAT tra bảng ánh xạ và đổi ngược IP đích về IP nội bộ tương ứng. Đáp án: (nguồn: 8.8.8.8, đích: 192.168.1.15)."
-  },
-  {
-    "uid": "Q-303",
+    "uid": "Q-192",
     "orig_ids": [
       "mooc_p079_q1"
     ],
@@ -7162,7 +4922,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Sai**."
   },
   {
-    "uid": "Q-304",
+    "uid": "Q-193",
     "orig_ids": [
       "mooc_p079_q2a"
     ],
@@ -7186,7 +4946,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Gateway**."
   },
   {
-    "uid": "Q-305",
+    "uid": "Q-194",
     "orig_ids": [
       "mooc_p079_q2b"
     ],
@@ -7210,7 +4970,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Firewall**."
   },
   {
-    "uid": "Q-306",
+    "uid": "Q-195",
     "orig_ids": [
       "mooc_p079_q2c"
     ],
@@ -7234,7 +4994,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **DMZ**."
   },
   {
-    "uid": "Q-307",
+    "uid": "Q-196",
     "orig_ids": [
       "mooc_p080_q2d"
     ],
@@ -7258,7 +5018,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **NAT**."
   },
   {
-    "uid": "Q-308",
+    "uid": "Q-197",
     "orig_ids": [
       "mooc_p080_q2e"
     ],
@@ -7282,7 +5042,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **VPN**."
   },
   {
-    "uid": "Q-309",
+    "uid": "Q-198",
     "orig_ids": [
       "mooc_p082_q1"
     ],
@@ -7307,7 +5067,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Default Gateway; DNS Server; Địa chỉ IP và subnet Mask**."
   },
   {
-    "uid": "Q-310",
+    "uid": "Q-199",
     "orig_ids": [
       "mooc_p082_q2"
     ],
@@ -7331,7 +5091,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Giao thức DHCP chuẩn hoạt động theo cơ chế broadcast không có xác thực máy chủ, do đó bản thân DHCP không có cơ chế chống Fake/Rogue DHCP (trong thực tế phải dùng DHCP Snooping trên Switch)."
   },
   {
-    "uid": "Q-311",
+    "uid": "Q-200",
     "orig_ids": [
       "mooc_p084_q1"
     ],
@@ -7354,7 +5114,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
   },
   {
-    "uid": "Q-312",
+    "uid": "Q-201",
     "orig_ids": [
       "mooc_p086_q1"
     ],
@@ -7380,7 +5140,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Các thiết bị (router, switch, server, v.v..) không phân biệt xử lý public IP với private IP.; Private IP là một số vùng địa chỉ IP mà được xử lý đặc biệt về mặt cấp phát địa chỉ. Nó hoàn toàn chỉ là vấn đề quản lý không gian địa chỉ, không liên quan đến các vấn đề kỹ thuật mạng.; Các mạng private khác nhau có thể sử dụng cùng một không gian địa chỉ IP private. Có nghĩa là 2 trạm làm việc ở 2 mạng private đều có cùng địa chỉ 192.168.1.1 mà chúng vẫn có thể kết nối với nhau để trao đổi thông tin.; Theo quy định của IETF (RFC1918, RFC6598), địa chỉ IP private không được phép xuất hiện hoặc được định tuyến trên Internet backbone.**."
   },
   {
-    "uid": "Q-313",
+    "uid": "Q-202",
     "orig_ids": [
       "mooc_p088_q1"
     ],
@@ -7406,7 +5166,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Cơ chế NAT dùng để giải quyết bài toán khi một trạm ở mạng private, sử dụng địa chỉ IP private, chủ động kết nối với một trạm ở public Internet.; Khi gửi gói tin IP từ một trạm ở mạng private đến một trạm ở public Internet, do việc chuyển tiếp gói tin IP chỉ dựa vào địa chỉ IP của trạm nhận, nên gói tin từ trạm private (sử dụng IP private) có thể đi đến trạm nhận ở vùng public Internet.; Ở chiều quay về, gói tin trả lời từ trạm public Internet không thể đi đến trạm private do địa chỉ IP của trạm nhận lúc này là private IP (các router trên Internet backbone không được cấu hình để chuyển tiếp các gói tin theo địa chỉ IP private); NAT xử lý thay đổi địa chỉ IP nguồn của gói tin khi nó được gửi từ private ra public, giúp cho gói tin trả lời sẽ quay về được đến Gateway nằm giữa private và public**."
   },
   {
-    "uid": "Q-314",
+    "uid": "Q-203",
     "orig_ids": [
       "mooc_p088_q2"
     ],
@@ -7429,7 +5189,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Vì sử dụng số Port nguồn để ánh xạ từng phiên**."
   },
   {
-    "uid": "Q-315",
+    "uid": "Q-204",
     "orig_ids": [
       "mooc_p088_q3"
     ],
@@ -7455,7 +5215,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Giới hạn về số lượng Port. NAPT sử dụng port nguồn để phân biệt các kết nối. Gateway chỉ có khoảng 64.000 port có thể sử dụng, dẫn đến số kết nối tối đa từ private ra public bị giới hạn. Đặc biệt ảnh hưởng đối với các mạng private lớn hoặc khi có NAT chồng NAT.; Vấn đề với các giao thức nhúng thông tin IP/Port. Một số giao thức trao đổi địa chỉ IP trong phần payload của gói tin tầng ứng dụng, ví dụ SIP (Session Initiation Protocol), FTP (Active Mode) hay Một số VPN. Gateway NAT không sửa được địa chỉ trong payload dẫn đến gây lỗi kết nối tầng ứng dụng.; Vấn đề với IP Reputation / GeoIP. Do toàn bộ mạng private chia sẻ 1 IP public dẫn đến nếu một người vi phạm (spam, quét cổng) thì IP public sẽ bị đưa vào blacklisted, dẫn đến tất cả người dùng trong private network bị ảnh hưởng.; NAT gây khó khăn cho an ninh mạng. Logs khó phân tích vì nhiều người dùng dùng chung 1 IP. Khó truy tìm nguồn gốc tấn công. Các hệ thống IDS/IPS khó theo dõi vì không thấy IP thật của client.**."
   },
   {
-    "uid": "Q-316",
+    "uid": "Q-205",
     "orig_ids": [
       "mooc_p091_q1"
     ],
@@ -7478,7 +5238,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Virtual IP thuộc mạng nội bộ**."
   },
   {
-    "uid": "Q-317",
+    "uid": "Q-206",
     "orig_ids": [
       "mooc_p091_q2"
     ],
@@ -7501,114 +5261,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 4 (Mạng riêng, DHCP, NAT & VPN): Đáp án chính xác là **Gateway tại hai đầu site (các private network)**."
   },
   {
-    "uid": "Q-318",
-    "orig_ids": [
-      "hw1_4_p118_c18b"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "Trong sơ đồ ICMP Redirect (Host 10.0.0.100/24 ping 203.162.0.11 qua G1 10.0.0.1 -> G2 10.0.0.2 -> Network X; bước 1: DATA từ Host đến G1). Nhận định sau Đúng hay Sai: Gói tin số 1 trong hình vẽ là ICMP Echo Request có địa chỉ nguồn là 10.0.0.100 và đích là 203.162.0.11.",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-319",
-    "orig_ids": [
-      "hw1_4_p118_c18c"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "Trong sơ đồ ICMP Redirect (bước 1: DATA Host->G1; bước 4: DATA G1->G2). Nhận định sau Đúng hay Sai: Các địa chỉ IP và dữ liệu trong gói tin số 4 và gói tin số 1 là giống nhau.",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-320",
-    "orig_ids": [
-      "hw1_4_p118_c18d"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "Trong sơ đồ ICMP Redirect (chỉ vẽ 1: DATA Host->G1, 2: G1 tra bảng route, 3: ICMP Redirect G1->Host, 4: DATA G1->G2). Nhận định sau Đúng hay Sai: Gói tin ICMP Echo Reply không được thể hiện trên hình vẽ.",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-321",
-    "orig_ids": [
-      "hw1_4_p118_c18e"
-    ],
-    "chapter": 4,
-    "type": "boolean",
-    "question": "Trong sơ đồ ICMP Redirect (Host 10.0.0.100/24 gửi tới Network X qua G1 10.0.0.1 rồi vòng sang G2 10.0.0.2). Nhận định sau Đúng hay Sai: ICMP Redirect thông báo đang có hiện tượng routing đi vòng. Để loại bỏ tình huống này, cần thêm một gateway nữa vào routing table của máy Host.",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      0
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Khi Gateway G1 nhận gói từ Host nhưng thấy next-hop tối ưu (G2) nằm trên CÙNG mạng LAN với Host, G1 vẫn chuyển tiếp gói IP sang G2 (giữ nguyên IP nguồn/đích & dữ liệu), đồng thời gửi ICMP Redirect báo New nexthop = IP của G2 (10.0.0.2) về Host."
-  },
-  {
-    "uid": "Q-322",
-    "orig_ids": [
-      "hw6_1_p161_c73"
-    ],
-    "chapter": 4,
-    "type": "single",
-    "question": "Trong mô hình VPN sử dụng giải pháp đường hầm IP-in-IP, các biện pháp bảo mật thông tin nào được triển khai để đảm bảo an toàn cho dữ liệu khi đi qua kết nối đường hầm trên mạng Internet?",
-    "options": [
-      "VPN IP-in-IP có thể sử dụng mô hình chứng thực hai yếu tố để tăng cường lớp bảo mật.",
-      "IP-in-IP trong VPN thường kết hợp mã hóa SSL/TLS và giao thức HMAC để đảm bảo tính toàn vẹn và xác thực của dữ liệu.",
-      "Việc sử dụng IP-in-IP trong VPN tự nó đã đảm bảo an toàn cho dữ liệu mà không cần các biện pháp bổ sung.",
-      "Phương pháp chính để bảo vệ an toàn dữ liệu là sử dụng mã hóa end-to-end, với các thuật toán phức tạp như AES trong quá trình truyền dữ liệu qua tunnel."
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Trong VPN IP Tunneling: bên trong mạng nội bộ các máy thấy IP private nội bộ của nhau; còn trên đường truyền Internet bên ngoài (hacker nghe lén), chỉ thấy cặp IP public của 2 đầu hầm Gateway (nếu Host-to-Net đi qua thêm Site-to-Site sẽ tạo gói IP lồng 3 lớp). Đáp án: IP-in-IP trong VPN thường kết hợp mã hóa SSL/TLS và giao thức HMAC để đảm bảo tính toàn vẹn và xác thực của dữ liệu.."
-  },
-  {
-    "uid": "Q-323",
+    "uid": "Q-207",
     "orig_ids": [
       "#37364c",
       "#7364c6",
@@ -7638,7 +5291,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **Firewall cấm cổng outbound 53 cho vùng các máy trạm; Xử lý cấu hình liên quan DNS tại các switch vùng máy trạm**."
   },
   {
-    "uid": "Q-324",
+    "uid": "Q-208",
     "orig_ids": [
       "#48abab",
       "#e8248a",
@@ -7667,7 +5320,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Bản ghi PTR (Pointer Record) dùng cho Reverse DNS — ánh xạ ngược từ địa chỉ IP sang tên miền."
   },
   {
-    "uid": "Q-325",
+    "uid": "Q-209",
     "orig_ids": [
       "#93af67",
       "#abaca9",
@@ -7696,7 +5349,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Bản ghi CNAME (Canonical Name) dùng để khai báo tên miền bí danh (alias) trỏ sang một tên miền chính khác."
   },
   {
-    "uid": "Q-326",
+    "uid": "Q-210",
     "orig_ids": [
       "#26e308",
       "#8a03e2",
@@ -7723,7 +5376,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **An toàn**."
   },
   {
-    "uid": "Q-327",
+    "uid": "Q-211",
     "orig_ids": [
       "#7f800e",
       "#80fb7f",
@@ -7753,7 +5406,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **NS records**."
   },
   {
-    "uid": "Q-328",
+    "uid": "Q-212",
     "orig_ids": [
       "#20519c",
       "#732542",
@@ -7780,7 +5433,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Sai! Tổ chức vẫn tự giữ quyền quản trị tên miền của mình trên DNS, chỉ cần trỏ bản ghi MX (Mail Exchange) về máy chủ mail của Google là dùng được Gmail với tên miền riêng."
   },
   {
-    "uid": "Q-329",
+    "uid": "Q-213",
     "orig_ids": [
       "#b96262",
       "#d31fae",
@@ -7809,7 +5462,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **POP3 và IMAP là 2 giao thức liên lạc giữa email client và email server; SMTP dùng để vừa nhận mail và gửi mail giữa các server**."
   },
   {
-    "uid": "Q-330",
+    "uid": "Q-214",
     "orig_ids": [
       "#362613",
       "#568813",
@@ -7839,7 +5492,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **A record**."
   },
   {
-    "uid": "Q-331",
+    "uid": "Q-215",
     "orig_ids": [
       "#664ca4",
       "#ca4f9d",
@@ -7869,7 +5522,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **Các máy chủ chuyển tiếp email bằng sử dụng giao thức SMTP; Giống như trong dịch vụ bưu chính, email không được tự động chuyển ngay đến người nhận mà dừng tại máy chủ email địa phương của người nhận (như là bưu cục địa phương). Người nhận phải chủ động kết nối đến máy chủ email địa phương này để lấy email về đọc**."
   },
   {
-    "uid": "Q-332",
+    "uid": "Q-216",
     "orig_ids": [
       "#19d76b",
       "#9d76b7",
@@ -7899,7 +5552,7 @@ window.QUESTIONS_DATA = [
     "explanation": "FTP tách 2 kênh Control (21) và Data (20) và nhúng IP/Port vào payload ứng dụng. Ở Active mode, Server chủ động kết nối ngược vào Client sau NAT nên bị chặn; ở Passive mode, Client nhận IP server qua payload tầng ứng dụng (nếu server cũng sau NAT sẽ lỗi IP private)."
   },
   {
-    "uid": "Q-333",
+    "uid": "Q-217",
     "orig_ids": [
       "#1d53e9",
       "#26d1d5",
@@ -7928,7 +5581,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Trong bản ghi SOA: Refresh quy định chu kỳ để Secondary DNS kết nối kiểm tra/cập nhật zone từ Primary DNS; Retry là thời gian thử lại nếu lỗi; Expiry là thời hạn hết hiệu lực dữ liệu cũ; Serial là số phiên bản zone."
   },
   {
-    "uid": "Q-334",
+    "uid": "Q-218",
     "orig_ids": [
       "#3bb048",
       "#55b3bb",
@@ -7954,7 +5607,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **Đúng**."
   },
   {
-    "uid": "Q-335",
+    "uid": "Q-219",
     "orig_ids": [
       "#47855b",
       "#7855b2",
@@ -7983,7 +5636,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **MX**."
   },
   {
-    "uid": "Q-336",
+    "uid": "Q-220",
     "orig_ids": [
       "#584902",
       "#84902a",
@@ -8010,7 +5663,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Sai! Cổng 25 dùng cho giao thức SMTP chuyển thư giữa các Mail Server. Người dùng truy cập Gmail qua trình duyệt web (HTTP/HTTPS cổng 80/443) hoặc ứng dụng mail (IMAPS 993 / SMTPS 465, 587), nên chặn cổng 25 không chặn được Gmail."
   },
   {
-    "uid": "Q-337",
+    "uid": "Q-221",
     "orig_ids": [
       "#42e533",
       "#b3b242",
@@ -8037,7 +5690,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **Packet Filters**."
   },
   {
-    "uid": "Q-338",
+    "uid": "Q-222",
     "orig_ids": [
       "#216683",
       "#668363",
@@ -8062,7 +5715,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **Đúng**."
   },
   {
-    "uid": "Q-339",
+    "uid": "Q-223",
     "orig_ids": [
       "#c1ecd6",
       "#cd60d9",
@@ -8089,10 +5742,11 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **DMZ**."
   },
   {
-    "uid": "Q-340",
+    "uid": "Q-224",
     "orig_ids": [
       "#3226b7",
-      "#5e7322"
+      "#5e7322",
+      "hw7_2_p177_c104"
     ],
     "chapter": 5,
     "type": "multi",
@@ -8109,25 +5763,27 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **green => red: NAT; green => orange: Open**."
   },
   {
-    "uid": "Q-341",
+    "uid": "Q-225",
     "orig_ids": [
       "#69be39",
-      "#e39b2d"
+      "#e39b2d",
+      "hw7_2_p176_c100"
     ],
     "chapter": 5,
     "type": "multi",
     "question": "Một mạng private sử dụng firewall tại Gateway để đảm bảo an toàn như trong hình dưới:\n[Sơ đồ 4 vùng qua Gateway firewall: Public/Internet ('red'), Wifi users ('blue'), DMZ zone ('orange'), Intranet zone ('green').]\nFirewall được cấu hình luật chuyển tiếp gói tin từ public Internet (vùng 'red') đến các server dịch vụ (vùng DMZ) như sau:\n```\nred => orange: Closed. Use port forwarding\n```\nCác nhận định nào sau đây là đúng?",
     "options": [
       "Các truy nhập từ public Internet đến Web server tại DMZ luôn bị cấm",
-      "DNS server đặt tại DMS có thể tham gia vào hệ thống DNS toàn cầu để cung cấp địa chỉ IP của các máy thuộc mạng private",
+      "DNS server đặt tại DMZ có thể tham gia vào hệ thống DNS toàn cầu để cung cấp địa chỉ IP của các máy thuộc mạng private",
       "Email server đặt tại DMZ là hợp lý",
-      "Người dùng wife và local luôn truy nhập được đến các server tại DMZ"
+      "Người dùng wifi và local luôn truy nhập được đến các server tại DMZ"
     ],
     "correct": [
       1,
@@ -8135,13 +5791,14 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **DNS server đặt tại DMS có thể tham gia vào hệ thống DNS toàn cầu để cung cấp địa chỉ IP của các máy thuộc mạng private; Email server đặt tại DMZ là hợp lý**."
   },
   {
-    "uid": "Q-342",
+    "uid": "Q-226",
     "orig_ids": [
       "#3fe92f",
       "hw7_2_p175_c99"
@@ -8168,7 +5825,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **blue => red: Close; blue => green: Close; blue => orange: Open**."
   },
   {
-    "uid": "Q-343",
+    "uid": "Q-227",
     "orig_ids": [
       "#f8ad5a",
       "hw7_2_p176_c101"
@@ -8191,55 +5848,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Lưu ý quan trọng: Hệ thống Daotao.ai từng có lỗi đáp án chọn nhầm Application/Proxy Firewall, nhưng theo bản chất kỹ thuật mạng, Packet Filtering Firewall (chỉ lọc header L3/L4, không kiểm tra payload) cung cấp độ an toàn KÉM hơn Application/Proxy Firewall (kiểm tra sâu tầng ứng dụng L7)."
   },
   {
-    "uid": "Q-344",
-    "orig_ids": [
-      "hw7_2_p176_c100"
-    ],
-    "chapter": 5,
-    "type": "multi",
-    "question": "Một mạng private sử dụng firewall tại Gateway (vùng 'red' là Public Internet, 'orange' là DMZ, 'blue' là Wifi, 'green' là Local users). Firewall được cấu hình luật chuyển tiếp gói tin từ public Internet (vùng 'red') đến các server dịch vụ (vùng DMZ) như sau:\n`red => orange: Closed. Use port forwarding`\nCác nhận định nào sau đây là đúng?",
-    "options": [
-      "Các truy nhập từ public Internet đến Web server tại DMZ luôn bị cấm",
-      "DNS server đặt tại DMZ có thể tham gia vào hệ thống DNS toàn cầu để cung cấp địa chỉ IP của các máy thuộc mạng private",
-      "Email server đặt tại DMZ là hợp lý",
-      "Người dùng wifi và local luôn truy nhập được đến các server tại DMZ"
-    ],
-    "correct": [
-      1,
-      2
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **DNS server đặt tại DMZ có thể tham gia vào hệ thống DNS toàn cầu để cung cấp địa chỉ IP của các máy thuộc mạng private; Email server đặt tại DMZ là hợp lý**."
-  },
-  {
-    "uid": "Q-345",
-    "orig_ids": [
-      "hw7_2_p177_c104"
-    ],
-    "chapter": 5,
-    "type": "multi",
-    "question": "Một mạng private sử dụng firewall tại Gateway (red: Internet, orange: DMZ, blue: Wifi, green: Local users). Firewall cần được cấu hình cho phép local user (vùng 'green') gửi và nhận gói tin với các server dịch vụ (vùng DMZ) và trạm Internet (vùng 'red'). Các cấu hình nào sau đây cần được áp dụng?",
-    "options": [
-      "red => green: Open",
-      "green => red: NAT",
-      "green => orange: Open",
-      "orange => green: Open"
-    ],
-    "correct": [
-      1,
-      2
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 5 (Dịch vụ IP cơ bản, Firewall & IDS/IPS): Đáp án chính xác là **green => red: NAT; green => orange: Open**."
-  },
-  {
-    "uid": "Q-346",
+    "uid": "Q-228",
     "orig_ids": [
       "#b2564b",
       "#cbb9b2",
@@ -8270,7 +5879,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **dựa trên multicast routing table; địa chỉ nguồn và địa chỉ đích được sử dụng để xác định đường chuyển tiếp gói tin**."
   },
   {
-    "uid": "Q-347",
+    "uid": "Q-229",
     "orig_ids": [
       "#57301e",
       "#ac2d8a",
@@ -8299,7 +5908,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **hiển thị tất cả các địa chỉ IP multicast của máy tính**."
   },
   {
-    "uid": "Q-348",
+    "uid": "Q-230",
     "orig_ids": [
       "#6c211a",
       "#82f016",
@@ -8330,7 +5939,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Giống như xử lý TTL trong gói tin IP unicast; Mỗi khi gói tin đi qua router, trường TTL được giảm đi 1; Khi TTL giảm về 0, router gửi ICMP \"TTL time exceeded\" về gốc cây multicast**."
   },
   {
-    "uid": "Q-349",
+    "uid": "Q-231",
     "orig_ids": [
       "#333774-b",
       "#3774e6-b",
@@ -8360,7 +5969,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Gói Echo Request đi theo cây Multicast (được router nhân bản đến H2, H3, H4); nhưng khi trả lời Echo Reply, các trạm nhận H2, H3, H4 gửi trực tiếp về IP nguồn H1 theo kiểu Unicast bình thường (nằm ngoài cây multicast)."
   },
   {
-    "uid": "Q-350",
+    "uid": "Q-232",
     "orig_ids": [
       "#333774-c",
       "#3774e6-c",
@@ -8390,7 +5999,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Tất cả các gói tin `ping` gửi đi từ H2 đều nằm ngoài cây multicast; Gói tin H2 gửi đến H1 trong lệnh `ping` và gói tin H2 trả lời H1 trong lệnh `ping` ở câu (a) luôn được các router chuyển tiếp theo cùng một đường đi**."
   },
   {
-    "uid": "Q-351",
+    "uid": "Q-233",
     "orig_ids": [
       "#76748b",
       "#8b2ca3",
@@ -8417,7 +6026,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **gói tin multicast không được router chuyển tiếp**."
   },
   {
-    "uid": "Q-352",
+    "uid": "Q-234",
     "orig_ids": [
       "#a00dad",
       "#d468a0",
@@ -8449,7 +6058,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Gói tin IP có địa chỉ nguồn là X và địa chỉ đích là A; Gói tin IP có địa chỉ nguồn là A và địa chỉ đích là địa chỉ lớp D; Gói tin IP có địa chỉ nguồn là Y và đích là A**."
   },
   {
-    "uid": "Q-353",
+    "uid": "Q-235",
     "orig_ids": [
       "#5930f4",
       "#6b6c3c",
@@ -8485,7 +6094,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Router OSPF trong backbone tự động join: 224.0.0.1 (All Hosts), 224.0.0.2 (All Routers), 224.0.0.5 (All OSPF Routers) và 224.0.0.22 (IGMPv3)."
   },
   {
-    "uid": "Q-354",
+    "uid": "Q-236",
     "orig_ids": [
       "#0fe4a4",
       "#7320fe",
@@ -8515,7 +6124,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Sử dụng DHCP để nhận các địa chỉ IP ở máy trạm; Join các kết nối mạng của máy trạm vào địa chỉ nhóm**."
   },
   {
-    "uid": "Q-355",
+    "uid": "Q-237",
     "orig_ids": [
       "#8cacf9",
       "#a55a78",
@@ -8542,7 +6151,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Sai**."
   },
   {
-    "uid": "Q-356",
+    "uid": "Q-238",
     "orig_ids": [
       "#14990e",
       "#6fb5aa",
@@ -8579,7 +6188,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Là một gói tin của giao thức IP; Có địa chỉ nguồn là trạm gửi; Có địa chỉ đích là nhóm các trạm nhận; Có trường TTL (time to live) để tránh lỗi routing; Được xử lý tại các router, dựa trên bảng multicast routing**."
   },
   {
-    "uid": "Q-357",
+    "uid": "Q-239",
     "orig_ids": [
       "#6a8d6d",
       "#d6d4b6",
@@ -8610,7 +6219,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **include; exclude**."
   },
   {
-    "uid": "Q-358",
+    "uid": "Q-240",
     "orig_ids": [
       "#1643a9",
       "#43a9cc",
@@ -8639,7 +6248,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Lưu ý chuẩn RFC 3376 vs đề thi: Theo RFC 3376, rời nhóm là gửi `to_in { }` (hoặc `block { S }`) tới 224.0.0.22; tuy nhiên trong bộ đề kỳ 20251/20252 phương án được chấm điểm tối đa là dòng gửi tới 224.0.0.22 có `to_ex { }` (vì phương án `to_in { }` lại ghi đích là R thay vì 224.0.0.22)."
   },
   {
-    "uid": "Q-359",
+    "uid": "Q-241",
     "orig_ids": [
       "#68299a",
       "#6c6829",
@@ -8668,7 +6277,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **H2 --> 224.0.0.22: `igmp v3 report, 1 group record(s) [gaddr G allow { S }]`**."
   },
   {
-    "uid": "Q-360",
+    "uid": "Q-242",
     "orig_ids": [
       "#0e43ed",
       "#80e43e",
@@ -8698,7 +6307,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Tối ưu đường Reverse Path được thiết lập sẵn trong bảng unicast routing.; PIM là giao thực không phụ thuộc (IGP Protocol Independent) nên không xử lý tối ưu multicast gì với IGP như RIP hay OSPF.**."
   },
   {
-    "uid": "Q-361",
+    "uid": "Q-243",
     "orig_ids": [
       "#14e7b4",
       "#214e7b",
@@ -8729,7 +6338,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Nó cần xác lập trước một điểm Rendez-Vouse Point (RP) để đóng vai trò là gốc cây multicast khi nguồn phát chưa xác định.; Nó được sử dụng trong môi trường mạng diện rộng, có mật độ trạm nhận thưa thớt**."
   },
   {
-    "uid": "Q-362",
+    "uid": "Q-244",
     "orig_ids": [
       "#2564fc",
       "#2f6925",
@@ -8759,7 +6368,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **PIM hello message dùng để thiết lập quan hệ láng giềng (neighbour) giữa các router PIM.; Phương pháp tràn (flood) và tỉa cành (prun) của PIM dense mode lặp lại ba phút một lần.**."
   },
   {
-    "uid": "Q-363",
+    "uid": "Q-245",
     "orig_ids": [
       "#489bfb",
       "#9bfbcc",
@@ -8788,7 +6397,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **(*,G)**."
   },
   {
-    "uid": "Q-364",
+    "uid": "Q-246",
     "orig_ids": [
       "#73ce72",
       "#baa73c",
@@ -8816,7 +6425,7 @@ window.QUESTIONS_DATA = [
     "explanation": "BSR (Bootstrap Router) là cơ chế chuẩn mở (IETF PIMv2) không phụ thuộc hãng thiết bị để quảng bá thông tin RP; trong khi Auto-RP là cơ chế độc quyền của Cisco."
   },
   {
-    "uid": "Q-365",
+    "uid": "Q-247",
     "orig_ids": [
       "#2b2fb7",
       "#7ffa23",
@@ -8846,7 +6455,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Multicast flooding với cây khung.; PIM dense mode.**."
   },
   {
-    "uid": "Q-366",
+    "uid": "Q-248",
     "orig_ids": [
       "#29dad7",
       "#ad7c01",
@@ -8878,11 +6487,12 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Kích hoạt IGMP trên các kết nối của router.; Kích hoạt PIM sparse mode trên các router.; Cấu hình prefix-list cho phép SSM chứa địa chỉ multicast.**."
   },
   {
-    "uid": "Q-367",
+    "uid": "Q-249",
     "orig_ids": [
       "#214658",
       "#2fba32",
-      "hw8_p179_q1"
+      "hw8_p179_q1",
+      "#146583"
     ],
     "chapter": 6,
     "type": "multi",
@@ -8900,13 +6510,14 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **router thực hiện nhân bản gói tin multicast từ enp0s10 sang enp0s9 và enp0s3; router thực hiện chuyển tiếp gói tin multicast enp0s9 sang enp0s8**."
   },
   {
-    "uid": "Q-368",
+    "uid": "Q-250",
     "orig_ids": [
       "#c1d960",
       "#f34ac1",
@@ -8925,17 +6536,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **gói tin multicast không được router chuyển tiếp**."
   },
   {
-    "uid": "Q-369",
+    "uid": "Q-251",
     "orig_ids": [
       "#3774e6-a",
       "#ee25fc-a",
-      "hw8_p180_q6a"
+      "hw8_p180_q6a",
+      "#333774-a"
     ],
     "chapter": 6,
     "type": "multi",
@@ -8953,17 +6566,19 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Gói Echo Request đi theo cây Multicast (được router nhân bản đến H2, H3, H4); nhưng khi trả lời Echo Reply, các trạm nhận H2, H3, H4 gửi trực tiếp về IP nguồn H1 theo kiểu Unicast bình thường (nằm ngoài cây multicast)."
   },
   {
-    "uid": "Q-370",
+    "uid": "Q-252",
     "orig_ids": [
       "#4e0c7f",
       "#704e0c",
-      "hw8_p181_q8b"
+      "hw8_p181_q8b",
+      "#0c7f8e"
     ],
     "chapter": 6,
     "type": "boolean",
@@ -8978,13 +6593,14 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Sai**."
   },
   {
-    "uid": "Q-371",
+    "uid": "Q-253",
     "orig_ids": [
       "#094ca6-b",
       "hw9_1_p184_q2b"
@@ -9010,7 +6626,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **R1 đang tham gia vào cây, R2 không tham gia**."
   },
   {
-    "uid": "Q-372",
+    "uid": "Q-254",
     "orig_ids": [
       "#1c3b37",
       "#3b3746",
@@ -9038,10 +6654,11 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Nó cho phép một trạm gửi đến gateway (có vai trò là \"first hop router\") một IGMP report yêu cầu nhận luồng gói tin multicast; Nó được sử dụng tại cả trạm làm việc và router, để gửi các yêu cầu tham gia hoặc rời khỏi một nhóm multicast.**."
   },
   {
-    "uid": "Q-373",
+    "uid": "Q-255",
     "orig_ids": [
       "#b961c4",
-      "hw9_2_p188_c127"
+      "hw9_2_p188_c127",
+      "#961c45"
     ],
     "chapter": 6,
     "type": "short",
@@ -9051,16 +6668,18 @@ window.QUESTIONS_DATA = [
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
       "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz thầy Hoàng kì 20252.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Cisco Auto-RP sử dụng 2 địa chỉ multicast well-known: 224.0.1.39 (Cisco-RP-Announce) và 224.0.1.40 (Cisco-RP-Discovery) để các router học thông tin Rendezvous Point (RP)."
   },
   {
-    "uid": "Q-374",
+    "uid": "Q-256",
     "orig_ids": [
       "#204e36",
-      "#6da848"
+      "#6da848",
+      "hw8_p182_q12"
     ],
     "chapter": 6,
     "type": "short",
@@ -9069,15 +6688,17 @@ window.QUESTIONS_DATA = [
     "correct": "STATIC",
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Trong bảng `show ip mroute` của FRR: Proto `S` = STATIC (cấu hình tĩnh), `I` = IGMP, `P` = PIM."
   },
   {
-    "uid": "Q-375",
+    "uid": "Q-257",
     "orig_ids": [
-      "#094ca6-a"
+      "#094ca6-a",
+      "hw9_1_p184_q2a"
     ],
     "chapter": 6,
     "type": "multi",
@@ -9094,15 +6715,17 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **(S,G) = (192.168.1.120, 226.96.1.1); (S,G) = (192.168.1.121, 226.96.1.1)**."
   },
   {
-    "uid": "Q-376",
+    "uid": "Q-258",
     "orig_ids": [
-      "#094ca6-e"
+      "#094ca6-e",
+      "hw9_1_p185_q2e"
     ],
     "chapter": 6,
     "type": "multi",
@@ -9118,13 +6741,14 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
-      "IP - quiz thầy Hoàng kì 20251.pdf"
+      "IP - quiz thầy Hoàng kì 20251.pdf",
+      "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **R1 muốn biết những router downstream nào đang tham gia cây multicast**."
   },
   {
-    "uid": "Q-377",
+    "uid": "Q-259",
     "orig_ids": [
       "#094ca6-c",
       "hw9_1_p184_q2c"
@@ -9144,64 +6768,17 @@ window.QUESTIONS_DATA = [
     ],
     "sources": [
       "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
-    "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **R2 muốn tham gia vào cây không xác định nguồn phát; R2 kết thúc tham gia vào cây không xác định nguồn phát**."
+    "explanation": "Theo IGMPv3 (RFC 3376): dòng #11 (to_ex {}) nghĩa là R2 yêu cầu tham gia cây không xác định nguồn phát ASM (*,G); dòng #12 và #14 (to_in {}) nghĩa là R2 chuyển sang INCLUDE rỗng — rời khỏi cây ASM (*,G). R2 không tham gia cây xác định nguồn phát (SSM) trong khoảng #11–#14. (Lưu ý: file 20251 hiển thị tích cả 4 phương án, nhưng về bản chất kỹ thuật và đáp án 20242/MOOC chỉ 2 ý đầu đúng.)"
   },
   {
-    "uid": "Q-378",
+    "uid": "Q-260",
     "orig_ids": [
-      "#094ca6-c"
-    ],
-    "chapter": 6,
-    "type": "multi",
-    "question": "[Cùng log tcpdump IGMPv3 #1..#17 giữa R1(10.10.1.1) và R2(10.10.1.2) ở câu #094ca6]\nCâu hỏi (c): Tập trung khoảng thời gian từ #11 đến #14, các nhận định nào sau đây đúng về các hoạt động của R2 đã thực hiện:",
-    "options": [
-      "R2 muốn tham gia vào cây không xác định nguồn phát",
-      "R2 kết thúc tham gia vào cây không xác định nguồn phát",
-      "R2 muốn tham gia vào cây xác định nguồn phát",
-      "R2 kết thúc tham gia vào cây xác định nguồn phát"
-    ],
-    "correct": [
-      0,
-      1,
-      2,
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **R2 muốn tham gia vào cây không xác định nguồn phát; R2 kết thúc tham gia vào cây không xác định nguồn phát; R2 muốn tham gia vào cây xác định nguồn phát; R2 kết thúc tham gia vào cây xác định nguồn phát**."
-  },
-  {
-    "uid": "Q-379",
-    "orig_ids": [
-      "#094ca6-d"
-    ],
-    "chapter": 6,
-    "type": "multi",
-    "question": "[Cùng log tcpdump IGMPv3 #1..#17 giữa R1(10.10.1.1) và R2(10.10.1.2) ở câu #094ca6]\nCâu hỏi (d): Chọn các nhận định đúng về chế độ làm việc của R1 và R2 sau thời điểm log cuối cùng:",
-    "options": [
-      "R1: INCLUDE {1 nguồn phát}",
-      "R1: INCLUDE {2 nguồn phát}",
-      "R2: INCLUDE {1 nguồn phát}",
-      "R2: INCLUDE {2 nguồn phát}"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20251.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **R1: INCLUDE {2 nguồn phát}**."
-  },
-  {
-    "uid": "Q-380",
-    "orig_ids": [
-      "#094ca6-d"
+      "#094ca6-d",
+      "hw9_1_p185_q2d"
     ],
     "chapter": 6,
     "type": "multi",
@@ -9216,205 +6793,15 @@ window.QUESTIONS_DATA = [
       1
     ],
     "sources": [
-      "IP - quiz thầy Hoàng kì 20242.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **R1: INCLUDE {2 nguồn phát}**."
-  },
-  {
-    "uid": "Q-381",
-    "orig_ids": [
-      "#333774-a"
-    ],
-    "chapter": 6,
-    "type": "multi",
-    "question": "Cây multicast 226.92.1.1: H1 (trạm phát) -- R1 nối nhánh tới R2--H2, R3--H3, R4--H4 (H2, H3, H4 join 226.92.1.1). Tại H1 chạy `ping 226.92.1.1`. Điều gì xảy ra?",
-    "options": [
-      "Báo lỗi lệnh ping không nhận địa chỉ multicast",
-      "Các gói tin ping multicast được gửi đi và nhận về thay cho gói tin ICMP thông thường",
-      "Gói tin Echo Request được gói trong gói tin IP multicast và chuyển từ H1 đến R1",
-      "Các gói tin Echo Request được các router nhân bản và chuyển đến H2, H3, H4"
-    ],
-    "correct": [
-      2,
-      3
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Gói Echo Request đi theo cây Multicast (được router nhân bản đến H2, H3, H4); nhưng khi trả lời Echo Reply, các trạm nhận H2, H3, H4 gửi trực tiếp về IP nguồn H1 theo kiểu Unicast bình thường (nằm ngoài cây multicast)."
-  },
-  {
-    "uid": "Q-382",
-    "orig_ids": [
-      "#c1d960"
-    ],
-    "chapter": 6,
-    "type": "boolean",
-    "question": "Bảng mroute có luật: Source `*`, Group `226.96.1.1`, Proto `S`, Input `enp0s8`, Output `enp0s3`. Gói tin IP nguồn 192.168.1.120 gửi đến 226.96.1.1 đi vào router tại kết nối mạng `enp0s3`. Điều gì sẽ xảy ra?",
-    "options": [
-      "gói tin multicast được router chuyển tiếp",
-      "gói tin multicast không được router chuyển tiếp"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **gói tin multicast không được router chuyển tiếp**."
-  },
-  {
-    "uid": "Q-383",
-    "orig_ids": [
-      "#146583"
-    ],
-    "chapter": 6,
-    "type": "multi",
-    "question": "Bảng mroute có 3 luật cho (192.168.1.120, 226.96.1.1): Input enp0s10 -> Output enp0s9; Input enp0s10 -> Output enp0s3; Input enp0s9 -> Output enp0s8. Chọn các nhận định đúng:",
-    "options": [
-      "router thực hiện nhân bản gói tin multicast từ enp0s10 sang enp0s9 và enp0s3",
-      "router thực hiện nhân bản gói tin multicast từ enp0s10 sang enp0s9, enp0s3 và enp0s8",
-      "router thực hiện chuyển tiếp gói tin multicast enp0s9 sang enp0s8",
-      "router bị cấu hình lỗi, không xử lý được gói tin multicast (192.168.1.120, 226.96.1.1)"
-    ],
-    "correct": [
-      0,
-      2
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **router thực hiện nhân bản gói tin multicast từ enp0s10 sang enp0s9 và enp0s3; router thực hiện chuyển tiếp gói tin multicast enp0s9 sang enp0s8**."
-  },
-  {
-    "uid": "Q-384",
-    "orig_ids": [
-      "#0c7f8e"
-    ],
-    "chapter": 6,
-    "type": "boolean",
-    "question": "Join và Broadcast là hai pha của một phiên truyền thông multicast. Pha Join cho phép trạm nhận tham gia vào địa chỉ IP lớp D, pha Broadcast cho phép trạm truyền phát vào địa chỉ lớp D. Như vậy, pha Join luôn được thực hiện trước pha Broadcast?",
-    "options": [
-      "Đúng",
-      "Sai"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **Sai**."
-  },
-  {
-    "uid": "Q-385",
-    "orig_ids": [
-      "#961c45"
-    ],
-    "chapter": 6,
-    "type": "short",
-    "question": "Phương pháp Auto-RP của Cisco sử dụng một địa chỉ well-known multicast IP để các router liên lạc và chia sẻ thông tin RP. Địa chỉ đó là gì?",
-    "options": [],
-    "correct": "224.0.1.40",
-    "sources": [
-      "IP - quiz thầy Hoàng kì 20252.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Cisco Auto-RP sử dụng 2 địa chỉ multicast well-known: 224.0.1.39 (Cisco-RP-Announce) và 224.0.1.40 (Cisco-RP-Discovery) để các router học thông tin Rendezvous Point (RP)."
-  },
-  {
-    "uid": "Q-386",
-    "orig_ids": [
-      "hw8_p182_q12"
-    ],
-    "chapter": 6,
-    "type": "short",
-    "question": "Trong bảng multicast routing của một router (`show ip mroute`):\nSource: *, Group: 226.96.1.1, Proto: S, Input: enp0s8, Output: enp0s3.\nChữ 'S' trong cột 'Proto' thể hiện luật được thiết lập theo cơ chế gì? (Tham khảo thêm: P = PIM, I = IGMP)",
-    "options": [],
-    "correct": "STATIC",
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Trong bảng `show ip mroute` của FRR: Proto `S` = STATIC (cấu hình tĩnh), `I` = IGMP, `P` = PIM."
-  },
-  {
-    "uid": "Q-387",
-    "orig_ids": [
-      "hw9_1_p184_q2a"
-    ],
-    "chapter": 6,
-    "type": "multi",
-    "question": "Cho hệ thống multicast `S ---> ... ---> R1(10.10.1.1) ---> (10.10.1.2)R2 --> ...` và log tcpdump IGMP giữa R1 và R2:\n#1 10.10.1.1 > 224.0.0.22: igmp v3 report [gaddr 226.96.1.1 allow { 192.168.1.120 }]\n#2 10.10.1.2 > 224.0.0.22: igmp v3 report [gaddr 226.96.1.1 allow { 192.168.1.120 }]\n#3 10.10.1.2 > 224.0.0.22: igmp v3 report [gaddr 226.96.1.1 allow { 192.168.1.120 }]\n#4 10.10.1.2 > 224.0.0.22: igmp v3 report [gaddr 226.96.1.1 block { 192.168.1.120 }]\n#5 10.10.1.1 > 226.96.1.1: igmp query v3 [gaddr 226.96.1.1 { 192.168.1.120 }]\n#6 10.10.1.1 > 224.0.0.22: igmp v3 report [gaddr 226.96.1.1 is_in { 192.168.1.120 }]\n#7 10.10.1.2 > 224.0.0.22: igmp v3 report [gaddr 226.96.1.1 block { 192.168.1.120 }]\n#11 10.10.1.2 > 224.0.0.22: igmp v3 report [gaddr 226.96.1.1 to_ex { }]\n#12 10.10.1.2 > 224.0.0.22: igmp v3 report [gaddr 226.96.1.1 to_in { }]\n#13 10.10.1.2 > 226.96.1.1: igmp query v3 [gaddr 226.96.1.1 { 192.168.1.120 }]\n#14 10.10.1.2 > 224.0.0.22: igmp v3 report [gaddr 226.96.1.1 to_in { }]\n#16 10.10.1.1 > 224.0.0.22: igmp v3 report [gaddr 226.96.1.1 is_in { 192.168.1.120 }]\n#17 10.10.1.1 > 224.0.0.22: igmp v3 report [gaddr 226.96.1.1 is_in { 192.168.1.121 }]\n\nChọn các nhận định đúng sau đây về cây multicast (S, G):",
-    "options": [
-      "(S,G) = (192.168.1.120, 226.96.1.1)",
-      "(S,G) = (192.168.1.121, 226.96.1.1)",
-      "(S,G) = (192.168.1.120, 224.0.0.22)",
-      "(S,G) = (192.168.1.121, 224.0.0.22)"
-    ],
-    "correct": [
-      0,
-      1
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **(S,G) = (192.168.1.120, 226.96.1.1); (S,G) = (192.168.1.121, 226.96.1.1)**."
-  },
-  {
-    "uid": "Q-388",
-    "orig_ids": [
-      "hw9_1_p185_q2d"
-    ],
-    "chapter": 6,
-    "type": "multi",
-    "question": "Dựa vào log IGMPv3 giữa R1 và R2 (#16 R1 is_in { 192.168.1.120 }, #17 R1 is_in { 192.168.1.121 }), chọn các nhận định đúng về chế độ làm việc của R1 và R2 sau thời điểm log cuối cùng:",
-    "options": [
-      "R1: INCLUDE {1 nguồn phát}",
-      "R1: INCLUDE {2 nguồn phát}",
-      "R2: INCLUDE {1 nguồn phát}",
-      "R2: INCLUDE {2 nguồn phát}"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
+      "IP - quiz thầy Hoàng kì 20242.pdf",
+      "IP - quiz thầy Hoàng kì 20251.pdf",
       "IP - quiz trong video MOOC thầy Hoàng.pdf"
     ],
     "is_extra": false,
     "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **R1: INCLUDE {2 nguồn phát}**."
   },
   {
-    "uid": "Q-389",
-    "orig_ids": [
-      "hw9_1_p185_q2e"
-    ],
-    "chapter": 6,
-    "type": "multi",
-    "question": "Dựa vào log IGMPv3 giữa R1 (upstream) và R2 (downstream), hãy chú ý vào các thông điệp IGMP Query (từ R1 gửi đến 226.96.1.1), chọn các nhận định đúng về mục đích của các thông điệp này:",
-    "options": [
-      "R1 muốn biết R2 có đang tham gia cây multicast hay không?",
-      "R1 muốn biết những router downstream nào đang tham gia cây multicast",
-      "R2 muốn đăng ký tham gia cây multicast với upstream là R1",
-      "R2 muốn thông báo về tình trạng của mình trong cây multicast"
-    ],
-    "correct": [
-      1
-    ],
-    "sources": [
-      "IP - quiz trong video MOOC thầy Hoàng.pdf"
-    ],
-    "is_extra": false,
-    "explanation": "Kiến thức Chương 6 (IP Multicast, IGMP & PIM): Đáp án chính xác là **R1 muốn biết những router downstream nào đang tham gia cây multicast**."
-  },
-  {
-    "uid": "Q-390",
+    "uid": "Q-261",
     "orig_ids": [
       "#2f52f1",
       "#b86185",
@@ -9444,7 +6831,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Các PHB chuẩn trong DiffServ gồm: Default Forwarding (DF, DSCP 0), Class Selector (CS), Assured Forwarding (AF) và Expedited Forwarding (EF). 'Best Effort (BE)' là tên mô hình dịch vụ truyền thống chứ không phải tên chuẩn PHB (chuẩn gọi là DF)."
   },
   {
-    "uid": "Q-391",
+    "uid": "Q-262",
     "orig_ids": [
       "#10d1bd",
       "#af6822",
@@ -9474,7 +6861,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Gói cước ISP chỉ giới hạn băng thông ở chặng truy nhập từ nhà đến máy chủ trong nước (đo trên speedtest.vn sẽ thấy tăng gấp đôi), nhưng không đảm bảo băng thông quốc tế/server ngoài Việt Nam (nguyên lý QoS end-to-end)."
   },
   {
-    "uid": "Q-392",
+    "uid": "Q-263",
     "orig_ids": [
       "#1bc9f2",
       "#1bd264",
@@ -9503,7 +6890,7 @@ window.QUESTIONS_DATA = [
     "explanation": "3 chỉ số cốt lõi đo lường chất lượng dịch vụ IP QoS là: Độ trễ (Delay/Latency), Biến thiên độ trễ (Jitter) và Tỷ lệ mất gói (Packet Loss)."
   },
   {
-    "uid": "Q-393",
+    "uid": "Q-264",
     "orig_ids": [
       "#7c87dd",
       "#8df1df",
@@ -9536,7 +6923,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 7 (IP QoS — IntServ, DiffServ, MPLS): Đáp án chính xác là **xử lý độc lập trên từng router (gọi là PHB - Per Hop Behavior); dựa trên IntServ nhưng bỏ đi per-flow vì nó đòi hỏi xử lý quá nặng đối với các router; sử dụng trường ToS để phân loại các gói tin IP; giữ lại 2 modul là Classifier và Scheduler trong IntServ**."
   },
   {
-    "uid": "Q-394",
+    "uid": "Q-265",
     "orig_ids": [
       "#c074fa",
       "#dcec3d",
@@ -9565,7 +6952,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 7 (IP QoS — IntServ, DiffServ, MPLS): Đáp án chính xác là **DiffServ**."
   },
   {
-    "uid": "Q-395",
+    "uid": "Q-266",
     "orig_ids": [
       "#083146",
       "#31468d",
@@ -9594,7 +6981,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Ngay khi gói tin đến router QoS, bước đầu tiên luôn là Packet Classification (phân loại gói tin dựa trên header/DSCP/5-tuple) rồi mới đến các bước đánh dấu, quản lý bộ đệm và lập lịch."
   },
   {
-    "uid": "Q-396",
+    "uid": "Q-267",
     "orig_ids": [
       "#5569b9",
       "#69b9ce",
@@ -9623,7 +7010,7 @@ window.QUESTIONS_DATA = [
     "explanation": "DSCP bits (L3), 802.1p (L2 VLAN priority) và MPLS EXP bits (L2.5) đều dùng đánh dấu ưu tiên QoS. Còn 802.1X là chuẩn kiểm soát truy cập/xác thực cổng mạng (Port-based NAC), KHÔNG dùng cho QoS."
   },
   {
-    "uid": "Q-397",
+    "uid": "Q-268",
     "orig_ids": [
       "#128221",
       "#2dd31d",
@@ -9652,7 +7039,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Trên hệ thống Daotao.ai (kỳ 20251/20252), đáp án chấm điểm là 'địa chỉ IP nguồn và IP đích' (1/1 điểm). Mở rộng theo chuẩn RFC 1633 đầy đủ, một flow được nhận diện bởi bộ 5 thông số (5-tuple: IP nguồn/đích, cổng TCP/UDP nguồn/đích, giao thức)."
   },
   {
-    "uid": "Q-398",
+    "uid": "Q-269",
     "orig_ids": [
       "#53a355",
       "#7b76c5",
@@ -9681,7 +7068,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 7 (IP QoS — IntServ, DiffServ, MPLS): Đáp án chính xác là **UDP**."
   },
   {
-    "uid": "Q-399",
+    "uid": "Q-270",
     "orig_ids": [
       "#456b77",
       "#861e3e",
@@ -9709,7 +7096,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 7 (IP QoS — IntServ, DiffServ, MPLS): Đáp án chính xác là **IntServ**."
   },
   {
-    "uid": "Q-400",
+    "uid": "Q-271",
     "orig_ids": [
       "#08e785",
       "#8e7856",
@@ -9738,7 +7125,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 7 (IP QoS — IntServ, DiffServ, MPLS): Đáp án chính xác là **Cuộc gọi thoại trên mạng IP (VoIP) bị rớt (dropped) khi mạng có nhiều người truy nhập**."
   },
   {
-    "uid": "Q-401",
+    "uid": "Q-272",
     "orig_ids": [
       "#0ed7e3",
       "#7e3423",
@@ -9771,7 +7158,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 7 (IP QoS — IntServ, DiffServ, MPLS): Đáp án chính xác là **tốc độ trung bình 9.6Mbps; tỷ lệ mất mát gói tin (drop) là 5%; độ lệch xử lý giữa các gói tin (jitter) là 2.5ms**."
   },
   {
-    "uid": "Q-402",
+    "uid": "Q-273",
     "orig_ids": [
       "#386e33",
       "#3b01e4",
@@ -9801,7 +7188,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 7 (IP QoS — IntServ, DiffServ, MPLS): Đáp án chính xác là **Source and Destination Address; Source or Destination Port**."
   },
   {
-    "uid": "Q-403",
+    "uid": "Q-274",
     "orig_ids": [
       "#03b343",
       "#8e770b",
@@ -9830,7 +7217,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 7 (IP QoS — IntServ, DiffServ, MPLS): Đáp án chính xác là **Hệ thống mạng cung cấp được dịch vụ theo các mức độ ổn định cho từng loại lưu lượng khác nhau.**."
   },
   {
-    "uid": "Q-404",
+    "uid": "Q-275",
     "orig_ids": [
       "#7821b2",
       "#821b26",
@@ -9858,7 +7245,7 @@ window.QUESTIONS_DATA = [
     "explanation": "DiffServ sử dụng 6 bit DSCP trong trường ToS của IPv4 header, tạo ra 2^6 = 64 mức/nhóm dịch vụ khác nhau."
   },
   {
-    "uid": "Q-405",
+    "uid": "Q-276",
     "orig_ids": [
       "#725939",
       "#7eff19",
@@ -9890,7 +7277,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Kiến thức Chương 7 (IP QoS — IntServ, DiffServ, MPLS): Đáp án chính xác là **Lack of bandwidth; Latency and jitter; Packet loss**."
   },
   {
-    "uid": "Q-406",
+    "uid": "Q-277",
     "orig_ids": [
       "#8d8164",
       "#a28d81",
@@ -9919,7 +7306,7 @@ window.QUESTIONS_DATA = [
     "explanation": "Token Bucket (thùng thẻ bài — cài đặt qua `tbf`/`htb` trong Linux TC qdisc) là mô hình toán học chuẩn để điều khiển tốc độ trung bình và lưu lượng bùng nổ (burst)."
   },
   {
-    "uid": "Q-407",
+    "uid": "Q-278",
     "orig_ids": [
       "#35b58f-1",
       "#5b58f3-1"
@@ -9937,7 +7324,7 @@ window.QUESTIONS_DATA = [
     "explanation": "4 module bắt buộc trên mỗi router IntServ (RFC 1633): RSVP (báo hiệu đặt chỗ), Scheduler (lập lịch hàng đợi), Classifier (phân loại gói), và Admission Control / Admin (quản trị kiểm soát chấp nhận)."
   },
   {
-    "uid": "Q-408",
+    "uid": "Q-279",
     "orig_ids": [
       "#35b58f-2",
       "#5b58f3-2"
@@ -9955,7 +7342,7 @@ window.QUESTIONS_DATA = [
     "explanation": "4 module bắt buộc trên mỗi router IntServ (RFC 1633): RSVP (báo hiệu đặt chỗ), Scheduler (lập lịch hàng đợi), Classifier (phân loại gói), và Admission Control / Admin (quản trị kiểm soát chấp nhận)."
   },
   {
-    "uid": "Q-409",
+    "uid": "Q-280",
     "orig_ids": [
       "#35b58f-3",
       "#5b58f3-3"
@@ -9973,7 +7360,7 @@ window.QUESTIONS_DATA = [
     "explanation": "4 module bắt buộc trên mỗi router IntServ (RFC 1633): RSVP (báo hiệu đặt chỗ), Scheduler (lập lịch hàng đợi), Classifier (phân loại gói), và Admission Control / Admin (quản trị kiểm soát chấp nhận)."
   },
   {
-    "uid": "Q-410",
+    "uid": "Q-281",
     "orig_ids": [
       "#35b58f-4",
       "#5b58f3-4"

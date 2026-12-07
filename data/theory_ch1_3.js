@@ -15,7 +15,7 @@ window.THEORY_CHAPTERS.push(
         id: "c1-backbone",
         title: "1. Kiến trúc phân tầng Internet Backbone (Tier 1 / 2 / 3 & IXP)",
         essence: "Internet không phải một mạng đơn lẻ do ai sở hữu, mà là 'mạng của các mạng' (network of networks) gắn kết bằng quan hệ thương mại (Transit & Peering) và kỹ thuật định tuyến (BGP & IGP). Phân tầng Tier giúp mở rộng toàn cầu mà không cần mọi mạng phải nối dây trực tiếp tới nhau.",
-        relatedUids: ["Q-041", "Q-042"],
+        relatedUids: ["Q-025", "Q-026"],
         relatedExtraUids: ["EXT-001", "EXT-002", "EXT-010"],
         html: `
           <p>Về mặt quản trị và hạ tầng vật lý, Internet toàn cầu vận hành theo cấu trúc phân cấp 3 tầng (Tier 1 → Tier 2 → Tier 3/ISP), kết hợp các điểm trung chuyển lưu lượng (<strong>IXP — Internet Exchange Point</strong>) và điểm hiện diện (<strong>PoP — Point of Presence</strong>):</p>
@@ -61,7 +61,7 @@ window.THEORY_CHAPTERS.push(
         id: "c1-internetworking",
         title: "2. Bản chất Kết nối Liên mạng (IP Internetworking) & End-to-End",
         essence: "Dù về mặt quản lý tổ chức mang tính 'phân cấp' (Internet → AS → Mạng con → LAN), nhưng ở mặt phẳng chuyển tiếp gói tin thực tế, IP hoạt động theo mô hình 'phẳng' (flat): gói tin đi từng bước nhảy (hop-by-hop) store-and-forward qua các router. Trong suốt hành trình (không có NAT), IP nguồn và IP đích KHÔNG BAO GIỜ ĐỔI, chỉ địa chỉ MAC tầng 2 thay đổi sau mỗi bước nhảy qua router.",
-        relatedUids: ["Q-001", "Q-006", "Q-043", "Q-044", "Q-045", "Q-051"],
+        relatedUids: ["Q-001", "Q-006", "Q-027", "Q-028", "Q-029", "Q-016"],
         relatedExtraUids: ["EXT-003"],
         html: `
           <h4>A. Kiến trúc "Zoom out" &amp; Mô hình kết nối IP End-to-End</h4>
@@ -103,7 +103,7 @@ window.THEORY_CHAPTERS.push(
         id: "c1-ip-cidr",
         title: "3. Địa chỉ IPv4, CIDR, Tính toán Subnet & Hiện tượng Chồng lấn IP",
         essence: "Cú pháp /n (CIDR — Classless Inter-Domain Routing) cho biết chính xác số bit của phần Net ID (n bit đầu) và phần Host ID (32 - n bit cuối). Vì gói tin IP không mang theo thông tin /n bên trong header, mọi phép so sánh mạng phụ thuộc hoàn toàn vào subnet mask cấu hình cục bộ trên từng máy và từng dòng trong bảng định tuyến — cấu hình sai độ dài /n sẽ dẫn đến thảm họa chồng lấn dải IP (IP Overlapping)!",
-        relatedUids: ["Q-002", "Q-003", "Q-004", "Q-005", "Q-008", "Q-029", "Q-050"],
+        relatedUids: ["Q-002", "Q-003", "Q-004", "Q-005", "Q-008", "Q-024", "Q-011"],
         relatedExtraUids: ["EXT-004", "EXT-009"],
         html: `
           <h4>A. Công thức tính nhanh IPv4 &amp; CIDR cho bài thi</h4>
@@ -144,7 +144,7 @@ window.THEORY_CHAPTERS.push(
         id: "c1-forwarding",
         title: "4. Giải thuật Chuyển tiếp IP, Longest Prefix Match & ICMP Redirect",
         essence: "Mỗi gói tin IP rời trạm nguồn hoặc đi qua router đều tuân theo lưu đồ quyết định nghiêm ngặt. Khi nhiều dòng trong bảng định tuyến cùng khớp một địa chỉ đích (với các độ dài /n khác nhau), router luôn áp dụng Longest Prefix Match (chọn tiền tố dài nhất — mạng cụ thể nhất). Và nếu Gateway phát hiện trạm nguồn có thể đẩy thẳng cho một router khác cùng LAN với trạm nguồn, nó phát sinh hiện tượng routing vòng và gửi ICMP Redirect.",
-        relatedUids: ["Q-007", "Q-010", "Q-011", "Q-009", "Q-013", "Q-014", "Q-018", "Q-030", "Q-035"],
+        relatedUids: ["Q-007", "Q-010", "Q-011", "Q-009", "Q-013", "Q-014", "Q-018", "Q-017"],
         relatedExtraUids: ["EXT-007"],
         html: `
           <h4>A. Hai giải thuật chuyển tiếp gói tin IP</h4>
@@ -195,7 +195,7 @@ window.THEORY_CHAPTERS.push(
         id: "c1-icmp-iptables-as",
         title: "5. ICMP, Linux iptables, VLAN cơ bản & Autonomous System (AS)",
         essence: "IP là giao thức truyền dữ liệu không kết nối (connectionless) và không tin cậy (unreliable); ICMP hoạt động ngay trên IP (đóng gói vào payload IP) để báo lỗi truyền tải. Linux iptables can thiệp xử lý gói tin ngay trong nhân qua 5 chains/3 tables. Còn Autonomous System (AS) là ranh giới hành chính tách định tuyến thành IGP (nội bộ AS) và EGP/BGP (giữa các AS).",
-        relatedUids: ["Q-012", "Q-017", "Q-020", "Q-021", "Q-022", "Q-023"],
+        relatedUids: ["Q-012", "Q-017", "Q-019", "Q-020", "Q-021", "Q-022"],
         relatedExtraUids: ["EXT-005", "EXT-006", "EXT-008"],
         html: `
           <h4>A. Giao thức ICMP (Type &amp; Code) và Bẫy chẩn đoán <code>ping</code></h4>
@@ -252,7 +252,7 @@ window.THEORY_CHAPTERS.push(
         id: "c2-planes",
         title: "1. Kiến trúc bên trong Router: Control Plane vs. Data Plane",
         essence: "Router 'không thông minh' (chỉ định tuyến tĩnh) chỉ cần Data Plane để chuyển tiếp gói tin theo luật admin gõ sẵn. Router 'thông minh' chạy định tuyến động bắt buộc có thêm Control Plane để trao đổi thông điệp Routing Protocol, tính toán mọi tuyến dự phòng trong RIB, rồi chỉ trích xuất tuyến tối ưu nhất đẩy xuống FIB ở Data Plane.",
-        relatedUids: ["Q-052", "Q-054", "Q-133", "Q-134", "Q-147"],
+        relatedUids: ["Q-030", "Q-032", "Q-082", "Q-083", "Q-096"],
         relatedExtraUids: ["EXT-011"],
         html: `
           <div class="table-wrap">
@@ -286,7 +286,7 @@ window.THEORY_CHAPTERS.push(
         id: "c2-rip-core",
         title: "2. Giao thức RIP — Distance Vector, Cấu trúc RTE, Multicast 224.0.0.9 & Xây dựng RIB",
         essence: "RIP dùng thuật toán Distance Vector (Bellman-Ford — tuyệt đối KHÔNG phải Dijkstra!), đo khoảng cách thuần túy bằng số router trung gian (Hop Count). Nó lan tỏa định kỳ (30s/lần trong chuẩn RFC; trong lab FRR mặc định có thể thấy 180s) qua láng giềng trực tiếp. Nhược điểm cố hữu là giả định 'ít hop = đường nhanh' — hoàn toàn mù tịt về băng thông!",
-        relatedUids: ["Q-053", "Q-071", "Q-073", "Q-074", "Q-075", "Q-076", "Q-078", "Q-084", "Q-136", "Q-137"],
+        relatedUids: ["Q-031", "Q-049", "Q-051", "Q-052", "Q-053", "Q-054", "Q-056", "Q-062", "Q-085", "Q-086"],
         relatedExtraUids: [],
         html: `
           <h4>A. Phiên bản, Cấu trúc gói tin &amp; Khám phá láng giềng</h4>
@@ -328,7 +328,7 @@ window.THEORY_CHAPTERS.push(
         id: "c2-rip-loops",
         title: "3. Vòng lặp định tuyến (Routing Loop) & 4 Cơ chế phòng chống trong RIP",
         essence: "Vì router RIP chỉ nghe láng giềng kể lại mà không thấy toàn cảnh mạng, khi một link bị đứt, hai hoặc nhiều router có thể chỉ trỏ lẫn nhau tạo vòng lặp vô tận (count-to-infinity). RIP dùng kết hợp 4 vũ khí: Split Horizon (chặn loop 2 router), Max Metric = 16, Route Poisoning (đầu độc tuyến hỏng) và Holddown Timer 180s.",
-        relatedUids: ["Q-072", "Q-077", "Q-144", "Q-145", "Q-148"],
+        relatedUids: ["Q-050", "Q-055", "Q-093", "Q-094", "Q-097"],
         relatedExtraUids: ["EXT-012", "EXT-013"],
         html: `
           <div class="table-wrap">
@@ -368,7 +368,7 @@ window.THEORY_CHAPTERS.push(
         id: "c2-ospf-core",
         title: "4. OSPF Single-Area — Link-State, Công thức Cost, 5 Gói tin & Lưu đồ xử lý LSA",
         essence: "OSPF giải quyết triệt để hai tử huyệt của RIP (mù băng thông & vòng lặp do tin đồn): mọi router đều đo tốc độ cổng để tính Cost, phát LSA tràn khắp vùng để mọi router sở hữu chung một đồ thị mạng hoàn chỉnh (LSDB), rồi tự chạy thuật toán Dijkstra (SPF) tìm đường có tổng Cost nhỏ nhất → hội tụ nhanh, chọn đường theo băng thông thực và không bao giờ loop!",
-        relatedUids: ["Q-055", "Q-056", "Q-057", "Q-058", "Q-060", "Q-061", "Q-079", "Q-150", "Q-151", "Q-153", "Q-154", "Q-155", "Q-156"],
+        relatedUids: ["Q-033", "Q-034", "Q-035", "Q-036", "Q-038", "Q-039", "Q-057", "Q-099", "Q-100", "Q-102", "Q-103", "Q-104", "Q-105"],
         relatedExtraUids: ["EXT-014", "EXT-015"],
         html: `
           <ul>
@@ -417,7 +417,7 @@ window.THEORY_CHAPTERS.push(
         id: "c2-ospf-lsa12",
         title: "5. Router-LSA (Type 1), Network-LSA (Type 2) & Cơ chế bầu DR/BDR",
         essence: "Để vẽ đúng bản đồ topo mạng trong LSDB, Router-LSA (Type 1) báo cáo danh sách các cổng nối và Cost của TỪNG router; còn Network-LSA (Type 2) do Designated Router (DR) phát ra để tạo một 'nút giả' đại diện cho mỗi mạng Transit chung (nhiều router cùng nối vào), tránh vẽ sai thành kết nối full-mesh điểm-điểm!",
-        relatedUids: ["Q-059", "Q-062", "Q-063", "Q-088", "Q-100", "Q-101", "Q-157", "Q-158"],
+        relatedUids: ["Q-037", "Q-040", "Q-041", "Q-066", "Q-064", "Q-065", "Q-106", "Q-107"],
         relatedExtraUids: ["EXT-016"],
         html: `
           <div class="table-wrap">
@@ -452,7 +452,7 @@ window.THEORY_CHAPTERS.push(
         id: "c2-ospf-multi",
         title: "6. OSPF Multi-Area, External Routes (Type 3, 4, 5) & Vùng Stub / Totally Stub",
         essence: "Mục tiêu lớn nhất của OSPF Multi-Area là GIẢM SỐ LẦN CHẠY LẠI THUẬT TOÁN SPF! ABR đứng tại biên chặn Router-LSA/Network-LSA lại, tóm tắt thành Summary-LSA (Type 3) gửi sang vùng khác — giúp router ở vùng khác chỉ cần làm một phép cộng số học đơn giản để cập nhật bảng định tuyến mà KHÔNG chạy lại Dijkstra!",
-        relatedUids: ["Q-064", "Q-066", "Q-067", "Q-068", "Q-069", "Q-070", "Q-080", "Q-081", "Q-082", "Q-083", "Q-089", "Q-090", "Q-091", "Q-097", "Q-099"],
+        relatedUids: ["Q-042", "Q-044", "Q-045", "Q-046", "Q-047", "Q-048", "Q-058", "Q-059", "Q-060", "Q-061", "Q-067", "Q-068", "Q-069", "Q-075", "Q-077"],
         relatedExtraUids: ["EXT-017", "EXT-018", "EXT-019", "EXT-020"],
         html: `
           <h4>A. Kiến trúc Multi-Area &amp; Summary-LSA (Type 3)</h4>
@@ -513,7 +513,7 @@ window.THEORY_CHAPTERS.push(
         id: "c3-overview",
         title: "1. Tổng quan BGP-4, Khai báo láng giềng, ASN & 4 Loại bản tin",
         essence: "Khác với IGP (RIP, OSPF) chọn đường thuần kỹ thuật bên trong một tổ chức, BGP là giao thức duy nhất kết nối giữa các Autonomous System (EGP). Giữa các công ty/quốc gia độc lập, yếu tố chi phí thuê kênh, hợp đồng Peering/Transit và chính trị quan trọng hơn số bước nhảy → BGP là giao thức định tuyến theo Chính sách (Policy-based Path Vector) chạy trên TCP cổng 179.",
-        relatedUids: ["Q-198", "Q-199", "Q-222", "Q-223"],
+        relatedUids: ["Q-136", "Q-137", "Q-154", "Q-155"],
         relatedExtraUids: ["EXT-021", "EXT-022", "EXT-023"],
         html: `
           <ul>
@@ -538,7 +538,7 @@ window.THEORY_CHAPTERS.push(
         id: "c3-decision",
         title: "2. Tiến trình chọn đường BGP (13 bước Decision Process) & Policy",
         essence: "Khi một router BGP nhận được nhiều tuyến ứng viên tới cùng một prefix, nó áp dụng bộ lọc thác nước 13 bước theo thứ tự ưu tiên nghiêm ngặt: tiêu chí ở trên đã phân định được thắng thua thì DỪNG NGAY không xét các tiêu chí bên dưới — bất kể đường thắng có AS_PATH dài hơn đường kia!",
-        relatedUids: ["Q-203", "Q-208", "Q-211", "Q-221", "Q-225"],
+        relatedUids: ["Q-141", "Q-146", "Q-149", "Q-157"],
         relatedExtraUids: ["EXT-024", "EXT-025"],
         html: `
           <div class="table-wrap">
@@ -576,7 +576,7 @@ Network          Next Hop       Weight  Path
         id: "c3-internal",
         title: "3. Xử lý bên trong Router BGP (6 bước), Export/Redistribute & Tính kích thước RIB/FIB",
         essence: "Router BGP không đưa mọi tin nhận được thẳng vào bảng chuyển tiếp IP. Nó lọc qua Import Policy vào Adj-RIB-In, chạy thuật toán chọn tuyến tốt nhất vào Loc-RIB, đẩy tuyến thắng cuộc xuống FIB (Data Plane), đồng thời chỉ quảng bá ra ngoài đúng những prefix khớp lệnh `export`/`network` hoặc `redistribute` thông qua Export Policy.",
-        relatedUids: ["Q-204", "Q-205", "Q-206", "Q-209", "Q-210", "Q-212", "Q-213", "Q-226"],
+        relatedUids: ["Q-142", "Q-143", "Q-144", "Q-147", "Q-148", "Q-150", "Q-151", "Q-158"],
         relatedExtraUids: ["EXT-028"],
         html: `
           <ol>
@@ -610,7 +610,7 @@ Network          Next Hop       Weight  Path
         id: "c3-ebgp-ibgp",
         title: "4. eBGP vs. iBGP, Quy tắc Next-Hop & Vấn đề BGP Synchronization",
         essence: "Điểm gây hiểu nhầm lớn nhất của BGP so với RIP: khi đi qua iBGP trong cùng một AS, cả AS_PATH lẫn NEXT_HOP đều KHÔNG ĐỔI! Điều này làm cho Next-Hop BGP khác với Next-Hop IP thực tế (phải nhờ IGP đi qua các router lõi), dẫn tới việc đường đi thực tế của gói tin KHÔNG luôn đi ngược lại đường lan tỏa thông điệp BGP, và dễ phát sinh lỗ đen (black-hole) nếu BGP hội tụ nhanh hơn IGP.",
-        relatedUids: ["Q-201", "Q-202", "Q-207", "Q-224", "Q-227"],
+        relatedUids: ["Q-139", "Q-140", "Q-145", "Q-156", "Q-159"],
         relatedExtraUids: ["EXT-026", "EXT-027"],
         html: `
           <div class="table-wrap">
@@ -637,7 +637,7 @@ Network          Next Hop       Weight  Path
         id: "c3-ipv4-agg",
         title: "5. Bùng nổ bảng BGP toàn cầu, Route Aggregation & Lịch sử cạn kiệt IPv4",
         essence: "Khi hàng chục nghìn AS cùng quảng bá các prefix nhỏ lẻ ra toàn cầu, bảng FIB BGP trên Internet đã vượt mốc ~1 triệu dòng, đòi hỏi router phần cứng cực đắt tiền. Giải pháp gốc rễ là phân bổ IP theo vùng địa lý (IANA → 5 RIR) để thực hiện gộp tuyến (Route Aggregation) — nhưng chính sách chuyển nhượng IP xuyên khu vực (Inter-RIR Transfer) sau cạn kiệt IPv4 năm 2011 đã làm vỡ cấu trúc gộp tuyến này!",
-        relatedUids: ["Q-200"],
+        relatedUids: ["Q-138"],
         relatedExtraUids: ["EXT-029", "EXT-030"],
         html: `
           <ul>

@@ -22,8 +22,11 @@
         <button class="tab-btn active" data-tab="theory" role="tab" aria-selected="true">
           <span class="tab-ic">📘</span> Lý thuyết chuyên sâu
         </button>
+        <button class="tab-btn" data-tab="slides" role="tab" aria-selected="false">
+          <span class="tab-ic">🖼️</span> Đọc Slide &amp; Giải thích <span class="tab-count" id="navSlideCount">312</span>
+        </button>
         <button class="tab-btn" data-tab="quiz" role="tab" aria-selected="false">
-          <span class="tab-ic">📝</span> Ngân hàng Trắc nghiệm <span class="tab-count" id="navQuizCount">480</span>
+          <span class="tab-ic">📝</span> Ngân hàng Trắc nghiệm <span class="tab-count" id="navQuizCount">351</span>
         </button>
         <button class="tab-btn accent" id="openMockBtn" type="button">
           <span class="tab-ic">🎯</span> Thi thử Cuối kỳ
@@ -60,6 +63,47 @@
       <section class="theory-content" id="theoryContent">
         <!-- Rendered dynamically by app.js -->
       </section>
+    </div>
+  </main>
+
+  <!-- ==================== SECTION 1.5: SLIDE READER ==================== -->
+  <main id="view-slides" class="view">
+    <div class="slides-container">
+      <div class="slide-toolbar">
+        <div class="slide-chapter-bar" id="slideChapterBar"></div>
+        <div class="slide-toolbar-right">
+          <input type="text" id="slideSearch" class="slide-search-input" placeholder="🔍 Lọc slide trong chương (VD: BGP, OSPF, NAT, Token Bucket...)" />
+          <a class="btn-secondary slide-pdf-btn" id="openSlidePdfLink" href="#" target="_blank" rel="noopener">📄 Mở PDF gốc</a>
+        </div>
+      </div>
+
+      <div class="slides-stage">
+        <div class="slide-viewer-col">
+          <div class="slide-frame">
+            <img id="slideImg" src="" alt="Slide bài giảng IT5651" />
+            <button type="button" class="slide-zoom-btn" id="slideZoomBtn" title="Phóng to slide (Phím F)">🔍 Phóng to</button>
+          </div>
+
+          <div class="slide-nav-bar">
+            <button type="button" class="btn-secondary" id="slidePrevBtn">← Slide trước</button>
+            <div class="slide-jump-wrap">
+              <select id="slideJumpSelect" aria-label="Chọn slide"></select>
+              <span class="slide-page-badge" id="slidePageBadge">Trang PDF 1</span>
+            </div>
+            <button type="button" class="btn-primary" id="slideNextBtn">Slide sau →</button>
+          </div>
+
+          <div class="slide-kbd-hint">
+            Mẹo: Dùng phím <kbd>←</kbd> / <kbd>→</kbd> để chuyển slide, phím <kbd>F</kbd> để phóng to toàn màn hình.
+          </div>
+
+          <div class="slide-thumb-strip" id="slideThumbStrip"></div>
+        </div>
+
+        <div class="slide-explain-col">
+          <div class="slide-explain-card" id="slideExplainPanel"></div>
+        </div>
+      </div>
     </div>
   </main>
 
@@ -216,11 +260,32 @@
     </div>
   </div>
 
+  <!-- ==================== SLIDE ZOOM MODAL ==================== -->
+  <div class="modal-backdrop hidden slide-zoom-modal" id="slideZoomModal">
+    <div class="slide-zoom-inner">
+      <div class="slide-zoom-head">
+        <span id="slideZoomTitle">Slide</span>
+        <div class="slide-zoom-actions">
+          <button type="button" class="btn-mini" id="slideZoomPrevBtn">← Trước</button>
+          <button type="button" class="btn-mini" id="slideZoomNextBtn">Sau →</button>
+          <button type="button" class="icon-btn" id="closeSlideZoomBtn" title="Đóng (Esc)">✕</button>
+        </div>
+      </div>
+      <div class="slide-zoom-body">
+        <img id="slideZoomImg" src="" alt="Phóng to slide" />
+      </div>
+    </div>
+  </div>
+
   <!-- DATA SCRIPTS (Offline compatible without CORS!) -->
   <script src="data/theory_ch1_3.js"></script>
   <script src="data/theory_ch4_5.js"></script>
   <script src="data/theory_ch6_7.js"></script>
   <script src="data/questions.js"></script>
+  <script src="data/slides_ch1_2.js"></script>
+  <script src="data/slides_ch3_5.js"></script>
+  <script src="data/slides_ch6.js"></script>
+  <script src="data/slides_ch7.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

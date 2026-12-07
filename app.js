@@ -2,10 +2,15 @@
   "use strict";
 
   const CHAPTERS = (window.THEORY_CHAPTERS || []).slice().sort((a, b) => a.id - b.id);
+  const SLIDE_CHAPTERS = (window.SLIDES_CHAPTERS || []).slice().sort((a, b) => a.chapter - b.chapter);
+  const SECTION_TO_CHAPTER = new Map();
+  CHAPTERS.forEach((ch) => {
+    (ch.sections || []).forEach((s) => SECTION_TO_CHAPTER.set(s.id, ch.id));
+  });
   const ALL_QUESTIONS = window.QUESTIONS_DATA || [];
   const QUESTION_MAP = new Map(ALL_QUESTIONS.map((q) => [q.uid, q]));
 
-  const STORAGE_KEY = "it5651_exam_prep_v1";
+  const STORAGE_KEY = "it5651_exam_prep_v2";
   const PAGE_SIZE = 20;
 
   const defaultState = {
@@ -13,6 +18,11 @@
     tab: "theory",
     currentChapter: 1,
     completedChapters: [],
+    currentSlideChapter: 1,
+    slideIndexByChapter: {}, // chapter -> slide.num
+    viewedSlides: {}, // "c1_s1" -> true
+    slideSearch: "",
+    slideQuizMode: "practice",
     answered: {}, // uid -> { selection: [...] | string, isCorrect: bool }
     bookmarks: [],
     quizMode: "practice", // 'practice' | 'review'
@@ -55,6 +65,9 @@
         theme: state.theme,
         currentChapter: state.currentChapter,
         completedChapters: state.completedChapters,
+        currentSlideChapter: state.currentSlideChapter,
+        slideIndexByChapter: state.slideIndexByChapter,
+        viewedSlides: state.viewedSlides,
         answered: state.answered,
         bookmarks: state.bookmarks,
         quizMode: state.quizMode
@@ -218,6 +231,7 @@
       b.setAttribute("aria-selected", String(isAct));
     });
     if (tabName === "theory") renderTheory();
+    if (tabName === "slides") renderSlidesView();
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -444,6 +458,9 @@
           <button class="btn-primary" id="goChapterQuizBtn" type="button">
             📝 Ngân hàng ${chQuizCount} câu ${escapeHtml(ch.code)} →
           </button>
+          <button class="btn-secondary" id="goChapterSlidesBtn" type="button">
+            🖼️ Xem Slide ${escapeHtml(ch.code)}
+          </button>
           <button class="btn-secondary" id="toggleAllSecQuizBtn" type="button">
             ${allCollapsed ? `📂 Mở ${chInlinePdfCount} câu hỏi vận dụng` : `📁 Thu gọn câu hỏi vận dụng (${chInlinePdfCount})`}
           </button>
@@ -505,6 +522,15 @@
       renderQuizBank();
     });
 
+    const goSlidesBtn = document.getElementById("goChapterSlidesBtn");
+    if (goSlidesBtn) {
+      goSlidesBtn.addEventListener("click", () => {
+        state.currentSlideChapter = ch.id;
+        saveState();
+        switchTab("slides");
+      });
+    }
+
     document.getElementById("toggleDoneChapterBtn").addEventListener("click", () => {
       if (state.completedChapters.includes(ch.id)) {
         state.completedChapters = state.completedChapters.filter((x) => x !== ch.id);
@@ -540,6 +566,290 @@
         renderQuizBank();
       });
     }
+  }
+
+  // ==================== PART 1.5: SLIDE READER ====================
+  function getCurrentSlideChapter() {
+    return SLIDE_CHAPTERS.find((c) => c.chapter === state.currentSlideChapter) || SLIDE_CHAPTERS[0];
+  }
+
+  function getFilteredSlides(chObj) {
+    if (!chObj || !Array.isArray(chObj.slides)) return [];
+    const kw = (state.slideSearch || "").trim().toLowerCase();
+    if (!kw) return chObj.slides;
+    return chObj.slides.filter((s) => {
+      const hay = [
+        s.title,
+        s.summary,
+        ...(s.details || []),
+        s.exampleOrTip || "",
+        String(s.num)
+      ]
+        .join(" ")
+        .toLowerCase();
+      return hay.includes(kw);
+    });
+  }
+
+  function getActiveSlideInfo() {
+    const chObj = getCurrentSlideChapter();
+    if (!chObj) return { chObj: null, list: [], slide: null, idx: -1 };
+    const list = getFilteredSlides(chObj);
+    if (!list.length) return { chObj, list: [], slide: null, idx: -1 };
+    const savedNum = state.slideIndexByChapter[chObj.chapter] || list[0].num;
+    let idx = list.findIndex((s) => s.num === savedNum);
+    if (idx === -1) idx = 0;
+    return { chObj, list, slide: list[idx], idx };
+  }
+
+  function syncTopbarHeight() {
+    const topbar = document.querySelector(".topbar");
+    if (topbar) {
+      document.documentElement.style.setProperty("--topbar-h", `${topbar.offsetHeight}px`);
+    }
+  }
+
+  function alignSlideStageIfScrolled() {
+    const stage = document.querySelector(".slides-stage");
+    const topbar = document.querySelector(".topbar");
+    if (!stage) return;
+    const topbarH = topbar ? topbar.offsetHeight : 64;
+    const rect = stage.getBoundingClientRect();
+    if (rect.top < topbarH + 8) {
+      window.scrollTo({ top: Math.max(0, window.scrollY + rect.top - topbarH - 12), behavior: "smooth" });
+    }
+  }
+
+  function stepSlide(delta) {
+    const { chObj, list, idx } = getActiveSlideInfo();
+    if (!chObj || !list.length) return;
+    const nextIdx = Math.max(0, Math.min(list.length - 1, idx + delta));
+    state.slideIndexByChapter[chObj.chapter] = list[nextIdx].num;
+    saveState();
+    renderSlidesView();
+    alignSlideStageIfScrolled();
+  }
+
+  function openSlideZoom() {
+    const { chObj, slide } = getActiveSlideInfo();
+    if (!chObj || !slide) return;
+    document.getElementById("slideZoomImg").src = slide.img;
+    document.getElementById("slideZoomTitle").textContent = `${chObj.shortTitle} — Slide ${slide.num}/${chObj.slides.length}: ${slide.title}`;
+    document.getElementById("slideZoomModal").classList.remove("hidden");
+  }
+
+  function renderSlidesView() {
+    if (!SLIDE_CHAPTERS.length) return;
+    const { chObj, list, slide, idx } = getActiveSlideInfo();
+    if (!chObj) return;
+
+    // Chapter bar pills
+    const barEl = document.getElementById("slideChapterBar");
+    barEl.innerHTML = SLIDE_CHAPTERS.map((c) => {
+      const total = c.slides.length;
+      const viewed = c.slides.filter((s) => state.viewedSlides[`c${c.chapter}_s${s.num}`]).length;
+      const isAct = c.chapter === chObj.chapter;
+      return `
+        <button type="button" class="slide-ch-pill ${isAct ? "active" : ""}" data-slide-ch="${c.chapter}">
+          <span>${escapeHtml(c.shortTitle)}</span>
+          <span class="pill-prog">${viewed}/${total}</span>
+        </button>
+      `;
+    }).join("");
+
+    barEl.querySelectorAll(".slide-ch-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.currentSlideChapter = Number(btn.dataset.slideCh);
+        saveState();
+        renderSlidesView();
+      });
+    });
+
+    // PDF link
+    const pdfLink = document.getElementById("openSlidePdfLink");
+    if (pdfLink && chObj.pdfFile) {
+      pdfLink.href = encodeURI(chObj.pdfFile);
+      pdfLink.title = chObj.title;
+    }
+
+    const imgEl = document.getElementById("slideImg");
+    const jumpEl = document.getElementById("slideJumpSelect");
+    const pageBadge = document.getElementById("slidePageBadge");
+    const prevBtn = document.getElementById("slidePrevBtn");
+    const nextBtn = document.getElementById("slideNextBtn");
+    const stripEl = document.getElementById("slideThumbStrip");
+    const explainEl = document.getElementById("slideExplainPanel");
+
+    if (!slide) {
+      imgEl.removeAttribute("src");
+      imgEl.alt = "Không tìm thấy slide khớp từ khóa";
+      jumpEl.innerHTML = `<option value="">Không có slide phù hợp</option>`;
+      pageBadge.textContent = "0/0";
+      prevBtn.disabled = true;
+      nextBtn.disabled = true;
+      stripEl.innerHTML = "";
+      explainEl.innerHTML = `<div class="empty-state">🔍 Không tìm thấy slide nào khớp với từ khóa "${escapeHtml(state.slideSearch)}" trong chương này.</div>`;
+      return;
+    }
+
+    // Mark current slide as viewed
+    const viewKey = `c${chObj.chapter}_s${slide.num}`;
+    if (!state.viewedSlides[viewKey]) {
+      state.viewedSlides[viewKey] = true;
+      saveState();
+      const activePillProg = barEl.querySelector(`.slide-ch-pill[data-slide-ch="${chObj.chapter}"] .pill-prog`);
+      if (activePillProg) {
+        const viewed = chObj.slides.filter((s) => state.viewedSlides[`c${chObj.chapter}_s${s.num}`]).length;
+        activePillProg.textContent = `${viewed}/${chObj.slides.length}`;
+      }
+    }
+
+    // Update viewer image & controls
+    imgEl.src = slide.img;
+    imgEl.alt = `Slide ${slide.num}: ${slide.title}`;
+    pageBadge.textContent = `Slide ${slide.num}/${chObj.slides.length} · Trang PDF ${slide.pdfPage}`;
+    prevBtn.disabled = idx <= 0;
+    nextBtn.disabled = idx >= list.length - 1;
+
+    jumpEl.innerHTML = list
+      .map((s) => `<option value="${s.num}" ${s.num === slide.num ? "selected" : ""}>Slide ${s.num}: ${escapeHtml(s.title)}</option>`)
+      .join("");
+
+    // Render thumbnail strip
+    stripEl.innerHTML = list
+      .map((s) => {
+        const isAct = s.num === slide.num;
+        const isViewed = Boolean(state.viewedSlides[`c${chObj.chapter}_s${s.num}`]);
+        return `
+          <button type="button" class="slide-thumb-item ${isAct ? "active" : ""} ${isViewed ? "viewed" : ""}" data-thumb-num="${s.num}" title="Slide ${s.num}: ${escapeHtml(s.title)}">
+            <img src="${s.img}" alt="Slide ${s.num}" loading="lazy" />
+            <div class="slide-thumb-cap">
+              <span>#${s.num}</span>
+              <span class="slide-thumb-dot"></span>
+            </div>
+          </button>
+        `;
+      })
+      .join("");
+
+    stripEl.querySelectorAll(".slide-thumb-item").forEach((el) => {
+      el.addEventListener("click", () => {
+        state.slideIndexByChapter[chObj.chapter] = Number(el.dataset.thumbNum);
+        saveState();
+        renderSlidesView();
+        alignSlideStageIfScrolled();
+      });
+    });
+
+    const activeThumb = stripEl.querySelector(".slide-thumb-item.active");
+    if (activeThumb) {
+      const targetLeft = activeThumb.offsetLeft - stripEl.clientWidth / 2 + activeThumb.clientWidth / 2;
+      stripEl.scrollTo({ left: Math.max(0, targetLeft), behavior: "smooth" });
+    }
+
+    // Update zoom modal if open
+    const zoomModal = document.getElementById("slideZoomModal");
+    if (zoomModal && !zoomModal.classList.contains("hidden")) {
+      document.getElementById("slideZoomImg").src = slide.img;
+      document.getElementById("slideZoomTitle").textContent = `${chObj.shortTitle} — Slide ${slide.num}/${chObj.slides.length}: ${slide.title}`;
+    }
+
+    // Build explanation panel
+    const secChId = slide.theorySectionId ? SECTION_TO_CHAPTER.get(slide.theorySectionId) : null;
+    const relQs = (slide.relatedUids || []).map((uid) => QUESTION_MAP.get(uid)).filter(Boolean);
+    const idPrefix = `slide_c${chObj.chapter}_s${slide.num}_`;
+    const sMode = state.slideQuizMode || "practice";
+
+    const detailsHtml = (slide.details || []).length
+      ? `
+        <div class="slide-block-box">
+          <span class="slide-block-title">🔍 Giải thích chi tiết nội dung slide</span>
+          <ul class="slide-detail-list">
+            ${(slide.details || []).map((d) => `<li>${d}</li>`).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const tipHtml = slide.exampleOrTip
+      ? `
+        <div class="slide-block-box tip">
+          <span class="slide-block-title">💡 Ví dụ thực tế &amp; Lưu ý đi thi</span>
+          <div>${slide.exampleOrTip}</div>
+        </div>
+      `
+      : "";
+
+    const quizHtml = relQs.length
+      ? `
+        <div class="slide-quiz-wrap">
+          <div class="slide-quiz-header">
+            <h3>📝 Câu hỏi trắc nghiệm gắn với slide này (${relQs.length} câu)</h3>
+            <div class="section-quiz-controls">
+              <button type="button" class="btn-mini ${sMode === "practice" ? "active" : ""}" data-slide-qmode="practice">✏️ Tự làm</button>
+              <button type="button" class="btn-mini ${sMode === "review" ? "active" : ""}" data-slide-qmode="review">👁️ Hiện đáp án</button>
+            </div>
+          </div>
+          ${relQs.map((q, qIdx) => buildQuestionCardHtml(q, qIdx + 1, sMode, state.answered[q.uid], false, idPrefix)).join("")}
+        </div>
+      `
+      : "";
+
+    explainEl.innerHTML = `
+      <div class="slide-explain-head">
+        <div class="slide-explain-badges">
+          <span class="slide-num-pill">Slide ${slide.num} / ${chObj.slides.length} · Trang PDF ${slide.pdfPage}</span>
+          ${
+            secChId
+              ? `<button type="button" class="btn-mini" id="jumpToTheoryBtn">📘 Xem Lý thuyết mục này →</button>`
+              : ""
+          }
+        </div>
+        <h2>${escapeHtml(slide.title)}</h2>
+      </div>
+
+      <div class="slide-block-box essence">
+        <span class="slide-block-title">🎯 Bản chất cốt lõi</span>
+        <div>${slide.summary}</div>
+      </div>
+
+      ${detailsHtml}
+      ${tipHtml}
+      ${quizHtml}
+    `;
+
+    const jumpTheoryBtn = document.getElementById("jumpToTheoryBtn");
+    if (jumpTheoryBtn && secChId) {
+      jumpTheoryBtn.addEventListener("click", () => {
+        state.currentChapter = secChId;
+        saveState();
+        switchTab("theory");
+        setTimeout(() => {
+          const targetEl = document.getElementById(slide.theorySectionId);
+          if (targetEl) targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }, 60);
+      });
+    }
+
+    explainEl.querySelectorAll("[data-slide-qmode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.slideQuizMode = btn.dataset.slideQmode;
+        renderSlidesView();
+      });
+    });
+
+    relQs.forEach((q, qIdx) => {
+      const card = document.getElementById(`${idPrefix}card_${q.uid}`);
+      if (!card) return;
+      bindQuestionCardEvents(
+        card,
+        q,
+        qIdx + 1,
+        idPrefix,
+        () => state.slideQuizMode || "practice",
+        () => renderQuizStats()
+      );
+    });
   }
 
   // ==================== PART 2: QUIZ BANK ====================
@@ -1193,8 +1503,14 @@
   // ==================== INIT & EVENT LISTENERS ====================
   function init() {
     applyTheme();
+    syncTopbarHeight();
+    window.addEventListener("resize", syncTopbarHeight);
     renderTheory();
     renderQuizStats();
+
+    const totalSlidesCount = SLIDE_CHAPTERS.reduce((acc, c) => acc + (c.slides ? c.slides.length : 0), 0);
+    const navSlideEl = document.getElementById("navSlideCount");
+    if (navSlideEl && totalSlidesCount > 0) navSlideEl.textContent = String(totalSlidesCount);
 
     // Main tab switching
     document.querySelectorAll(".tab-btn[data-tab]").forEach((btn) => {
@@ -1215,13 +1531,63 @@
 
     // Reset progress
     document.getElementById("resetProgressBtn").addEventListener("click", () => {
-      if (!confirm("Bạn có chắc muốn xóa toàn bộ tiến độ làm bài, câu đánh dấu và tiến độ đọc lý thuyết?")) return;
+      if (!confirm("Bạn có chắc muốn xóa toàn bộ tiến độ làm bài, câu đánh dấu, slide đã xem và tiến độ đọc lý thuyết?")) return;
       state.answered = {};
       state.bookmarks = [];
       state.completedChapters = [];
+      state.viewedSlides = {};
       saveState();
       renderTheory();
       renderQuizBank();
+      if (state.tab === "slides") renderSlidesView();
+    });
+
+    // Slide reader controls
+    document.getElementById("slidePrevBtn").addEventListener("click", () => stepSlide(-1));
+    document.getElementById("slideNextBtn").addEventListener("click", () => stepSlide(1));
+    document.getElementById("slideZoomPrevBtn").addEventListener("click", () => stepSlide(-1));
+    document.getElementById("slideZoomNextBtn").addEventListener("click", () => stepSlide(1));
+    document.getElementById("slideJumpSelect").addEventListener("change", (e) => {
+      const chObj = getCurrentSlideChapter();
+      if (!chObj || !e.target.value) return;
+      state.slideIndexByChapter[chObj.chapter] = Number(e.target.value);
+      saveState();
+      renderSlidesView();
+      alignSlideStageIfScrolled();
+    });
+    document.getElementById("slideSearch").addEventListener("input", (e) => {
+      state.slideSearch = e.target.value;
+      renderSlidesView();
+    });
+    document.getElementById("slideImg").addEventListener("click", openSlideZoom);
+    document.getElementById("slideZoomBtn").addEventListener("click", openSlideZoom);
+    document.getElementById("closeSlideZoomBtn").addEventListener("click", () => {
+      document.getElementById("slideZoomModal").classList.add("hidden");
+    });
+    document.getElementById("slideZoomModal").addEventListener("click", (e) => {
+      if (e.target.id === "slideZoomModal") {
+        document.getElementById("slideZoomModal").classList.add("hidden");
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (state.tab !== "slides") return;
+      const tag = (e.target && e.target.tagName) || "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      const zoomModal = document.getElementById("slideZoomModal");
+      const zoomOpen = zoomModal && !zoomModal.classList.contains("hidden");
+      if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        stepSlide(-1);
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault();
+        stepSlide(1);
+      } else if ((e.key === "f" || e.key === "F") && !zoomOpen) {
+        e.preventDefault();
+        openSlideZoom();
+      } else if (e.key === "Escape" && zoomOpen) {
+        zoomModal.classList.add("hidden");
+      }
     });
 
     // Theory search

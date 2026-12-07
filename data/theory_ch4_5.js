@@ -15,7 +15,7 @@ window.THEORY_CHAPTERS.push(
         id: "c4-private-ip",
         title: "1. Bản chất Mạng riêng (Private Network), Quy hoạch IP & Cách nối Internet",
         essence: "Mạng riêng phục vụ hoạt động nghiệp vụ nội bộ của một tổ chức, không bắt buộc phải tách rời hoàn toàn khỏi Internet hay chỉ là 1 mạng LAN đơn lẻ — ngược lại, nó dùng dải địa chỉ IP riêng (RFC 1918) để tránh thủ tục xin IP public rườm rà và tận dụng Internet thông qua Gateway, Firewall, DMZ, NAT và VPN.",
-        relatedUids: ["Q-235", "Q-243", "Q-245", "Q-303", "Q-304", "Q-305", "Q-306", "Q-307", "Q-308", "Q-312"],
+        relatedUids: ["Q-164", "Q-171", "Q-173", "Q-192", "Q-193", "Q-194", "Q-195", "Q-196", "Q-197", "Q-201"],
         relatedExtraUids: [],
         html: `
           <h4>A. 5 Thành phần cốt lõi tại biên của một Private Network</h4>
@@ -45,7 +45,7 @@ window.THEORY_CHAPTERS.push(
         id: "c4-dhcp",
         title: "2. LAN, Cấp phát IP & Giao thức DHCP (6 bước, Chi tiết 4 gói tin & Rogue DHCP)",
         essence: "Yếu tố cốt lõi xác định mạng LAN là 'quản lý tài nguyên tập trung'. Giao thức DHCP tự động hóa cấp phát cấu hình mạng cho hàng nghìn máy trạm trên UDP cổng 67/68 — nhưng thiết kế nguyên thủy của DHCP hoàn toàn KHÔNG có cơ chế xác thực máy chủ, tạo ra lỗ hổng chết người cho tấn công Fake/Rogue DHCP!",
-        relatedUids: ["Q-233", "Q-234", "Q-236", "Q-254", "Q-309", "Q-310"],
+        relatedUids: ["Q-162", "Q-163", "Q-165", "Q-181", "Q-198", "Q-199"],
         relatedExtraUids: ["EXT-031"],
         html: `
           <ul>
@@ -82,7 +82,7 @@ window.THEORY_CHAPTERS.push(
         id: "c4-vlan-l3",
         title: "3. Virtual LAN (IEEE 802.1Q), Switching Layer 3 & Quy hoạch Default Gateway",
         essence: "Bản chất của VLAN là chia một mạng Switch vật lý thành nhiều Broadcast Zone logic tách biệt dù máy trạm nằm phân tán ở nhiều tầng/nhiều switch (nối qua đường Trunk). Vì giao thức ARP hoạt động bằng broadcast tầng 2, các máy ở VLAN khác nhau KHÔNG thấy được nhau ở tầng 2 mà bắt buộc phải giao tiếp qua tầng IP (Inter-VLAN bằng Router hoặc Layer 3 Switch).",
-        relatedUids: ["Q-240", "Q-247", "Q-252", "Q-311"],
+        relatedUids: ["Q-018", "Q-175", "Q-017", "Q-200"],
         relatedExtraUids: ["EXT-032", "EXT-033", "EXT-034", "EXT-040"],
         html: `
           <h4>A. Ba công nghệ VLAN &amp; Chuẩn IEEE 802.1Q</h4>
@@ -123,7 +123,7 @@ window.THEORY_CHAPTERS.push(
         id: "c4-nat",
         title: "4. NAT, NAPT, Nested NAT & Port Forwarding (Trace đa tầng)",
         essence: "Basic NAT đổi 1-1 địa chỉ IP ở tầng 3 (tốn IP public), nên thực tế phổ biến là NAPT/PAT hoạt động ở cả tầng 3 & 4 — dùng bảng ánh xạ (Private IP : Port) ↔ (Public IP : Port) giúp hàng trăm máy trong LAN dùng chung 1 IP public. Vì NAT hoạt động độc lập theo từng tầng, các mạng lồng nhau (Nested NAT) thậm chí dùng TRÙNG dải 192.168.1.0/24 vẫn chạy thông suốt!",
-        relatedUids: ["Q-237", "Q-238", "Q-239", "Q-248", "Q-253", "Q-255", "Q-256", "Q-257", "Q-258", "Q-259", "Q-300", "Q-313", "Q-314", "Q-315"],
+        relatedUids: ["Q-166", "Q-167", "Q-168", "Q-176", "Q-180", "Q-182", "Q-183", "Q-184", "Q-185", "Q-186", "Q-189", "Q-202", "Q-203", "Q-204"],
         relatedExtraUids: ["EXT-035", "EXT-036"],
         html: `
           <div class="table-wrap">
@@ -163,7 +163,7 @@ window.THEORY_CHAPTERS.push(
         id: "c4-vpn-models",
         title: "5. Mô hình VPN (CIA, Host-to-Net, Net-to-Net) & Phân tích gói IP Tunneling",
         essence: "VPN sử dụng hạ tầng Internet công cộng làm 'đường hầm ảo' (IP Tunneling) để kết nối người dùng từ xa hoặc các văn phòng chi nhánh thành một mạng riêng thống nhất, bắt buộc thỏa mãn 3 tiêu chí CIA: Confidentiality (Mã hóa bảo mật), Integrity (Toàn vẹn) và Authentication (Xác thực).",
-        relatedUids: ["Q-231", "Q-246", "Q-249", "Q-250", "Q-251", "Q-261", "Q-269", "Q-316", "Q-317"],
+        relatedUids: ["Q-160", "Q-174", "Q-177", "Q-178", "Q-179", "Q-188", "Q-187", "Q-205", "Q-206"],
         relatedExtraUids: ["EXT-038", "EXT-039"],
         html: `
           <div class="table-wrap">
@@ -198,7 +198,7 @@ window.THEORY_CHAPTERS.push(
         id: "c4-vpn-arch",
         title: "6. Bảo mật Tunnel & Kiến trúc Customer vs. Provider Provisioned VPN (PPVPN)",
         essence: "Kỹ thuật đóng gói IP-in-IP thuần túy chỉ tạo 'vỏ bọc định tuyến' chứ TỰ NÓ KHÔNG bảo mật dữ liệu! Để đảm bảo an toàn khi đi qua Internet, đường hầm IP-in-IP phải kết hợp mã hóa (SSL/TLS, IPsec) và HMAC. Về mặt triển khai, VPN chia làm 2 trường phái quản trị: Khách hàng tự dựng (Customer Provisioned) hoặc Nhà mạng dựng sẵn trên backbone (Provider Provisioned).",
-        relatedUids: ["Q-232", "Q-241", "Q-242", "Q-322"],
+        relatedUids: ["Q-161", "Q-169", "Q-170"],
         relatedExtraUids: ["EXT-037"],
         html: `
           <ul>
@@ -235,7 +235,7 @@ window.THEORY_CHAPTERS.push(
         id: "c5-dns",
         title: "1. Dịch vụ IP cơ bản & Hệ thống tên miền DNS (Records, SOA, Forward & Delegation)",
         essence: "Mỗi dịch vụ mạng gắn với giao thức tầng Giao vận (TCP hoặc UDP) phù hợp: DNS dùng UDP (nhanh cho truy vấn ngắn), Web/Mail/Telnet/FTP dùng TCP (tin cậy), VoIP dùng UDP (ưu tiên thời gian thực). Riêng DNS tổ chức thành cây phân cấp toàn cầu (ICANN → TLD → Zone) và phối hợp Private DNS với Internet qua hai cơ chế ngược chiều nhau: Forward (hỏi ra ngoài) và Delegation (ủy quyền từ ngoài vào).",
-        relatedUids: ["Q-323", "Q-324", "Q-325", "Q-327", "Q-330", "Q-333", "Q-335"],
+        relatedUids: ["Q-207", "Q-208", "Q-209", "Q-211", "Q-214", "Q-217", "Q-219"],
         relatedExtraUids: ["EXT-041"],
         html: `
           <ul>
@@ -270,7 +270,7 @@ window.THEORY_CHAPTERS.push(
         id: "c5-email",
         title: "2. Dịch vụ Thư điện tử (Email: MUA, MTA, SMTP, POP3/IMAP & Bảo mật)",
         essence: "Khác với truyền tin thời gian thực, Email hoạt động giống hệ thống bưu chính 'lưu và chờ lấy': thư KHÔNG bao giờ đẩy thẳng từ người gửi tới máy người nhận, mà dừng lại tại Mailbox trên Mail Server (MTA) địa phương của người nhận để người nhận chủ động kéo về bằng POP3/IMAP.",
-        relatedUids: ["Q-326", "Q-328", "Q-329", "Q-331", "Q-336"],
+        relatedUids: ["Q-210", "Q-212", "Q-213", "Q-215", "Q-220"],
         relatedExtraUids: ["EXT-049"],
         html: `
           <ul>
@@ -301,7 +301,7 @@ window.THEORY_CHAPTERS.push(
         id: "c5-ftp",
         title: "3. Dịch vụ FTP (Out-of-band, Active vs. Passive Mode & Xung đột NAT)",
         essence: "FTP tách biệt hoàn toàn kênh điều khiển (TCP port 21) và kênh dữ liệu (TCP port 20) — gọi là điều khiển Out-of-band — đồng thời lại truyền địa chỉ IP và số cổng ngay trong nội dung gói tin tầng ứng dụng! Chính cơ chế nhúng IP/Port vào payload này khiến FTP xung đột trực diện với NAT/NAPT Gateway.",
-        relatedUids: ["Q-332", "Q-334"],
+        relatedUids: ["Q-216", "Q-218"],
         relatedExtraUids: ["EXT-048"],
         html: `
           <ul>
@@ -324,7 +324,7 @@ window.THEORY_CHAPTERS.push(
         id: "c5-firewall",
         title: "4. Phân vùng an toàn 4 màu, 4 Loại Tường lửa & Ma trận 16 luật Firewall",
         essence: "Bảo mật mạng nội bộ dựa trên 3 lớp: Quy hoạch vùng an toàn → Tường lửa (Firewall) → IDS/IPS. Mô hình 4 vùng màu gom thiết bị theo mức độ tin cậy để áp dụng luật biên nhất quán: Green (tin cậy cao nhất) luôn mở mọi hướng; Red (không tin cậy) mặc định đóng hoàn toàn; Orange (DMZ) chỉ mở ra Red và đóng vào Green; Blue (WiFi) đóng hoàn toàn để chống rủi ro kết nối vô tuyến!",
-        relatedUids: ["Q-337", "Q-338", "Q-339", "Q-340", "Q-341", "Q-342", "Q-343", "Q-344", "Q-345"],
+        relatedUids: ["Q-221", "Q-222", "Q-223", "Q-224", "Q-225", "Q-226", "Q-227"],
         relatedExtraUids: ["EXT-042", "EXT-043", "EXT-044", "EXT-050"],
         html: `
           <h4>A. 4 Vùng màu an toàn &amp; Ma trận đầy đủ 16 chiều Firewall (Slides 11 &amp; 14)</h4>
@@ -360,7 +360,7 @@ window.THEORY_CHAPTERS.push(
         id: "c5-ids-ips",
         title: "5. Hệ thống Phát hiện & Chống Xâm nhập (IDS / IPS) & Chẩn đoán sự cố mạng",
         essence: "Tường lửa không chặn được các tấn công ẩn bên trong cổng/giao thức hợp lệ (như SQL Injection qua port 80) hay mối đe dọa từ bên trong Green/Blue. IDS đóng vai trò 'hệ thống báo khói' (giám sát & cảnh báo bị động), còn IPS bổ sung khả năng 'phun nước dập lửa' (chủ động chặn/cô lập luồng độc hại).",
-        relatedUids: ["Q-244"],
+        relatedUids: ["Q-172"],
         relatedExtraUids: ["EXT-045", "EXT-046", "EXT-047"],
         html: `
           <ul>
